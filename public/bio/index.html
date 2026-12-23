@@ -9,6 +9,41 @@
 <link rel="stylesheet" href="/bio/bio.css?v=02">
 <style>/* Banners exclusivos da bio; mantém a fotografia inteira em qualquer tela. */
 .bio-page .portal-card>img{width:100%;height:auto;aspect-ratio:4/1;object-fit:contain;object-position:center;background:#010b36}
+/* BIO 03: visual de engenharia, isolado exclusivamente ao topo da bio. */
+.bio-page .hero-band{position:relative;isolation:isolate;overflow:hidden;background:#010b36;border:1px solid #264581;border-radius:22px;box-shadow:0 12px 32px #010b3626}
+.bio-page .hero-band::before,.bio-page .hero-band::after{content:"";position:absolute;pointer-events:none;z-index:-1;inset:0}
+.bio-page .hero-band::before{background:radial-gradient(ellipse at 50% 116%,#0057ff80 0%,transparent 58%),radial-gradient(ellipse at 93% 8%,#1d5ae436 0%,transparent 49%),linear-gradient(135deg,#01091f 0%,#010b36 44%,#041841 100%)}
+.bio-page .hero-band::after{background-image:linear-gradient(#5e98ff13 1px,transparent 1px),linear-gradient(90deg,#5e98ff13 1px,transparent 1px);background-size:42px 42px;mask-image:radial-gradient(ellipse at 50% 100%,#000 0%,transparent 72%)}
+.bio-page .masthead{position:relative;z-index:2;padding:19px 27px 15px;border-bottom:1px solid #b9d2ff24}
+.bio-page .masthead .brand img{box-shadow:0 0 18px #0057ff60}
+.bio-page .masthead .social{border-color:#7299dc;color:#f0f5ff;background:#0b2456}
+.bio-page .masthead .social:hover{background:#1a4185}
+.bio-page .engineering-intro{position:relative;isolation:isolate;padding:28px 24px 34px;text-align:center;max-width:none;overflow:hidden}
+.bio-page .engineering-intro .intro-copy{position:relative;z-index:1;max-width:670px;margin:auto}
+.bio-page .engineering-intro .eyebrow{color:#b4ceff;font:650 11px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.08em;justify-content:center;gap:9px}
+.bio-page .engineering-intro .eyebrow .bracket{display:inline;color:#8bb9ff;background:none;width:auto;height:auto;font-size:15px;line-height:1}
+.bio-page .engineering-intro h1{font-size:clamp(35px,4.65vw,56px);line-height:1.06;letter-spacing:-.055em;margin:13px 0 15px;font-weight:800;color:#fff;text-wrap:balance}
+.bio-page .engineering-intro h1 em{display:block;font-style:normal;color:#a4caff;text-shadow:0 0 28px #0057ff6b}
+.bio-page .engineering-intro p{color:#dce8ff;font-size:15px;font-weight:500;letter-spacing:.005em}
+.bio-page .code-decor{position:absolute;z-index:-1;pointer-events:none;user-select:none;margin:0;text-align:left;font:500 11px/1.72 ui-monospace,SFMono-Regular,Consolas,monospace;color:#79adff;opacity:.26;white-space:pre;filter:blur(.05px)}
+.bio-page .code-decor.left{top:25px;left:18px;transform:rotate(-7deg);mask-image:linear-gradient(90deg,#000 15%,transparent 97%)}
+.bio-page .code-decor.right{bottom:18px;right:16px;transform:rotate(-7deg);mask-image:linear-gradient(270deg,#000 15%,transparent 97%)}
+.bio-page .engineering-intro::before{content:"";position:absolute;z-index:-1;pointer-events:none;width:480px;height:180px;left:50%;bottom:-118px;transform:translateX(-50%);border:1px solid #5799ff8a;border-radius:50%;box-shadow:0 -10px 45px #0057ff50,inset 0 0 38px #0057ff30;animation:korax-horizon 1.4s ease-out both}
+.bio-page .engineering-intro::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:72%;height:1px;background:linear-gradient(90deg,transparent,#3b89ff,transparent)}
+@keyframes korax-horizon{from{opacity:.15;transform:translateX(-50%) scale(.84)}to{opacity:1;transform:translateX(-50%) scale(1)}}
+@media(max-width:600px){
+ .bio-page .hero-band{border-radius:16px}
+ .bio-page .masthead{padding:13px 14px 12px}
+ .bio-page .engineering-intro{padding:23px 12px 25px}
+ .bio-page .engineering-intro .eyebrow{font-size:9px;letter-spacing:.035em;gap:6px}
+ .bio-page .engineering-intro h1{font-size:clamp(26px,7.7vw,33px);line-height:1.1;margin:11px 0 12px;letter-spacing:-.045em}
+ .bio-page .engineering-intro p{font-size:12px}
+ .bio-page .code-decor{font-size:8px;opacity:.15}
+ .bio-page .code-decor.left{left:-38px;top:17px}
+ .bio-page .code-decor.right{right:-44px;bottom:7px}
+ .bio-page .engineering-intro::before{width:285px;height:110px;bottom:-88px}
+}
+@media(prefers-reduced-motion:reduce){.bio-page .engineering-intro::before{animation:none}}
 </style>
 </head>
 <body class="bio-page">
@@ -18,10 +53,25 @@
 <a class="brand" href="/"><img src="/favicon.svg" width="47" height="47" alt=""><span>KORAX <small>TECNOLOGIA</small></span></a>
 <a class="social" href="https://www.instagram.com/usekorax/" aria-label="@usekorax, Instagram da Korax">@usekorax <span aria-hidden="true">↗</span></a>
 </header>
-<section class="intro">
-<div class="eyebrow"><span></span> SOLUÇÕES DIGITAIS PARA NEGÓCIOS</div>
-<h1>Tecnologia que <em>transforma negócios.</em></h1>
-<p>Encontre a solução ideal para sua empresa.</p>
+<section class="intro engineering-intro">
+<pre class="code-decor left" aria-hidden="true">import { vision } from './strategy';
+const solution = await build({
+  design: 'human',
+  architecture: 'scalable',
+  intelligence: true
+});
+export default solution;</pre>
+<pre class="code-decor right" aria-hidden="true">interface Technology {
+  software: Application[];
+  intelligence: Agent[];
+  connections: API[];
+}
+const future = develop(idea);</pre>
+<div class="intro-copy">
+<div class="eyebrow"><span class="bracket" aria-hidden="true">&lt;/&gt;</span> ENGENHARIA DE SOFTWARE &amp; IA</div>
+<h1>O futuro dos negócios. <em>Nós desenvolvemos.</em></h1>
+<p>Software. Inteligência artificial. Inovação.</p>
+</div>
 </section>
 </div>
 <nav class="portal-grid" aria-label="Explore as soluções Korax">
