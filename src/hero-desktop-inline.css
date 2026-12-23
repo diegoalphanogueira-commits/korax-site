@@ -13,3 +13,9 @@
     color: #72cfff;
   }
 }
+
+
+/* Fotografia editorial da Korax; a apresentação original permanece em primeiro plano. */
+.v6-hero::before{content:"";position:absolute;inset:0 0 auto;height:700px;pointer-events:none;background:linear-gradient(180deg,rgba(1,7,33,.80),rgba(1,7,33,.82) 55%,#031038 99%),url('/media/editorial/korax-atendimento.webp') center 38% / cover no-repeat}
+.v6-hero .v6-hero-inner{position:relative}
+@media(max-width:680px){.v6-hero::before{height:650px;background-position:center,center top}}
