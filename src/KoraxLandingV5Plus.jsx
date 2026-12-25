@@ -253,9 +253,7 @@ function ProfessionalFooter() {
   ]
 
   const socials = [
-    ['IG', 'Instagram', '#'],
-    ['IN', 'LinkedIn', '#'],
-    ['YT', 'YouTube', '#'],
+    ['IG', 'Instagram', 'https://www.instagram.com/usekorax/'],
   ]
 
   return (
@@ -290,13 +288,14 @@ function ProfessionalFooter() {
             <a href="#especialista">Diego Nogueira <ArrowUpRight size={14} /></a>
             <div className="v5plus-socials">
               {socials.map(([mark, label, href]) => (
-                <a key={label} href={href} aria-label={label} title={`${label} — link será adicionado`}><span>{mark}</span></a>
+                <a key={label} href={href} aria-label={label} title={label}><span>{mark}</span></a>
               ))}
             </div>
           </div>
         </div>
 
         <nav className="v5plus-footer-discovery" aria-label="Páginas da Korax">
+          <a href="/sobre/">Sobre a Korax Tecnologia</a>
           <a href="/bio/">Conheça a Korax</a>
           <a href="/corretoras-de-seguros/">Korax para corretoras de seguros</a>
           <a href="/software-house/">Software House Korax</a>
