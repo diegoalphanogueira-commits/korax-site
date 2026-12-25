@@ -296,8 +296,15 @@ function ProfessionalFooter() {
           </div>
         </div>
 
+        <nav className="v5plus-footer-discovery" aria-label="Páginas da Korax">
+          <a href="/bio/">Conheça a Korax</a>
+          <a href="/corretoras-de-seguros/">Korax para corretoras de seguros</a>
+          <a href="/software-house/">Software House Korax</a>
+          <a href="/projetos/">Projetos personalizados</a>
+          <a href="/blog/">Blog Korax</a>
+        </nav>
         <div className="v5plus-footer-bottom">
-          <span>© {new Date().getFullYear()} Korax. Todos os direitos reservados.</span>
+          <span>© {new Date().getFullYear()} Korax Tecnologia LTDA. Todos os direitos reservados.</span>
           <div><a href="/politica-de-privacidade/">Política de Privacidade</a><a href="/termos-de-servico/">Termos de Serviço</a><a href="/exclusao-de-dados/">Exclusão de Dados</a></div>
         </div>
       </div>
