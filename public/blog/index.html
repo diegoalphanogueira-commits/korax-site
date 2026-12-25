@@ -5,6 +5,103 @@
 @media(max-width:700px){nav.mainnav{padding:12px 15px;gap:8px}.brand{font-size:22px;gap:7px}.brand img{width:32px;height:32px}.navlinks{gap:9px;font-size:12px}.navlinks .nav-cta{padding:7px 10px}.wrap{padding:16px 14px 44px}.hero{grid-template-columns:minmax(0,1fr);gap:22px;padding:23px 19px;border-radius:19px}.hero h1{font-size:clamp(33px,9vw,44px)}.hero .intro{font-size:16px;margin:12px 0 14px}.hero .topics{margin-bottom:17px;gap:5px}.topics span{padding:3px 7px;font-size:11px}.hero .btn{padding:10px 14px}.feature-info{padding:15px 16px 17px}.feature-title{font-size:21px}.categorybar{align-items:flex-start;flex-direction:column;padding:12px;margin:16px 0 28px;gap:9px}.categorylinks{justify-content:flex-start;gap:6px}.categorylinks a{padding:8px 9px;font-size:12px}.section-heading{align-items:flex-start;flex-direction:column;gap:8px;margin-bottom:14px}.section-heading p{font-size:14px}.section-tag{display:none}.article-grid{grid-template-columns:minmax(0,1fr);gap:15px}.article-card .meta{margin:14px 15px 6px}.article-card h3{font-size:21px;margin:0 15px 9px}.article-card p:not(.meta){margin:0 15px 13px}.article-card .btn{margin:auto 15px 15px}.section-block{margin-bottom:32px}.listing{padding:14px}.news-visual{padding:15px;gap:9px}.news-visual svg{max-height:120px}.bottom-cta{flex-direction:column;align-items:flex-start;padding:24px;gap:18px}.bottom-cta p{font-size:15px}}
 @media(max-width:340px){.navlinks{gap:6px}.navlinks .nav-cta{font-size:11px;padding:7px}.brand{font-size:20px}.brand img{width:28px;height:28px}.hero{padding:20px 16px}.categorylinks a{white-space:normal}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.article-card{transition:none}.article-card:hover{transform:none}}
+
+/* Refinamento editorial: proporções de leitura em telas grandes e compactas. */
+@media(min-width:701px){
+ .wrap{padding-top:24px}
+ .hero{padding:32px;gap:28px;border-radius:22px}
+ .hero h1{font-size:clamp(35px,4.6vw,55px)}
+ .hero .intro{font-size:clamp(16px,1.5vw,19px);line-height:1.55;margin:16px 0 17px}
+ .hero .topics{margin-bottom:18px}
+ .feature-info{padding:16px 19px 19px}
+ .feature-title{font-size:clamp(19px,2vw,24px);margin:8px 0 6px}
+ .feature-link{margin-top:8px}
+ .categorybar{margin:16px 0 29px;padding:12px 16px}
+ .section-block{margin-bottom:38px}
+ .section-heading{margin-bottom:16px}
+ .article-grid{gap:18px}
+ .article-card h3{font-size:19px}
+ .article-card .meta{margin-top:14px}
+ .article-card p:not(.meta){font-size:14px;line-height:1.52}
+}
+@media(min-width:701px) and (max-width:850px){
+ .hero{padding:24px;gap:20px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .hero h1{font-size:34px}
+ .hero .topics{gap:5px}
+ .topics span{font-size:11px;padding:4px 7px}
+ .feature-info{padding:14px}
+ .section-heading h2{font-size:28px}
+}
+/* No celular, o destaque não fica dentro de um painel alto. Os artigos
+   viram cards compactos com foto e texto lado a lado. */
+@media(max-width:700px){
+ nav.mainnav{padding:10px 15px}
+ .brand{font-size:21px}
+ .brand img{width:30px;height:30px}
+ .navlinks{font-size:12px;gap:8px}
+ .navlinks .nav-cta{padding:8px 10px}
+ .wrap{padding:12px 13px 36px}
+ .hero{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:0;background:none;border-radius:0;box-shadow:none;overflow:visible}
+ .hero:before{display:none}
+ .hero-copy{padding:20px 18px 19px;border-radius:17px;background:radial-gradient(ellipse at 91% 7%,#164cb2,transparent 62%),linear-gradient(130deg,#010b36,#0a255a);box-shadow:0 9px 22px #010b361c}
+ .kicker{font-size:10px;letter-spacing:1.05px;gap:7px;margin:0 0 11px;line-height:1.35}
+ .kicker:before{width:6px;height:6px;flex:none}
+ .hero h1{font-size:clamp(28px,7.8vw,38px);line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+ .hero .intro{font-size:14px;line-height:1.48;margin:11px 0 14px;max-width:530px}
+ .hero .topics{display:none}
+ .hero .btn{padding:10px 13px;font-size:13px;border-radius:8px;box-shadow:none}
+ .feature{display:grid;grid-template-columns:minmax(96px,35%) minmax(0,1fr);align-items:stretch;border-radius:14px;box-shadow:0 5px 15px #1020440c;min-width:0}
+ .feature img{width:100%;height:100%;min-height:132px;object-fit:cover;object-position:center;aspect-ratio:auto}
+ .feature-info{padding:11px 12px 12px;min-width:0;align-self:center}
+ .feature-label{font-size:9px;letter-spacing:.45px;padding:3px 6px}
+ .feature-title{font-size:clamp(15px,4.15vw,19px);line-height:1.25;letter-spacing:-.018em;margin:6px 0 5px}
+ .feature-meta{font-size:10px;line-height:1.4}
+ .feature-link{font-size:12px;margin-top:6px}
+ .categorybar{display:block;padding:10px 10px 11px;margin:13px 0 23px;border-radius:12px;box-shadow:0 4px 13px #10204409}
+ .category-label{display:block;font-size:10px;letter-spacing:.7px;margin:0 2px 8px}
+ .categorylinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .categorylinks a{min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:4px;white-space:normal;font-size:10.5px;line-height:1.25;padding:8px 5px;border-radius:7px}
+ .cat-icon{width:17px;height:17px;font-size:11px}
+ .section-heading{margin-bottom:12px;gap:4px}
+ .section-heading h2{font-size:24px;line-height:1.2;margin-bottom:5px;letter-spacing:-.03em}
+ .section-heading p{font-size:13px;line-height:1.45}
+ .section-block{margin-bottom:27px}
+ .article-grid{gap:10px}
+ .article-card{display:grid;grid-template-columns:minmax(80px,31%) minmax(0,1fr);grid-template-rows:auto auto auto auto;gap:5px 11px;align-items:start;padding:10px;border-radius:13px;box-shadow:0 4px 13px #10204408}
+ .article-card:hover{transform:none}
+ .article-card>a:first-child{grid-column:1;grid-row:1 / span 4;align-self:start;border-radius:9px;overflow:hidden}
+ .article-card .cover{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:9px}
+ .article-card .meta,.article-card h3,.article-card p:not(.meta),.article-card .btn{grid-column:2;min-width:0;margin:0}
+ .article-card .meta{font-size:10px;line-height:1.35;letter-spacing:0}
+ .article-card h3{font-size:16px;line-height:1.25;letter-spacing:-.015em}
+ .article-card p:not(.meta){font-size:12px;line-height:1.42;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ .article-card .btn{justify-self:start;padding:4px 0;background:transparent;border:0;font-size:12px;line-height:1.3}
+ .article-card .btn:hover{color:#003b9c;background:transparent;text-decoration:underline}
+ .listing{padding:11px;border-radius:13px}
+ .listing .meta{font-size:11px}
+ .listing h3{font-size:19px}
+ .listing p:not(.meta){font-size:13px;line-height:1.45}
+ .news-visual{padding:15px}
+ .news-visual strong{font-size:22px}
+ .news-visual small{font-size:10px}
+ .bottom-cta{padding:21px 17px;border-radius:16px;gap:14px}
+ .bottom-cta h2{font-size:25px;line-height:1.18}
+ .bottom-cta p{font-size:14px;line-height:1.5}
+ footer{padding:17px 13px;font-size:12px}
+}
+@media(max-width:340px){
+ .wrap{padding-left:10px;padding-right:10px}
+ .hero-copy{padding:17px 14px}
+ .hero h1{font-size:27px}
+ .feature{grid-template-columns:90px minmax(0,1fr)}
+ .feature-info{padding:9px}
+ .feature-title{font-size:14px}
+ .feature-meta{font-size:9.5px}
+ .article-card{grid-template-columns:80px minmax(0,1fr);gap:4px 9px;padding:9px}
+ .article-card h3{font-size:15px}
+ .categorylinks a{font-size:10px;padding:7px 4px}
+}
+@media(prefers-reduced-motion:reduce){.article-card:hover{transform:none}}
 </style></head><body><header><nav class="mainnav" aria-label="Menu principal"><a class="brand" href="/"><img src="/favicon.svg" alt="">Korax</a><div class="navlinks"><a href="/blog/" aria-current="page">Blog</a><a class="nav-cta" href="/">Conheça a Korax →</a></div></nav></header>
 <main class="wrap"><section class="hero" aria-labelledby="blog-heading"><div class="hero-copy"><p class="kicker">Blog Korax · Tecnologia e inovação</p><h1 id="blog-heading">Tecnologia que <span>move negócios.</span></h1><p class="intro">Notícias, tendências e guias práticos para empresas que querem evoluir, vender melhor e transformar a operação com tecnologia.</p><div class="topics" aria-label="Temas em destaque"><span>Inteligência artificial</span><span>Automação</span><span>Gestão e vendas</span><span>Inovação</span></div><a class="btn" href="#tecnologia">Explorar artigos ↓</a></div><a class="feature" href="/blog/tecnologia-para-empresas-2027/" aria-label="Artigo em destaque: Tecnologia para empresas em 2027: o que priorizar nos primeiros 90 dias"><img class="cover" src="/media/editorial/tecnologia-para-empresas-2027-foto.jpg" alt="Equipe em reunião de planejamento em um escritório com janelas amplas" width="1200" height="630" decoding="async" fetchpriority="high"><div class="feature-info"><span class="feature-label">Guia em destaque</span><span class="feature-title">Tecnologia para empresas em 2027: o que priorizar nos primeiros 90 dias</span><span class="feature-meta">Tendências · 25/12/2026</span><span class="feature-link">Ler artigo →</span></div></a></section>
 <nav class="categorybar" aria-label="Categorias do blog"><span class="category-label">Explore por tema</span><div class="categorylinks"><a href="#tecnologia"><span class="cat-icon" aria-hidden="true">✦</span>Tecnologia e negócios</a><a href="#noticias"><span class="cat-icon" aria-hidden="true">≡</span>Notícias e tendências</a><a href="#seguros"><span class="cat-icon" aria-hidden="true">✓</span>Seguros e corretoras</a></div></nav>
