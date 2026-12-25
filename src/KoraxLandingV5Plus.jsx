@@ -301,6 +301,9 @@ function ProfessionalFooter() {
           <a href="/corretoras-de-seguros/">Korax para corretoras de seguros</a>
           <a href="/software-house/">Software House Korax</a>
           <a href="/projetos/">Projetos personalizados</a>
+          <a href="/crm-whatsapp/">CRM para WhatsApp</a>
+          <a href="/agente-de-ia-para-whatsapp/">Agente de IA para WhatsApp</a>
+          <a href="/pagina-de-contato/">Contato Korax</a>
           <a href="/blog/">Blog Korax</a>
         </nav>
         <div className="v5plus-footer-bottom">
