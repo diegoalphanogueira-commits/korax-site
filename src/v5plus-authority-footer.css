@@ -40,3 +40,9 @@
 @media(max-width:680px){
   .v5plus-founder{padding:78px 0}.v5plus-founder-grid{gap:34px}.v5plus-founder-photo{min-height:430px;border-radius:26px}.v5plus-founder-photo img{min-height:430px}.v5plus-founder-fallback{padding:28px}.v5plus-founder-fallback>span{width:94px;height:94px;border-radius:25px;font-size:32px}.v5plus-founder-badge{left:15px;right:15px;bottom:15px}.v5plus-founder-copy h2{font-size:42px}.v5plus-founder-copy .v5plus-founder-intro{font-size:16px}.v5plus-founder-copy>p{font-size:14px;line-height:1.72}.v5plus-founder-pillars{grid-template-columns:1fr;margin-top:34px}.v5plus-founder-pillars article:last-child{grid-column:auto}.v5plus-founder-thesis{padding:17px}.v5plus-founder-pills span{font-size:9px}.v5plus-footer{padding-top:58px}.v5plus-footer-top{grid-template-columns:1fr;gap:35px;padding-bottom:42px}.v5plus-footer-brand{grid-row:auto}.v5plus-footer-col.contact{grid-column:auto}.v5plus-footer-brand h3{font-size:25px}.v5plus-footer-bottom{align-items:flex-start;flex-direction:column}.v5plus-footer-bottom>div{flex-wrap:wrap;gap:14px}
 }
+
+/* Caminhos públicos e descritivos para as páginas institucionais. */
+.v5plus-footer-discovery{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px 24px;padding:18px 0 0;position:relative}
+.v5plus-footer-discovery>a{color:#b9c9e8;font-size:12px;line-height:1.6;text-decoration:underline;text-underline-offset:3px}
+.v5plus-footer-discovery>a:hover,.v5plus-footer-discovery>a:focus-visible{color:#fff}
+@media(max-width:680px){.v5plus-footer-discovery{justify-content:flex-start;gap:10px 18px}}
