@@ -301,6 +301,8 @@ function ProfessionalFooter() {
           <a href="/software-house/">Software House Korax</a>
           <a href="/projetos/">Projetos personalizados</a>
           <a href="/crm-whatsapp/">CRM para WhatsApp</a>
+          <a href="/atendimento-whatsapp-multiplos-atendentes/">WhatsApp com múltiplos atendentes</a>
+          <a href="/cases/">Cases Korax</a>
           <a href="/agente-de-ia-para-whatsapp/">Agente de IA para WhatsApp</a>
           <a href="/pagina-de-contato/">Contato Korax</a>
           <a href="/blog/">Blog Korax</a>
