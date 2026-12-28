@@ -87,6 +87,37 @@
 .bio-page .brand-footer{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;align-items:center;justify-content:center;gap:10px}
 .bio-page .brand-footer>div,.bio-page .brand-footer>small{max-width:100%;text-align:center}
 .bio-page .brand-footer nav{justify-content:center;align-items:center;width:100%;gap:14px;flex-wrap:wrap}
+
+/* BIO CONNECT — Karina: isolated, local guided chat; no external dependencies. */
+.bio-page .karina-chat{margin-top:18px;border:1px solid #cbd9ee;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 8px 28px #0a193418}
+.karina-chat .kc-head{display:flex;align-items:center;gap:13px;padding:18px 22px;color:#fff;background:radial-gradient(ellipse at 100% 0,#15489f80,transparent 70%),#010b36}
+.karina-chat .kc-avatar{width:48px;height:48px;flex:none;display:grid;place-items:center;border-radius:15px;color:#fff;background:linear-gradient(145deg,#0057ff,#163f98);border:1px solid #8ab9ff70;box-shadow:0 4px 18px #0057ff50;font-size:23px;font-weight:800}
+.karina-chat .kc-head h2{font-size:20px;line-height:1.24;letter-spacing:-.025em}
+.karina-chat .kc-head p{font-size:12px;line-height:1.4;color:#c4d9ff;margin-top:3px}
+.karina-chat .kc-reset{flex:none;margin-left:auto;border:1px solid #749ad3;background:#142c5e;color:#fff;padding:9px 13px;font-size:12px;font-weight:650;border-radius:10px;min-height:44px}
+.karina-chat .kc-reset:hover{background:#204a91}.karina-chat .kc-reset:focus-visible{outline-color:#b4d3ff}
+.karina-chat .kc-body{padding:20px;background:linear-gradient(135deg,#f1f6ff,#f8faff)}
+.karina-chat .kc-log{display:flex;flex-direction:column;gap:10px;max-height:268px;overflow:auto;overscroll-behavior-y:contain;padding:2px 7px 8px 0;scrollbar-width:thin;scrollbar-color:#b9cce8 transparent}
+.karina-chat .kc-row{display:flex;align-items:flex-end;gap:8px;max-width:100%}
+.karina-chat .kc-row.visitor{justify-content:flex-end}
+.karina-chat .kc-mini{display:grid;place-items:center;border-radius:50%;background:#dce9ff;color:#104baf;width:29px;height:29px;flex:none;font-size:12px;font-weight:800}
+.karina-chat .kc-bubble{max-width:82%;padding:11px 14px;background:#fff;border:1px solid #d6e2f4;border-radius:14px 14px 14px 4px;color:#142c4d;font-size:14px;line-height:1.55;overflow-wrap:anywhere;box-shadow:0 2px 5px #0a193408}
+.karina-chat .visitor .kc-bubble{background:#0755d8;color:#fff;border-color:#0755d8;border-radius:14px 14px 4px 14px}
+.karina-chat .kc-panel{border-top:1px solid #d6e2f4;padding:17px 20px 14px;background:#fff}
+.karina-chat .kc-caption{font-size:11px;font-weight:750;letter-spacing:.07em;text-transform:uppercase;color:#48628e;margin-bottom:8px}
+.karina-chat .kc-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.karina-chat .kc-button{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:10px 12px;border:1px solid #b4c8e7;border-radius:11px;background:#f8fbff;color:#15478f;font-size:14px;font-weight:650;text-align:left;line-height:1.3;overflow-wrap:anywhere}
+.karina-chat .kc-button:hover{background:#e9f2ff;border-color:#0755d8}
+.karina-chat .kc-button.primary{background:#0755d8;color:white;border-color:#0755d8}
+.karina-chat .kc-button.primary:hover{background:#0346b9}.karina-chat .kc-arrow{flex:none;font-size:17px;line-height:1}
+.karina-chat .kc-foot{margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.karina-chat .kc-foot p{font-size:11px;line-height:1.5;color:#52617a;max-width:80%}
+.karina-chat .kc-foot a{color:#0750bd;text-decoration:underline;text-underline-offset:2px}
+.karina-chat .kc-back{padding:7px 10px;min-height:44px;background:#edf3fd;color:#194e96;border:1px solid #c4d4ed;border-radius:9px;font-size:12px;font-weight:650;white-space:nowrap}
+.karina-chat button[hidden]{display:none!important}
+.karina-chat .kc-noscript{padding:18px;font-size:14px}.karina-chat .kc-noscript a{color:#0755d8;text-decoration:underline}
+@media(max-width:600px){.bio-page .karina-chat{margin-top:13px;border-radius:15px}.karina-chat .kc-head{padding:14px 13px;gap:10px}.karina-chat .kc-avatar{width:40px;height:40px;border-radius:12px;font-size:20px}.karina-chat .kc-head h2{font-size:17px}.karina-chat .kc-head p{font-size:11px}.karina-chat .kc-reset{padding:7px 9px;font-size:11px}.karina-chat .kc-body{padding:14px 11px}.karina-chat .kc-log{max-height:240px}.karina-chat .kc-bubble{max-width:87%;padding:10px 11px;font-size:13.5px}.karina-chat .kc-panel{padding:13px 12px 12px}.karina-chat .kc-choices{grid-template-columns:1fr;gap:7px}.karina-chat .kc-button{font-size:13.5px}.karina-chat .kc-foot p{max-width:100%}.karina-chat .kc-foot{gap:8px}}
+
 </style>
 </head>
 <body class="bio-page">
@@ -137,6 +168,23 @@ const future = develop(idea);</pre>
 </a>
 <!-- Futuro treinamento: adicionar novo card apenas quando a página estiver publicada. -->
 </nav>
+
+<section class="karina-chat" aria-labelledby="kc-title">
+  <div class="kc-head">
+    <span class="kc-avatar" aria-hidden="true">K</span>
+    <div><h2 id="kc-title">Converse com a Karina</h2><p>Assistente virtual · atendimento guiado</p></div>
+    <button type="button" class="kc-reset" hidden aria-label="Reiniciar conversa">Reiniciar</button>
+  </div>
+  <div class="kc-body" hidden>
+    <div class="kc-log" role="log" aria-label="Conversa com Karina" aria-live="polite" aria-relevant="additions text" tabindex="0"></div>
+  </div>
+  <div class="kc-panel" hidden>
+    <p class="kc-caption" id="kc-choice-label">Escolha uma resposta</p>
+    <div class="kc-choices" role="group" aria-labelledby="kc-choice-label"></div>
+    <div class="kc-foot"><p>As escolhas ficam nesta página. Você decide se deseja enviar o resumo pelo WhatsApp. <a href="/politica-de-privacidade/">Privacidade</a></p><button type="button" class="kc-back" hidden>Voltar</button></div>
+  </div>
+  <noscript><p class="kc-noscript">Olá! Ative o JavaScript para conversar com a Karina ou <a href="https://wa.me/5511970349654?text=Ol%C3%A1%2C%20vim%20pelo%20link%20da%20bio%20e%20gostaria%20de%20conhecer%20a%20Korax.">fale com a equipe pelo WhatsApp</a>.</p></noscript>
+</section>
 <footer class="brand-footer"><div><strong>KORAX TECNOLOGIA LTDA</strong><span>CNPJ 70.740.326/0001-30 · São Paulo, SP</span></div><nav aria-label="Links institucionais"><a href="/">Site oficial</a><a href="https://www.instagram.com/usekorax/">Instagram</a><a href="/politica-de-privacidade/">Privacidade</a></nav><small>© 2026 Korax. Todos os direitos reservados.</small></footer>
 </main>
 <script>
@@ -171,4 +219,92 @@ const future = develop(idea);</pre>
   sync();
 })();
 </script>
+
+<script>
+(function(){
+  'use strict';
+  var chat=document.querySelector('.karina-chat');
+  if(!chat) return;
+  var log=chat.querySelector('.kc-log'), choices=chat.querySelector('.kc-choices'), reset=chat.querySelector('.kc-reset'), back=chat.querySelector('.kc-back'), caption=chat.querySelector('.kc-caption');
+  var start='Olá! Eu sou a Karina, assistente virtual da Korax. 😊 Não sabe por onde começar? Vou te ajudar a encontrar a solução ideal. O que você procura?';
+  var history=[], node='start';
+  var flows={
+    start:{say:start,options:[
+      ['Melhorar o atendimento e as vendas','business'],
+      ['Tenho uma corretora de seguros','insurance'],
+      ['Desenvolver um projeto personalizado','project'],
+      ['Ainda não sei / quero orientação','help'],
+      ['Falar com a equipe','human']
+    ]},
+    business:{say:'Ótimo! A Korax reúne atendimento pelo WhatsApp, CRM e automações. Qual é sua principal necessidade hoje?',options:[
+      ['Centralizar WhatsApps e equipe','businessDone'],
+      ['Organizar vendas e oportunidades','businessDone'],
+      ['Automatizar atendimento com IA','businessDone'],
+      ['Conhecer todos os recursos','businessDone']
+    ]},
+    insurance:{say:'Temos uma solução específica para corretoras de seguros, com gestão comercial, carteira e atendimento organizado. O que você quer melhorar?',options:[
+      ['Gestão da equipe e WhatsApps','insuranceDone'],
+      ['Organização da carteira e oportunidades','insuranceDone'],
+      ['Processos de venda e pós-venda','insuranceDone'],
+      ['Ver uma demonstração','insuranceDone']
+    ]},
+    project:{say:'Vamos transformar sua ideia em tecnologia! Qual solução você tem em mente?',options:[
+      ['Site ou landing page','projectStage'],
+      ['Aplicativo','projectStage'],
+      ['Software ou sistema de gestão','projectStage'],
+      ['Automação ou integração','projectStage'],
+      ['Agente de inteligência artificial','projectStage'],
+      ['Outro projeto','projectStage']
+    ]},
+    projectStage:{say:'Perfeito! E em qual fase está seu projeto?',options:[
+      ['Tenho uma ideia inicial','projectDone'],
+      ['Já tenho os requisitos definidos','projectDone'],
+      ['Quero melhorar um sistema existente','projectDone']
+    ]},
+    help:{say:'Sem problema! Para te orientar melhor, qual desafio está mais próximo do seu momento?',options:[
+      ['Recebo muitos contatos e quero organizar','business'],
+      ['Quero reduzir tarefas manuais','project'],
+      ['Preciso de um sistema ou aplicativo','project'],
+      ['Quero avaliar possibilidades com a equipe','human']
+    ]},
+    businessDone:{say:'Pelo que você contou, vale conhecer a plataforma comercial Korax. Podemos te mostrar como ela se encaixa na sua operação.',page:['Conhecer a plataforma','/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
+    insuranceDone:{say:'A solução Korax para corretoras pode fazer sentido para esse desafio. Veja como funciona ou solicite uma conversa com a equipe.',page:['Conhecer a solução para corretoras','/corretoras-de-seguros/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
+    projectDone:{say:'Entendi! Já temos um ponto de partida para seu projeto. Podemos conversar sobre o escopo e montar uma proposta sob medida.',page:['Preencher briefing do projeto','/projetos/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
+    human:{say:'Claro! Posso te encaminhar para a equipe comercial. O WhatsApp abrirá com uma mensagem pronta para você revisar e enviar.'}
+  };
+  function message(content, visitor) {
+    var row=document.createElement('div'); row.className='kc-row'+(visitor?' visitor':'');
+    if(!visitor){var avatar=document.createElement('span');avatar.className='kc-mini';avatar.setAttribute('aria-hidden','true');avatar.textContent='K';row.appendChild(avatar);}
+    var bubble=document.createElement('div');bubble.className='kc-bubble';
+    var speaker=document.createElement('span');speaker.style.cssText='position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)';speaker.textContent=visitor?'Você: ':'Karina: ';bubble.appendChild(speaker);
+    bubble.appendChild(document.createTextNode(content));row.appendChild(bubble);log.appendChild(row);
+  }
+  function control(label,action,href,primary){
+    var item=document.createElement(href?'a':'button');item.className='kc-button'+(primary?' primary':'');
+    item.appendChild(document.createTextNode(label));var arrow=document.createElement('span');arrow.className='kc-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent=href?'↗':'›';item.appendChild(arrow);
+    if(href){item.href=href;if(href.indexOf('https://wa.me/')===0){item.target='_blank';item.rel='noopener noreferrer';item.setAttribute('aria-label',label+' (abre o WhatsApp)');}}
+    else{item.type='button';item.addEventListener('click',action);}
+    choices.appendChild(item);
+  }
+  function handoff(){
+    var answers=history.map(function(h){return '• '+h.answer;});
+    var text='Olá, vim pelo link da bio da Korax e gostaria de conversar com a equipe.'+(answers.length?'\n\nResumo da conversa com Karina:\n'+answers.join('\n'):'');
+    return 'https://wa.me/5511970349654?text='+encodeURIComponent(text);
+  }
+  function draw(focus){
+    log.replaceChildren();choices.replaceChildren();message(start,false);
+    history.forEach(function(h){message(h.answer,true);message(flows[h.to].say,false);});
+    var flow=flows[node];caption.textContent=flow.options?'Escolha uma resposta':'Como você prefere continuar?';
+    if(flow.options) flow.options.forEach(function(opt){control(opt[0],function(){history.push({from:node,to:opt[1],answer:opt[0]});node=opt[1];draw(true);});});
+    else{control('Continuar pelo WhatsApp',null,handoff(),true);if(flow.page)control(flow.page[0],null,flow.page[1],false);}
+    back.hidden=history.length===0; reset.hidden=history.length===0;
+    log.scrollTop=log.scrollHeight;
+    if(focus&&choices.firstElementChild)choices.firstElementChild.focus({preventScroll:true});
+  }
+  reset.addEventListener('click',function(){history=[];node='start';draw(true);});
+  back.addEventListener('click',function(){if(history.length){node=history.pop().from;draw(true);}});
+  chat.querySelector('.kc-body').hidden=false;chat.querySelector('.kc-panel').hidden=false;draw(false);
+})();
+</script>
+
 </body></html>
