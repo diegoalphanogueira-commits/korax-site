@@ -118,6 +118,60 @@
 .karina-chat .kc-noscript{padding:18px;font-size:14px}.karina-chat .kc-noscript a{color:#0755d8;text-decoration:underline}
 @media(max-width:600px){.bio-page .karina-chat{margin-top:13px;border-radius:15px}.karina-chat .kc-head{padding:14px 13px;gap:10px}.karina-chat .kc-avatar{width:40px;height:40px;border-radius:12px;font-size:20px}.karina-chat .kc-head h2{font-size:17px}.karina-chat .kc-head p{font-size:11px}.karina-chat .kc-reset{padding:7px 9px;font-size:11px}.karina-chat .kc-body{padding:14px 11px}.karina-chat .kc-log{max-height:240px}.karina-chat .kc-bubble{max-width:87%;padding:10px 11px;font-size:13.5px}.karina-chat .kc-panel{padding:13px 12px 12px}.karina-chat .kc-choices{grid-template-columns:1fr;gap:7px}.karina-chat .kc-button{font-size:13.5px}.karina-chat .kc-foot p{max-width:100%}.karina-chat .kc-foot{gap:8px}}
 
+
+/* BIO CONNECT 02 — visual lighter and more spacious, especially iPhone. */
+.bio-page .karina-chat{border-radius:21px;box-shadow:0 5px 20px #162c4f0c;border-color:#d9e3f1;margin-top:22px}
+.karina-chat .kc-head{color:#122b54;background:#fff;padding:17px 20px;border-bottom:1px solid #e6edf6;gap:11px}
+.karina-chat .kc-head h2{font-size:19px;font-weight:770}
+.karina-chat .kc-head p{color:#526b8b;font-size:12px}
+.karina-chat .kc-avatar{width:43px;height:43px;border-radius:50%;background:linear-gradient(140deg,#0057ff,#214da8);box-shadow:0 3px 10px #0755d829;border:0;font-size:19px}
+.karina-chat .kc-reset{background:#f3f7fd;color:#225397;border:0;border-radius:9px}
+.karina-chat .kc-reset:hover{background:#e5eeff}.karina-chat .kc-reset:focus-visible{outline-color:#0755d8}
+.karina-chat .kc-body{background:#f5f8fd;padding:15px 18px}
+.karina-chat .kc-log{gap:9px;max-height:248px;padding-right:3px}
+.karina-chat .kc-mini{width:25px;height:25px;background:#e0ebff;color:#2353a2;font-size:11px}
+.karina-chat .kc-bubble{font-size:14px;line-height:1.48;border:0;box-shadow:0 1px 4px #0a19340c;max-width:88%;padding:10px 13px}
+.karina-chat .kc-panel{padding:16px 19px 14px;border-top:1px solid #eef2f8}
+.karina-chat .kc-caption{font-size:12px;text-transform:none;letter-spacing:0;color:#597090;font-weight:600;margin-bottom:9px}
+.karina-chat .kc-choices{gap:9px 10px}
+.karina-chat .kc-button{background:#f2f6fc;border:1px solid #e2ebf7;color:#174d9b;font-weight:620;min-height:46px;padding:10px 13px;border-radius:11px}
+.karina-chat .kc-button:hover{background:#e5efff;border-color:#bcd2f5}
+.karina-chat .kc-button.primary{background:#0755d8;border-color:#0755d8;color:#fff}
+.karina-chat .kc-button.primary:hover{background:#0346b9}
+.karina-chat .kc-human{grid-column:1/-1;justify-content:center;background:#fff;border-color:transparent;min-height:44px;color:#1c58b5;font-weight:650}
+.karina-chat .kc-human:hover{background:#f2f6fc;border-color:transparent}
+.karina-chat .kc-foot{border-top:1px solid #edf1f7;margin-top:9px;padding-top:10px}
+.karina-chat .kc-foot p{font-size:11px;color:#667891}
+.karina-chat .kc-back{background:#f3f7fd;border:0}
+.bio-page .portal-grid{gap:18px}
+.bio-page .portal-card{box-shadow:0 3px 12px #0b2b540a;border-color:#dce5f1}
+.bio-page .card-content{gap:6px}
+.bio-page .card-content p{margin-bottom:6px}
+.bio-page .portal-card:not(:first-child) .card-action{background:#edf4ff;border:1px solid #d9e7fb;color:#1453ac}
+.bio-page .portal-card:not(:first-child):hover .card-action{background:#e1edff}
+.bio-page .portal-card:not(:first-child) .card-action::before{background:linear-gradient(110deg,transparent 26%,#fff7 49%,transparent 70%)}
+@media(max-width:600px){
+ .bio-page .portal-grid{gap:13px}
+ .bio-page .card-content{padding:13px 14px 15px}
+ .bio-page .card-content h2{font-size:19px}
+ .bio-page .card-content p{font-size:13px;line-height:1.45}
+ .bio-page .karina-chat{margin-top:17px;border-radius:17px}
+ .karina-chat .kc-head{padding:13px 14px}
+ .karina-chat .kc-avatar{width:39px;height:39px;font-size:18px}
+ .karina-chat .kc-head h2{font-size:17px}
+ .karina-chat .kc-head p{font-size:11px}
+ .karina-chat .kc-body{padding:13px 12px}
+ .karina-chat .kc-log{max-height:224px}
+ .karina-chat .kc-bubble{font-size:13.5px;padding:10px 11px;max-width:88%}
+ .karina-chat .kc-panel{padding:13px 12px 12px}
+ .karina-chat .kc-choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .karina-chat .kc-button{padding:11px 10px;font-size:13px;min-height:48px;gap:5px}
+ .karina-chat .kc-human{min-height:44px}
+ .karina-chat .kc-foot p{font-size:11px}
+ .karina-chat .kc-choices:has(.primary){grid-template-columns:1fr}
+}
+@media(max-width:350px){.karina-chat .kc-button{font-size:12px;padding:9px 8px}}
+
 </style>
 </head>
 <body class="bio-page">
@@ -152,19 +206,19 @@ const future = develop(idea);</pre>
 <nav class="portal-grid" aria-label="Explore as soluções Korax">
 <a class="portal-card" href="/?utm_source=instagram&amp;utm_medium=bio">
 <span class="card-motion-photo"><img src="/media/bio/panorama-empresas.webp" width="1200" height="300" alt="" fetchpriority="high"></span>
-<div class="card-content"><span class="tag">Plataforma comercial</span><h2>Korax para empresas</h2><p>Centralize seus WhatsApps, organize os atendimentos e acompanhe suas vendas.</p><span class="card-action">Conheça a plataforma <span aria-hidden="true">↗</span></span></div>
+<div class="card-content"><span class="tag">Plataforma comercial</span><h2>Korax para empresas</h2><p>WhatsApp, atendimento e CRM em um só lugar.</p><span class="card-action">Conheça a plataforma <span aria-hidden="true">↗</span></span></div>
 </a>
 <a class="portal-card" href="/corretoras-de-seguros/?utm_source=instagram&amp;utm_medium=bio">
 <span class="card-motion-photo"><img src="/media/bio/panorama-seguros.webp" width="1200" height="300" alt=""></span>
-<div class="card-content"><span class="tag">Solução especializada</span><h2>Korax para corretoras de seguros</h2><p>Proteja sua carteira de clientes e gerencie a operação, do lead ao pós-venda.</p><span class="card-action">Conheça a solução <span aria-hidden="true">↗</span></span></div>
+<div class="card-content"><span class="tag">Solução especializada</span><h2>Korax para corretoras de seguros</h2><p>Gestão da carteira, vendas e pós-venda.</p><span class="card-action">Conheça a solução <span aria-hidden="true">↗</span></span></div>
 </a>
 <a class="portal-card project-card" href="/projetos/?utm_source=instagram&amp;utm_medium=bio">
 <span class="card-motion-photo"><img src="/media/bio/panorama-projetos.webp" width="1200" height="300" alt="" loading="lazy"></span>
-<div class="card-content"><span class="tag">Desenvolvimento sob medida</span><h2>Transforme sua ideia em tecnologia.</h2><p>Sites, aplicativos, softwares, sistemas, automações e inteligência artificial.</p><span class="card-action">Iniciar meu projeto <span aria-hidden="true">↗</span></span></div>
+<div class="card-content"><span class="tag">Desenvolvimento sob medida</span><h2>Transforme sua ideia em tecnologia.</h2><p>Sites, apps, sistemas, automações e IA.</p><span class="card-action">Iniciar meu projeto <span aria-hidden="true">↗</span></span></div>
 </a>
 <a class="portal-card" href="/blog/?utm_source=instagram&amp;utm_medium=bio">
 <span class="card-motion-photo"><img src="/media/bio/panorama-blog.webp" width="1200" height="300" alt="" loading="lazy"></span>
-<div class="card-content"><span class="tag">Conteúdo e tendências</span><h2>Blog da Korax</h2><p>Tecnologia, inteligência artificial e estratégias para o seu negócio.</p><span class="card-action">Explorar o blog <span aria-hidden="true">↗</span></span></div>
+<div class="card-content"><span class="tag">Conteúdo e tendências</span><h2>Blog da Korax</h2><p>Tecnologia e negócios, sem complicação.</p><span class="card-action">Explorar o blog <span aria-hidden="true">↗</span></span></div>
 </a>
 <!-- Futuro treinamento: adicionar novo card apenas quando a página estiver publicada. -->
 </nav>
@@ -172,16 +226,16 @@ const future = develop(idea);</pre>
 <section class="karina-chat" aria-labelledby="kc-title">
   <div class="kc-head">
     <span class="kc-avatar" aria-hidden="true">K</span>
-    <div><h2 id="kc-title">Converse com a Karina</h2><p>Assistente virtual · atendimento guiado</p></div>
+    <div><h2 id="kc-title">Converse com a Karina</h2><p>Assistente virtual · Korax</p></div>
     <button type="button" class="kc-reset" hidden aria-label="Reiniciar conversa">Reiniciar</button>
   </div>
   <div class="kc-body" hidden>
     <div class="kc-log" role="log" aria-label="Conversa com Karina" aria-live="polite" aria-relevant="additions text" tabindex="0"></div>
   </div>
   <div class="kc-panel" hidden>
-    <p class="kc-caption" id="kc-choice-label">Escolha uma resposta</p>
+    <p class="kc-caption" id="kc-choice-label">Escolha uma opção</p>
     <div class="kc-choices" role="group" aria-labelledby="kc-choice-label"></div>
-    <div class="kc-foot"><p>As escolhas ficam nesta página. Você decide se deseja enviar o resumo pelo WhatsApp. <a href="/politica-de-privacidade/">Privacidade</a></p><button type="button" class="kc-back" hidden>Voltar</button></div>
+    <div class="kc-foot"><p>Respostas ficam aqui até você decidir enviar pelo WhatsApp. <a href="/politica-de-privacidade/">Privacidade</a></p><button type="button" class="kc-back" hidden>Voltar</button></div>
   </div>
   <noscript><p class="kc-noscript">Olá! Ative o JavaScript para conversar com a Karina ou <a href="https://wa.me/5511970349654?text=Ol%C3%A1%2C%20vim%20pelo%20link%20da%20bio%20e%20gostaria%20de%20conhecer%20a%20Korax.">fale com a equipe pelo WhatsApp</a>.</p></noscript>
 </section>
@@ -226,29 +280,29 @@ const future = develop(idea);</pre>
   var chat=document.querySelector('.karina-chat');
   if(!chat) return;
   var log=chat.querySelector('.kc-log'), choices=chat.querySelector('.kc-choices'), reset=chat.querySelector('.kc-reset'), back=chat.querySelector('.kc-back'), caption=chat.querySelector('.kc-caption');
-  var start='Olá! Eu sou a Karina, assistente virtual da Korax. 😊 Não sabe por onde começar? Vou te ajudar a encontrar a solução ideal. O que você procura?';
+  var start='Olá! Sou a Karina, assistente virtual da Korax. 😊 Como posso ajudar?';
   var history=[], node='start';
   var flows={
     start:{say:start,options:[
-      ['Melhorar o atendimento e as vendas','business'],
-      ['Tenho uma corretora de seguros','insurance'],
-      ['Desenvolver um projeto personalizado','project'],
-      ['Ainda não sei / quero orientação','help'],
+      ['Atendimento e vendas','business'],
+      ['Corretora de seguros','insurance'],
+      ['Criar meu projeto','project'],
+      ['Preciso de orientação','help'],
       ['Falar com a equipe','human']
     ]},
-    business:{say:'Ótimo! A Korax reúne atendimento pelo WhatsApp, CRM e automações. Qual é sua principal necessidade hoje?',options:[
+    business:{say:'Legal! O que você quer melhorar na sua operação?',options:[
       ['Centralizar WhatsApps e equipe','businessDone'],
       ['Organizar vendas e oportunidades','businessDone'],
       ['Automatizar atendimento com IA','businessDone'],
       ['Conhecer todos os recursos','businessDone']
     ]},
-    insurance:{say:'Temos uma solução específica para corretoras de seguros, com gestão comercial, carteira e atendimento organizado. O que você quer melhorar?',options:[
+    insurance:{say:'Temos uma solução para corretoras. Qual é a sua prioridade?',options:[
       ['Gestão da equipe e WhatsApps','insuranceDone'],
       ['Organização da carteira e oportunidades','insuranceDone'],
       ['Processos de venda e pós-venda','insuranceDone'],
       ['Ver uma demonstração','insuranceDone']
     ]},
-    project:{say:'Vamos transformar sua ideia em tecnologia! Qual solução você tem em mente?',options:[
+    project:{say:'Vamos lá! Qual solução você precisa?',options:[
       ['Site ou landing page','projectStage'],
       ['Aplicativo','projectStage'],
       ['Software ou sistema de gestão','projectStage'],
@@ -256,21 +310,21 @@ const future = develop(idea);</pre>
       ['Agente de inteligência artificial','projectStage'],
       ['Outro projeto','projectStage']
     ]},
-    projectStage:{say:'Perfeito! E em qual fase está seu projeto?',options:[
+    projectStage:{say:'Em que fase está seu projeto?',options:[
       ['Tenho uma ideia inicial','projectDone'],
       ['Já tenho os requisitos definidos','projectDone'],
       ['Quero melhorar um sistema existente','projectDone']
     ]},
-    help:{say:'Sem problema! Para te orientar melhor, qual desafio está mais próximo do seu momento?',options:[
+    help:{say:'Sem problema! Qual é o seu maior desafio?',options:[
       ['Recebo muitos contatos e quero organizar','business'],
       ['Quero reduzir tarefas manuais','project'],
       ['Preciso de um sistema ou aplicativo','project'],
       ['Quero avaliar possibilidades com a equipe','human']
     ]},
-    businessDone:{say:'Pelo que você contou, vale conhecer a plataforma comercial Korax. Podemos te mostrar como ela se encaixa na sua operação.',page:['Conhecer a plataforma','/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
-    insuranceDone:{say:'A solução Korax para corretoras pode fazer sentido para esse desafio. Veja como funciona ou solicite uma conversa com a equipe.',page:['Conhecer a solução para corretoras','/corretoras-de-seguros/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
-    projectDone:{say:'Entendi! Já temos um ponto de partida para seu projeto. Podemos conversar sobre o escopo e montar uma proposta sob medida.',page:['Preencher briefing do projeto','/projetos/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
-    human:{say:'Claro! Posso te encaminhar para a equipe comercial. O WhatsApp abrirá com uma mensagem pronta para você revisar e enviar.'}
+    businessDone:{say:'A plataforma Korax pode te ajudar. Quer conhecer ou conversar com nossa equipe?',page:['Conhecer a plataforma','/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
+    insuranceDone:{say:'A Korax para corretoras pode ser a solução. Veja como funciona ou fale com a equipe.',page:['Conhecer a solução para corretoras','/corretoras-de-seguros/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
+    projectDone:{say:'Ótimo! Vamos conversar sobre seu projeto e preparar uma proposta sob medida.',page:['Preencher briefing do projeto','/projetos/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
+    human:{say:'Claro! Você pode conversar com nossa equipe pelo WhatsApp.'}
   };
   function message(content, visitor) {
     var row=document.createElement('div'); row.className='kc-row'+(visitor?' visitor':'');
@@ -294,8 +348,8 @@ const future = develop(idea);</pre>
   function draw(focus){
     log.replaceChildren();choices.replaceChildren();message(start,false);
     history.forEach(function(h){message(h.answer,true);message(flows[h.to].say,false);});
-    var flow=flows[node];caption.textContent=flow.options?'Escolha uma resposta':'Como você prefere continuar?';
-    if(flow.options) flow.options.forEach(function(opt){control(opt[0],function(){history.push({from:node,to:opt[1],answer:opt[0]});node=opt[1];draw(true);});});
+    var flow=flows[node];caption.textContent=flow.options?'Escolha uma opção':'Como prefere continuar?';
+    if(flow.options) flow.options.forEach(function(opt){control(opt[0],function(){history.push({from:node,to:opt[1],answer:opt[0]});node=opt[1];draw(true);});if(node==='start'&&opt[1]==='human')choices.lastElementChild.classList.add('kc-human');});
     else{control('Continuar pelo WhatsApp',null,handoff(),true);if(flow.page)control(flow.page[0],null,flow.page[1],false);}
     back.hidden=history.length===0; reset.hidden=history.length===0;
     log.scrollTop=log.scrollHeight;
