@@ -186,6 +186,51 @@ body.bio-page{font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"
 .bio-page .brand span,.bio-page .card-action,.bio-page .tag,.bio-page .motion-toggle,.bio-page .social,.bio-page .karina-chat .kc-button,.bio-page .karina-chat .kc-reset,.bio-page .karina-chat .kc-back,.bio-page .brand-footer strong{font-weight:700}
 .bio-page .brand span{font-family:"Space Grotesk","DM Sans",system-ui,sans-serif}
 @media(max-width:600px){.bio-page .engineering-intro h1{letter-spacing:-.045em;overflow-wrap:normal}.bio-page .card-content h2{text-wrap:pretty}.bio-page .karina-chat .kc-head>div{min-width:0}}
+
+/* BIO CONNECT 03 — realistic guided conversation, confined to this chat. */
+.bio-page .karina-chat .kc-head{gap:11px;align-items:center}
+.karina-chat .kc-head-copy{flex:1;min-width:0}
+.karina-chat .kc-avatar,.karina-chat .kc-mini{position:relative;flex:none;overflow:hidden;background:#dce9f5;color:#164a9b}
+.karina-chat .kc-avatar{width:48px;height:48px;border:2px solid #fff;box-shadow:0 0 0 1px #d7e3f3,0 3px 10px #162f4e12}
+.karina-chat .kc-avatar img,.karina-chat .kc-mini img{width:100%;height:100%;object-fit:cover;object-position:center;position:relative;display:block;border-radius:inherit}
+.karina-chat .kc-mini{width:28px;height:28px;box-shadow:0 0 0 1px #dce6f4}
+.karina-chat .kc-head-copy p{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.karina-chat .kc-status-dot{width:7px;height:7px;background:#22966b;border-radius:100%;flex:none}
+.karina-chat .kc-sound{display:inline-flex;align-items:center;justify-content:center;gap:4px;border:1px solid #dce6f4;border-radius:11px;background:#f5f8fd;color:#244d84;font-size:11px;font-weight:700;min-height:44px;padding:7px 9px;flex:none}
+.karina-chat .kc-sound[aria-pressed="false"]{background:#fff;color:#526b8b}
+.karina-chat .kc-sound svg{width:16px;height:16px;flex:none}
+.karina-chat .kc-sound[aria-pressed="false"] .kc-sound-waves{display:none}
+.karina-chat .kc-sound[aria-pressed="true"] .kc-sound-off{display:none}
+.karina-chat .kc-bubble{position:relative;max-width:88%;min-width:0}
+.karina-chat .kc-time{display:block;text-align:right;font-size:10px;line-height:1.2;color:#627692;margin-top:5px;white-space:nowrap}
+.karina-chat .visitor .kc-time{color:#d8e8ff}
+.karina-chat .kc-typing .kc-bubble{display:flex;gap:7px;align-items:center;padding:9px 12px;max-width:100%}
+.karina-chat .kc-typing-label{font-size:12px;color:#586e8d;white-space:normal}
+.karina-chat .kc-dots{display:flex;align-items:center;gap:3px;flex:none}
+.karina-chat .kc-dots i{width:6px;height:6px;border-radius:50%;background:#3572d7;animation:kc-type 1s ease-in-out infinite}
+.karina-chat .kc-dots i:nth-child(2){animation-delay:.14s}
+.karina-chat .kc-dots i:nth-child(3){animation-delay:.28s}
+@keyframes kc-type{0%,65%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-3px);opacity:1}}
+.karina-chat .kc-row.kc-arrival{animation:kc-arrive .2s ease-out}
+@keyframes kc-arrive{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+.karina-chat .kc-log{max-height:270px;scrollbar-width:thin}
+.karina-chat .kc-panel[aria-busy="true"] .kc-choices{min-height:46px}
+.karina-chat .kc-foot{flex-wrap:wrap;align-items:center}
+.karina-chat .kc-foot p{flex:1;max-width:none;min-width:120px}
+.karina-chat .kc-nav{display:flex;gap:5px;flex:none;align-items:center;margin-left:auto}
+.karina-chat .kc-nav .kc-reset,.karina-chat .kc-nav .kc-back{font-size:11px;min-height:36px;padding:7px 9px;margin:0;white-space:nowrap}
+.karina-chat .kc-virtual-note{font-size:10px;color:#627692}
+@media(max-width:600px){
+ .bio-page .karina-chat .kc-head{gap:9px;padding:12px}
+ .karina-chat .kc-avatar{width:43px;height:43px}
+ .karina-chat .kc-head h2{font-size:17px;line-height:1.18}
+ .karina-chat .kc-head-copy p{font-size:10.5px;line-height:1.35;gap:4px}
+ .karina-chat .kc-sound{min-width:44px;padding:7px;gap:3px}
+ .karina-chat .kc-log{max-height:254px}
+ .karina-chat .kc-foot p{min-width:145px}
+}
+@media(max-width:350px){.karina-chat .kc-sound .kc-sound-label{display:none}.karina-chat .kc-head h2{font-size:16px}.karina-chat .kc-avatar{width:39px;height:39px}}
+@media(prefers-reduced-motion:reduce){.karina-chat .kc-row,.karina-chat .kc-dots i{animation:none!important}}
 </style>
 </head>
 <body class="bio-page">
@@ -239,9 +284,9 @@ const future = develop(idea);</pre>
 
 <section class="karina-chat" aria-labelledby="kc-title">
   <div class="kc-head">
-    <span class="kc-avatar" aria-hidden="true">K</span>
-    <div><h2 id="kc-title">Converse com a Karina</h2><p>Assistente virtual · Korax</p></div>
-    <button type="button" class="kc-reset" hidden aria-label="Reiniciar conversa">Reiniciar</button>
+    <span class="kc-avatar" aria-hidden="true"><img src="/bio/karina-avatar.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+    <div class="kc-head-copy"><h2 id="kc-title">Converse com a Karina</h2><p><span class="kc-status-dot" aria-hidden="true"></span> Assistente virtual · Korax</p><span class="kc-virtual-note">Atendimento guiado</span></div>
+    <button type="button" class="kc-sound" aria-pressed="true" aria-label="Som das mensagens" title="Ativar ou silenciar o som"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><g class="kc-sound-waves"><path d="M15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/></g><g class="kc-sound-off"><path d="m16 9 5 6m0-6-5 6"/></g></svg><span class="kc-sound-label">Som</span></button>
   </div>
   <div class="kc-body" hidden>
     <div class="kc-log" role="log" aria-label="Conversa com Karina" aria-live="polite" aria-relevant="additions text" tabindex="0"></div>
@@ -249,7 +294,7 @@ const future = develop(idea);</pre>
   <div class="kc-panel" hidden>
     <p class="kc-caption" id="kc-choice-label">Escolha uma opção</p>
     <div class="kc-choices" role="group" aria-labelledby="kc-choice-label"></div>
-    <div class="kc-foot"><p>Respostas ficam aqui até você decidir enviar pelo WhatsApp. <a href="/politica-de-privacidade/">Privacidade</a></p><button type="button" class="kc-back" hidden>Voltar</button></div>
+    <div class="kc-foot"><p>Respostas guiadas ficam aqui até você decidir enviar pelo WhatsApp. <a href="/politica-de-privacidade/">Privacidade</a></p><div class="kc-nav"><button type="button" class="kc-back" hidden>Voltar</button><button type="button" class="kc-reset" hidden aria-label="Reiniciar conversa">Reiniciar</button></div></div>
   </div>
   <noscript><p class="kc-noscript">Olá! Ative o JavaScript para conversar com a Karina ou <a href="https://wa.me/5511970349654?text=Ol%C3%A1%2C%20vim%20pelo%20link%20da%20bio%20e%20gostaria%20de%20conhecer%20a%20Korax.">fale com a equipe pelo WhatsApp</a>.</p></noscript>
 </section>
@@ -340,18 +385,105 @@ const future = develop(idea);</pre>
     projectDone:{say:'Ótimo! Vamos conversar sobre seu projeto e preparar uma proposta sob medida.',page:['Preencher briefing do projeto','/projetos/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
     human:{say:'Claro! Você pode conversar com nossa equipe pelo WhatsApp.'}
   };
-  function message(content, visitor) {
-    var row=document.createElement('div'); row.className='kc-row'+(visitor?' visitor':'');
-    if(!visitor){var avatar=document.createElement('span');avatar.className='kc-mini';avatar.setAttribute('aria-hidden','true');avatar.textContent='K';row.appendChild(avatar);}
+
+  var panel=chat.querySelector('.kc-panel'),sound=chat.querySelector('.kc-sound');
+  var portrait='/bio/karina-avatar.webp', pending=false, replyTimer=null, idleTimer=null, followTimer=null, version=0, typingRow=null;
+  var visible=false, followSent=false, handoffOpened=false, audioCtx=null, soundEnabled=true, interaction=false;
+  var IDLE=25000;
+  try{soundEnabled=sessionStorage.getItem('korax-karina-sound')!=='off'}catch(e){}
+  sound.setAttribute('aria-pressed',String(soundEnabled));
+  function unlockAudio(){
+    interaction=true;
+    if(!soundEnabled)return;
+    try{
+      var AC=window.AudioContext||window.webkitAudioContext;
+      if(!AC)return;
+      if(!audioCtx)audioCtx=new AC();
+      if(audioCtx.state==='suspended')audioCtx.resume().catch(function(){});
+    }catch(e){}
+  }
+  function notify(){
+    if(!soundEnabled||!interaction||!visible||document.hidden||!audioCtx||audioCtx.state!=='running')return;
+    try{
+      // Original short two-tone UI chime. No media downloads, no continuous music.
+      var t=audioCtx.currentTime;
+      [740,988].forEach(function(hz,i){
+        var osc=audioCtx.createOscillator(),g=audioCtx.createGain(),s=t+i*.085;
+        osc.type='sine';osc.frequency.setValueAtTime(hz,s);
+        g.gain.setValueAtTime(.0001,s);g.gain.exponentialRampToValueAtTime(.055,s+.014);
+        g.gain.exponentialRampToValueAtTime(.0001,s+.18);
+        osc.connect(g);g.connect(audioCtx.destination);osc.start(s);osc.stop(s+.19);
+        osc.onended=function(){osc.disconnect();g.disconnect()};
+      });
+    }catch(e){}
+  }
+  sound.addEventListener('click',function(){
+    soundEnabled=!soundEnabled;sound.setAttribute('aria-pressed',String(soundEnabled));
+    try{sessionStorage.setItem('korax-karina-sound',soundEnabled?'on':'off')}catch(e){}
+    if(soundEnabled){unlockAudio();if(audioCtx&&audioCtx.state==='running')notify();}
+  });
+  function scrollLog(){log.scrollTop=log.scrollHeight;}
+  function avatar(){
+    var wrap=document.createElement('span');wrap.className='kc-mini';wrap.setAttribute('aria-hidden','true');
+    var img=document.createElement('img');img.src=portrait;img.alt='';img.width=28;img.height=28;img.decoding='async';wrap.appendChild(img);return wrap;
+  }
+  function clockTime(){
+    var d=new Date();return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
+  }
+  function message(content, visitor, time, animate, audible){
+    var nearBottom=log.scrollHeight-log.scrollTop-log.clientHeight<70;
+    var row=document.createElement('div');row.className='kc-row'+(visitor?' visitor':'')+(animate?' kc-arrival':'');
+    if(!visitor)row.appendChild(avatar());
     var bubble=document.createElement('div');bubble.className='kc-bubble';
     var speaker=document.createElement('span');speaker.style.cssText='position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)';speaker.textContent=visitor?'Você: ':'Karina: ';bubble.appendChild(speaker);
-    bubble.appendChild(document.createTextNode(content));row.appendChild(bubble);log.appendChild(row);
+    bubble.appendChild(document.createTextNode(content));
+    var stamp=document.createElement('time');stamp.className='kc-time';stamp.textContent=time||clockTime();bubble.appendChild(stamp);
+    row.appendChild(bubble);log.appendChild(row);
+    if(nearBottom||visitor||!animate)scrollLog();
+    if(audible)notify();
+  }
+  function clearTyping(){if(typingRow){typingRow.remove();typingRow=null;}}
+  function showTyping(){
+    clearTyping();
+    var row=document.createElement('div');row.className='kc-row kc-typing';
+    row.appendChild(avatar());
+    var bubble=document.createElement('div');bubble.className='kc-bubble';
+    var dots=document.createElement('span');dots.className='kc-dots';dots.setAttribute('aria-hidden','true');
+    for(var i=0;i<3;i++)dots.appendChild(document.createElement('i'));
+    var label=document.createElement('span');label.className='kc-typing-label';label.textContent='Karina está digitando…';
+    bubble.appendChild(dots);bubble.appendChild(label);row.appendChild(bubble);log.appendChild(row);
+    typingRow=row;scrollLog();
+  }
+  function cancelIdle(){if(idleTimer!==null){clearTimeout(idleTimer);idleTimer=null;}if(followTimer!==null){clearTimeout(followTimer);followTimer=null;clearTyping();}}
+  function cancelReply(){version++;if(replyTimer!==null){clearTimeout(replyTimer);replyTimer=null;}clearTyping();pending=false;panel.setAttribute('aria-busy','false');}
+  function contextualReminder(){
+    if(node==='start')return 'Se estiver em dúvida, escolha “Preciso de orientação”. Posso te indicar um caminho.';
+    if(node==='project'||node==='projectStage')return 'Não precisa ter tudo definido. Escolha a opção mais próxima da sua ideia e seguimos daqui.';
+    if(node==='business'||node==='insurance'||node==='help')return 'Se quiser, selecione a prioridade que mais combina com o seu negócio.';
+    return 'Se preferir, o botão do WhatsApp abre a conversa com nossa equipe.';
+  }
+  function scheduleIdle(){
+    cancelIdle();
+    if(!visible||document.hidden||pending||followSent||handoffOpened)return;
+    idleTimer=setTimeout(function(){
+      idleTimer=null;
+      if(!visible||document.hidden||pending||followSent||handoffOpened)return;
+      showTyping();
+      followTimer=setTimeout(function(){
+        followTimer=null;clearTyping();
+        if(!visible||document.hidden||pending||followSent||handoffOpened)return;
+        followSent=true;message(contextualReminder(),false,clockTime(),true,true);
+      },850);
+    },IDLE);
   }
   function control(label,action,href,primary){
     var item=document.createElement(href?'a':'button');item.className='kc-button'+(primary?' primary':'');
     item.appendChild(document.createTextNode(label));var arrow=document.createElement('span');arrow.className='kc-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent=href?'↗':'›';item.appendChild(arrow);
-    if(href){item.href=href;if(href.indexOf('https://wa.me/')===0){item.target='_blank';item.rel='noopener noreferrer';item.setAttribute('aria-label',label+' (abre o WhatsApp)');}}
-    else{item.type='button';item.addEventListener('click',action);}
+    if(href){
+      item.href=href;
+      if(href.indexOf('https://wa.me/')===0){item.target='_blank';item.rel='noopener noreferrer';item.setAttribute('aria-label',label+' (abre o WhatsApp)');}
+      item.addEventListener('click',function(){handoffOpened=true;cancelIdle();});
+    }else{item.type='button';item.addEventListener('click',action);}
     choices.appendChild(item);
   }
   function handoff(){
@@ -359,19 +491,59 @@ const future = develop(idea);</pre>
     var text='Olá, vim pelo link da bio da Korax e gostaria de conversar com a equipe.'+(answers.length?'\n\nResumo da conversa com Karina:\n'+answers.join('\n'):'');
     return 'https://wa.me/5511970349654?text='+encodeURIComponent(text);
   }
-  function draw(focus){
-    log.replaceChildren();choices.replaceChildren();message(start,false);
-    history.forEach(function(h){message(h.answer,true);message(flows[h.to].say,false);});
+  function updateNav(){back.hidden=history.length===0;reset.hidden=history.length===0;}
+  function drawChoices(focus){
+    choices.replaceChildren();
     var flow=flows[node];caption.textContent=flow.options?'Escolha uma opção':'Como prefere continuar?';
-    if(flow.options) flow.options.forEach(function(opt){control(opt[0],function(){history.push({from:node,to:opt[1],answer:opt[0]});node=opt[1];draw(true);});if(node==='start'&&opt[1]==='human')choices.lastElementChild.classList.add('kc-human');});
+    if(flow.options)flow.options.forEach(function(opt){
+      control(opt[0],function(){choose(opt);});
+      if(node==='start'&&opt[1]==='human')choices.lastElementChild.classList.add('kc-human');
+    });
     else{control('Continuar pelo WhatsApp',null,handoff(),true);if(flow.page)control(flow.page[0],null,flow.page[1],false);}
-    back.hidden=history.length===0; reset.hidden=history.length===0;
-    log.scrollTop=log.scrollHeight;
-    if(focus&&choices.firstElementChild)choices.firstElementChild.focus({preventScroll:true});
+    updateNav();
+    if(focus&&choices.firstElementChild&&(document.activeElement===document.body||chat.contains(document.activeElement)))choices.firstElementChild.focus({preventScroll:true});
+    scheduleIdle();
   }
-  reset.addEventListener('click',function(){history=[];node='start';draw(true);});
-  back.addEventListener('click',function(){if(history.length){node=history.pop().from;draw(true);}});
-  chat.querySelector('.kc-body').hidden=false;chat.querySelector('.kc-panel').hidden=false;draw(false);
+  function choose(opt){
+    if(pending)return;
+    unlockAudio();cancelIdle();handoffOpened=false;
+    var entry={from:node,to:opt[1],answer:opt[0],at:clockTime(),replyAt:null};history.push(entry);node=opt[1];
+    message(entry.answer,true,entry.at,true,false);pending=true;panel.setAttribute('aria-busy','true');
+    choices.replaceChildren();caption.textContent='Aguarde a resposta da Karina…';updateNav();showTyping();
+    var ticket=++version;
+    var delay=Math.min(1800,Math.max(700,500+flows[node].say.length*9));
+    // Keep the interface responsive; reduced-motion users get a short static indicator.
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)delay=450;
+    replyTimer=setTimeout(function(){
+      if(ticket!==version)return;
+      replyTimer=null;clearTyping();pending=false;panel.setAttribute('aria-busy','false');
+      entry.replyAt=clockTime();message(flows[node].say,false,entry.replyAt,true,true);drawChoices(true);
+    },delay);
+  }
+  var initialAt=clockTime();
+  function redraw(focus){
+    cancelIdle();cancelReply();log.replaceChildren();message(start,false,initialAt,false,false);
+    history.forEach(function(h){
+      message(h.answer,true,h.at,false,false);
+      message(flows[h.to].say,false,h.replyAt||clockTime(),false,false);
+    });
+    drawChoices(focus);scrollLog();
+  }
+  reset.addEventListener('click',function(){
+    unlockAudio();history=[];node='start';handoffOpened=false;initialAt=clockTime();redraw(true);
+  });
+  back.addEventListener('click',function(){
+    if(history.length){unlockAudio();node=history.pop().from;handoffOpened=false;redraw(true);}
+  });
+  document.addEventListener('visibilitychange',function(){if(document.hidden)cancelIdle();else scheduleIdle();});
+  if('IntersectionObserver' in window){
+    var observer=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){visible=entry.isIntersecting&&entry.intersectionRatio>=.15;});
+      if(visible)scheduleIdle();else cancelIdle();
+    },{threshold:[0,.15]});
+    observer.observe(chat);
+  }else{visible=true;}
+  chat.querySelector('.kc-body').hidden=false;panel.hidden=false;redraw(false);
 })();
 </script>
 
