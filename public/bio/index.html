@@ -231,6 +231,34 @@ body.bio-page{font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"
 }
 @media(max-width:350px){.karina-chat .kc-sound .kc-sound-label{display:none}.karina-chat .kc-head h2{font-size:16px}.karina-chat .kc-avatar{width:39px;height:39px}}
 @media(prefers-reduced-motion:reduce){.karina-chat .kc-row,.karina-chat .kc-dots i{animation:none!important}}
+
+/* BIO CONNECT 04 — calm quick replies, scoped solely to Karina's menu. */
+.karina-chat .kc-panel{padding:13px 19px 13px}
+.karina-chat .kc-caption{font-size:11px;line-height:1.4;font-weight:400;color:#536984;margin-bottom:4px}
+.karina-chat .kc-choices{gap:0 18px}
+.karina-chat .kc-choices .kc-button:not(.primary){
+  background:transparent;border:0;border-bottom:1px solid #e2eaf4;border-radius:0;
+  color:#214f87;font-size:14px;font-weight:400;line-height:1.4;
+  padding:9px 4px;min-height:44px;gap:7px;text-align:left;
+  transition:color .18s,background-color .18s;
+}
+.karina-chat .kc-choices .kc-button:not(.primary) .kc-arrow{color:#6785ab;font-size:15px;font-weight:400}
+.karina-chat .kc-choices .kc-button:not(.primary):hover{color:#0755d8;background:#f6f9fd;border-color:#cfdff4}
+.karina-chat .kc-choices .kc-button:not(.primary):active{background:#edf4ff}
+.karina-chat .kc-choices .kc-button:focus-visible{outline:2px solid #0755d8;outline-offset:2px;border-radius:5px}
+.karina-chat .kc-choices .kc-human:not(.primary){border-bottom:0;justify-content:center;color:#3765a2;min-height:44px}
+.karina-chat .kc-choices:has(.primary){gap:5px;grid-template-columns:1fr}
+.karina-chat .kc-choices .primary{font-weight:700;min-height:46px}
+.karina-chat .kc-foot{margin-top:7px;padding-top:6px;border-top:0}
+.karina-chat .kc-nav .kc-reset,.karina-chat .kc-nav .kc-back{background:transparent;border:0;color:#3e6498;font-weight:400;min-height:44px}
+.karina-chat .kc-nav .kc-reset:hover,.karina-chat .kc-nav .kc-back:hover{background:#f5f8fd}
+@media(max-width:600px){
+  .karina-chat .kc-panel{padding:11px 12px 10px}
+  .karina-chat .kc-choices{gap:0 12px}
+  .karina-chat .kc-choices .kc-button:not(.primary){font-size:13px;padding:8px 3px;gap:5px;min-height:44px}
+  .karina-chat .kc-caption{margin-bottom:3px}
+}
+@media(max-width:350px){.karina-chat .kc-choices{grid-template-columns:1fr}.karina-chat .kc-choices .kc-button:not(.primary){font-size:13px}}
 </style>
 </head>
 <body class="bio-page">
