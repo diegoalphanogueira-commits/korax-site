@@ -7,6 +7,8 @@
 <link rel="canonical" href="https://usekorax.com/bio/"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#07122d"><meta property="og:type" content="website"><meta property="og:title" content="Korax | Tecnologia para transformar negócios"><meta property="og:description" content="Encontre a solução ideal para a sua empresa."><meta property="og:url" content="https://usekorax.com/bio/"><meta property="og:image" content="https://usekorax.com/media/social/korax-share-20261008.png">
 <link rel="stylesheet" href="/bio/bio.css?v=02">
+<link rel="preload" href="/bio/fonts/space-grotesk-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/bio/fonts/dm-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>/* Banners exclusivos da bio; mantém a fotografia inteira em qualquer tela. */
 .bio-page .portal-card>img{width:100%;height:auto;aspect-ratio:4/1;object-fit:contain;object-position:center;background:#010b36}
 /* BIO 03: visual de engenharia, isolado exclusivamente ao topo da bio. */
@@ -172,6 +174,18 @@
 }
 @media(max-width:350px){.karina-chat .kc-button{font-size:12px;padding:9px 8px}}
 
+/* Korax typography pilot: same fonts as Metaforma Academy, scoped to /bio/. */
+@font-face{font-family:"Space Grotesk";src:url("/bio/fonts/space-grotesk-bold.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("/bio/fonts/dm-sans-regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("/bio/fonts/dm-sans-bold.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap}
+body.bio-page{font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.bio-page .engineering-intro h1,.bio-page .card-content h2,.bio-page .karina-chat .kc-head h2{font-family:"Space Grotesk","DM Sans",system-ui,sans-serif;font-weight:700;letter-spacing:-.045em}
+.bio-page .engineering-intro h1{letter-spacing:-.045em}
+.bio-page .card-content h2,.bio-page .karina-chat .kc-head h2{letter-spacing:-.025em}
+.bio-page .engineering-intro p,.bio-page .karina-chat .kc-caption{font-weight:400}
+.bio-page .brand span,.bio-page .card-action,.bio-page .tag,.bio-page .motion-toggle,.bio-page .social,.bio-page .karina-chat .kc-button,.bio-page .karina-chat .kc-reset,.bio-page .karina-chat .kc-back,.bio-page .brand-footer strong{font-weight:700}
+.bio-page .brand span{font-family:"Space Grotesk","DM Sans",system-ui,sans-serif}
+@media(max-width:600px){.bio-page .engineering-intro h1{letter-spacing:-.045em;overflow-wrap:normal}.bio-page .card-content h2{text-wrap:pretty}.bio-page .karina-chat .kc-head>div{min-width:0}}
 </style>
 </head>
 <body class="bio-page">
