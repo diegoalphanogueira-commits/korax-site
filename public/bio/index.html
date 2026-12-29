@@ -107,7 +107,7 @@
 .karina-chat .visitor .kc-bubble{background:#0755d8;color:#fff;border-color:#0755d8;border-radius:14px 14px 4px 14px}
 .karina-chat .kc-panel{border-top:1px solid #d6e2f4;padding:17px 20px 14px;background:#fff}
 .karina-chat .kc-caption{font-size:11px;font-weight:750;letter-spacing:.07em;text-transform:uppercase;color:#48628e;margin-bottom:8px}
-.karina-chat .kc-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.karina-chat .kc-choices{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
 .karina-chat .kc-button{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:10px 12px;border:1px solid #b4c8e7;border-radius:11px;background:#f8fbff;color:#15478f;font-size:14px;font-weight:650;text-align:left;line-height:1.3;overflow-wrap:anywhere}
 .karina-chat .kc-button:hover{background:#e9f2ff;border-color:#0755d8}
 .karina-chat .kc-button.primary{background:#0755d8;color:white;border-color:#0755d8}
@@ -166,7 +166,7 @@
  .karina-chat .kc-log{max-height:224px}
  .karina-chat .kc-bubble{font-size:13.5px;padding:10px 11px;max-width:88%}
  .karina-chat .kc-panel{padding:13px 12px 12px}
- .karina-chat .kc-choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .karina-chat .kc-choices{grid-template-columns:minmax(0,1fr);gap:8px}
  .karina-chat .kc-button{padding:11px 10px;font-size:13px;min-height:48px;gap:5px}
  .karina-chat .kc-human{min-height:44px}
  .karina-chat .kc-foot p{font-size:11px}
@@ -246,7 +246,7 @@ body.bio-page{font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"
 .karina-chat .kc-choices .kc-button:not(.primary):hover{color:#0755d8;background:#f6f9fd;border-color:#cfdff4}
 .karina-chat .kc-choices .kc-button:not(.primary):active{background:#edf4ff}
 .karina-chat .kc-choices .kc-button:focus-visible{outline:2px solid #0755d8;outline-offset:2px;border-radius:5px}
-.karina-chat .kc-choices .kc-human:not(.primary){border-bottom:0;justify-content:center;color:#3765a2;min-height:44px}
+.karina-chat .kc-choices .kc-human:not(.primary){border-bottom:0;justify-content:space-between;color:#3765a2;min-height:44px}
 .karina-chat .kc-choices:has(.primary){gap:5px;grid-template-columns:1fr}
 .karina-chat .kc-choices .primary{font-weight:700;min-height:46px}
 .karina-chat .kc-foot{margin-top:7px;padding-top:6px;border-top:0}
