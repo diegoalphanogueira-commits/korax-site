@@ -259,6 +259,23 @@ body.bio-page{font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"
   .karina-chat .kc-caption{margin-bottom:3px}
 }
 @media(max-width:350px){.karina-chat .kc-choices{grid-template-columns:1fr}.karina-chat .kc-choices .kc-button:not(.primary){font-size:13px}}
+
+/* BIO ACADEMY 01 — featured free course; independent from the four commercial cards. */
+.bio-page .academy-feature{display:grid;grid-template-columns:1fr .88fr;min-width:0;overflow:hidden;margin-top:18px;border:1px solid #c9dbfd;border-radius:19px;background:linear-gradient(135deg,#fff 0%,#f6f9ff 64%,#edf4ff 100%);box-shadow:0 5px 24px #0755d816;transition:border-color .2s,box-shadow .2s}
+.bio-page .academy-feature:hover{border-color:#91b6f9;box-shadow:0 8px 25px #0755d823}
+.bio-page .academy-feature-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0;padding:23px 25px;gap:8px}
+.bio-page .academy-feature-kicker{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#2251a6;font-size:11px;font-weight:700;letter-spacing:.04em}
+.bio-page .academy-free-badge{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:5px 9px;color:#075c43;background:#d9f8ed;border:1px solid #bee9dc;font-size:11px;letter-spacing:.035em;font-weight:700;line-height:1.3}
+.bio-page .academy-free-badge:before{content:"";width:6px;height:6px;border-radius:50%;background:#1a9673;flex:none}
+.bio-page .academy-feature h2{font-family:"Space Grotesk","DM Sans",sans-serif;font-size:clamp(26px,3vw,35px);letter-spacing:-.045em;font-weight:700;line-height:1.08;color:#0a1934;text-wrap:balance}
+.bio-page .academy-feature p{color:#465772;font-size:14px;line-height:1.45}
+.bio-page .academy-feature-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;border-radius:10px;padding:11px 19px;margin-top:4px;background:linear-gradient(112deg,#0755d8,#3547d9);color:#fff;font-size:14px;font-weight:700;text-align:center;line-height:1.3}
+.bio-page .academy-feature-cta span{font-size:17px;line-height:1}
+.bio-page .academy-feature-media{min-width:0;position:relative;overflow:hidden;background:#010b36}
+.bio-page .academy-feature-media img{width:100%;height:100%;min-height:100%;object-fit:cover;object-position:51% 53%;display:block}
+.bio-page .academy-feature-media::after{content:"";position:absolute;pointer-events:none;inset:0;background:linear-gradient(90deg,#061a4d0c,transparent 42%)}
+.bio-page .academy-feature:focus-visible{outline:3px solid #0755d8;outline-offset:3px}
+@media(max-width:600px){.bio-page .academy-feature{grid-template-columns:1fr;border-radius:15px;margin-top:13px}.bio-page .academy-feature-media{grid-row:1;aspect-ratio:2.25/1}.bio-page .academy-feature-copy{padding:14px 15px 15px;gap:7px}.bio-page .academy-feature h2{font-size:clamp(23px,6.3vw,29px);text-wrap:pretty}.bio-page .academy-feature p{font-size:13px}.bio-page .academy-feature-cta{width:100%;font-size:13px;margin-top:4px}.bio-page .academy-feature-kicker{font-size:10px}.bio-page .academy-free-badge{font-size:10px}}
 </style>
 </head>
 <body class="bio-page">
@@ -290,6 +307,16 @@ const future = develop(idea);</pre>
 </section>
 </div>
 <div class="motion-tools"><button class="motion-toggle" type="button" aria-pressed="false" hidden><span class="motion-symbol" aria-hidden="true">Ⅱ</span><span class="motion-label">Pausar animações</span></button></div>
+<!-- ACADEMY LAUNCH GATE: confirmar URL pública e cadastro real antes do merge. -->
+<a class="academy-feature" href="https://academy.usekorax.com/primeira-experiencia/?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=primeira_experiencia_ia">
+  <div class="academy-feature-copy">
+    <div class="academy-feature-kicker"><span class="academy-free-badge">100% GRATUITO</span><span>METAFORMA ACADEMY</span></div>
+    <h2>Primeira Experiência com IA</h2>
+    <p>Aprenda IA do zero e descubra novas oportunidades. 6 módulos, 12 lições práticas.</p>
+    <span class="academy-feature-cta">Acessar curso gratuito <span aria-hidden="true">↗</span></span>
+  </div>
+  <div class="academy-feature-media"><img src="/bio/primeira-experiencia.webp" width="960" height="640" alt="" loading="lazy" decoding="async"></div>
+</a>
 <nav class="portal-grid" aria-label="Explore as soluções Korax">
 <a class="portal-card" href="/?utm_source=instagram&amp;utm_medium=bio">
 <span class="card-motion-photo"><img src="/media/bio/panorama-empresas.webp" width="1200" height="300" alt="" fetchpriority="high"></span>
@@ -307,7 +334,7 @@ const future = develop(idea);</pre>
 <span class="card-motion-photo"><img src="/media/bio/panorama-blog.webp" width="1200" height="300" alt="" loading="lazy"></span>
 <div class="card-content"><span class="tag">Conteúdo e tendências</span><h2>Blog da Korax</h2><p>Tecnologia e negócios, sem complicação.</p><span class="card-action">Explorar o blog <span aria-hidden="true">↗</span></span></div>
 </a>
-<!-- Futuro treinamento: adicionar novo card apenas quando a página estiver publicada. -->
+
 </nav>
 
 <section class="karina-chat" aria-labelledby="kc-title">
