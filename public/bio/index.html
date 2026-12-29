@@ -276,6 +276,8 @@ body.bio-page{font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"
 .bio-page .academy-feature-media::after{content:"";position:absolute;pointer-events:none;inset:0;background:linear-gradient(90deg,#061a4d0c,transparent 42%)}
 .bio-page .academy-feature:focus-visible{outline:3px solid #0755d8;outline-offset:3px}
 @media(max-width:600px){.bio-page .academy-feature{grid-template-columns:1fr;border-radius:15px;margin-top:13px}.bio-page .academy-feature-media{grid-row:1;aspect-ratio:2.25/1}.bio-page .academy-feature-copy{padding:14px 15px 15px;gap:7px}.bio-page .academy-feature h2{font-size:clamp(23px,6.3vw,29px);text-wrap:pretty}.bio-page .academy-feature p{font-size:13px}.bio-page .academy-feature-cta{width:100%;font-size:13px;margin-top:4px}.bio-page .academy-feature-kicker{font-size:10px}.bio-page .academy-free-badge{font-size:10px}}
+.bio-page .academy-feature-preview:hover{border-color:#c9dbfd;box-shadow:0 5px 24px #0755d816}
+.bio-page .academy-feature-preview .academy-coming-soon{background:#e8efff;border:1px solid #d2def8;color:#2857a3;cursor:default}
 </style>
 </head>
 <body class="bio-page">
@@ -307,16 +309,16 @@ const future = develop(idea);</pre>
 </section>
 </div>
 <div class="motion-tools"><button class="motion-toggle" type="button" aria-pressed="false" hidden><span class="motion-symbol" aria-hidden="true">Ⅱ</span><span class="motion-label">Pausar animações</span></button></div>
-<!-- ACADEMY LAUNCH GATE: confirmar URL pública e cadastro real antes do merge. -->
-<a class="academy-feature" href="https://academy.usekorax.com/primeira-experiencia/?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=primeira_experiencia_ia">
+<!-- ACADEMY: card de pré-lançamento. Liberar link somente após cadastro real homologado. -->
+<section class="academy-feature academy-feature-preview" aria-labelledby="academy-feature-title">
   <div class="academy-feature-copy">
     <div class="academy-feature-kicker"><span class="academy-free-badge">100% GRATUITO</span><span>METAFORMA ACADEMY</span></div>
-    <h2>Primeira Experiência com IA</h2>
+    <h2 id="academy-feature-title">Primeira Experiência com IA</h2>
     <p>Aprenda IA do zero e descubra novas oportunidades. 6 módulos, 12 lições práticas.</p>
-    <span class="academy-feature-cta">Acessar curso gratuito <span aria-hidden="true">↗</span></span>
+    <span class="academy-feature-cta academy-coming-soon">Inscrições em breve</span>
   </div>
   <div class="academy-feature-media"><img src="/bio/primeira-experiencia.webp" width="960" height="640" alt="" loading="lazy" decoding="async"></div>
-</a>
+</section>
 <nav class="portal-grid" aria-label="Explore as soluções Korax">
 <a class="portal-card" href="/?utm_source=instagram&amp;utm_medium=bio">
 <span class="card-motion-photo"><img src="/media/bio/panorama-empresas.webp" width="1200" height="300" alt="" fetchpriority="high"></span>
