@@ -263,13 +263,13 @@ body.bio-page{font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"
 /* BIO ACADEMY 02 — same panoramic photograph motion as the four commercial cards. */
 .bio-page .academy-feature{--pan-x:1.1%;--pan-y:-.5%;--zoom:1.075;--motion-time:4.5s;display:flex;flex-direction:column;min-width:0;overflow:hidden;margin-top:18px;border:1px solid #cbd9ee;border-radius:17px;background:#fff;box-shadow:0 5px 20px #0b2b5410}
 .bio-page .academy-feature-media{position:relative;display:block;width:100%;aspect-ratio:4/1;flex:none;overflow:hidden;isolation:isolate;background:#010b36}
-.bio-page .academy-feature-media>img{object-position:center 39%}
+.bio-page .academy-feature-media>img{object-position:center 43%}
 .bio-page .academy-feature-copy{display:flex;flex-direction:column;min-width:0;padding:13px 19px 17px;gap:6px}
 .bio-page .academy-feature-kicker{display:flex;align-items:center;justify-content:space-between;gap:6px;color:#174f9e;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-.bio-page .academy-free-badge{display:inline-flex;align-items:center;gap:4px;flex:none;white-space:nowrap;border-radius:999px;padding:4px 7px;color:#075c43;background:#e0f7ee;border:1px solid #c2e8d9;font-size:10px;letter-spacing:.025em;font-weight:700;line-height:1.25}
-.bio-page .academy-free-badge::before{content:"";width:5px;height:5px;border-radius:50%;background:#1a9673;flex:none}
+.bio-page .academy-free-badge{display:inline-flex;align-items:center;gap:4px;flex:none;white-space:nowrap;border-radius:999px;padding:4px 7px;color:#174f9e;background:#eaf2ff;border:1px solid #c4d8fb;font-size:10px;letter-spacing:.025em;font-weight:700;line-height:1.25}
+.bio-page .academy-free-badge::before{content:"";width:5px;height:5px;border-radius:50%;background:#0057ff;flex:none}
 .bio-page .academy-feature h2{font-family:"Space Grotesk","DM Sans",sans-serif;font-size:clamp(24px,3vw,30px);letter-spacing:-.035em;font-weight:700;line-height:1.12;color:#0a1934}
-.bio-page .academy-description{font-size:14px;line-height:1.45;color:#465772;margin:0}
+.bio-page .academy-description{font-size:14px;line-height:1.45;color:#465772;margin:0}.bio-page .academy-description strong{color:#0a1934;font-weight:700}
 .bio-page .academy-seat-status{display:flex;align-items:center;gap:6px;color:#52627b;font-size:12px;font-weight:500;line-height:1.4}
 .bio-page .academy-seat-dot{width:6px;height:6px;border-radius:50%;background:#7b93b6;flex:none}
 .bio-page .academy-seat-status [data-seat-count]{font-variant-numeric:tabular-nums;font-weight:700;color:#2857a3}
@@ -309,17 +309,14 @@ const future = develop(idea);</pre>
 </section>
 </div>
 <div class="motion-tools"><button class="motion-toggle" type="button" aria-pressed="false" hidden><span class="motion-symbol" aria-hidden="true">Ⅱ</span><span class="motion-label">Pausar animações</span></button></div>
-<!-- ACADEMY: pré-lançamento. Link e contador real só após cadastro homologado. -->
+<!-- CREATOR: pré-lançamento. Link comercial somente após homologação da oferta. -->
 <section class="academy-feature academy-feature-preview" aria-labelledby="academy-feature-title">
-  <div class="card-motion-photo academy-feature-media"><img src="/media/editorial/agentes-de-ia-para-empresas-2027-foto.jpg" width="1200" height="630" alt="" loading="lazy" decoding="async"></div>
+  <div class="card-motion-photo academy-feature-media"><img src="/media/editorial/software-personalizado-ou-sistema-pronto-foto.jpg" width="1200" height="630" alt="" loading="lazy" decoding="async"></div>
   <div class="academy-feature-copy">
-    <div class="academy-feature-kicker"><span>Metaforma Academy</span><span class="academy-free-badge">100% gratuito</span></div>
-    <h2 id="academy-feature-title">IA na Prática</h2>
-    <p class="academy-description">Treinamento gratuito para aprender IA do zero e descobrir novas oportunidades no mercado.</p>
-    <div class="academy-seat-status" aria-live="polite" data-academy-seats>
-      <span class="academy-seat-dot" aria-hidden="true"></span><span data-seat-placeholder>Vagas gratuitas · inscrições em breve</span>
-      <span data-seat-count hidden></span>
-    </div>
+    <div class="academy-feature-kicker"><span>Formação em tecnologia &amp; IA</span><span class="academy-free-badge">Turma fundadora</span></div>
+    <h2 id="academy-feature-title">Korax Creator</h2>
+    <p class="academy-description"><strong>Torne-se um Creator.</strong> Aprenda a criar sites, aplicativos, sistemas e automações com IA, do zero à comercialização.</p>
+    <div class="academy-seat-status"><span class="academy-seat-dot" aria-hidden="true"></span>Inscrições em breve</div>
   </div>
 </section>
 <nav class="portal-grid" aria-label="Explore as soluções Korax">
