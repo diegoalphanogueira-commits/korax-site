@@ -11,7 +11,7 @@
       document.getElementById('group-status').textContent='Entre no grupo oficial para acompanhar as informações de abertura. Não é uma inscrição na formação.';
       document.querySelectorAll('.js-group-link').forEach(function(el){
         el.href=u.href;el.target='_blank';el.rel='noopener noreferrer';
-        el.textContent='Entrar no grupo da turma fundadora ↗';
+        el.textContent='Entrar no grupo da turma fundadora';
       });
     }
   }catch(e){}
