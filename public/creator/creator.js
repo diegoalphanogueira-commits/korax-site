@@ -11,10 +11,18 @@
       document.getElementById('group-status').textContent='Entre no grupo oficial para acompanhar as informações de abertura. Não é uma inscrição na formação.';
       document.querySelectorAll('.js-group-link').forEach(function(el){
         el.href=u.href;el.target='_blank';el.rel='noopener noreferrer';
-        el.textContent='Entrar no grupo da turma fundadora';
+        var label=el.querySelector('.cta-label');if(label){label.textContent='Entrar no grupo';}else{el.textContent='Entrar no grupo';}
       });
     }
   }catch(e){}
+  // Lightweight reading-progress feedback; no scroll capture or automatic playback.
+  var progress=document.querySelector('.reading-progress i');
+  if(progress){
+    var scheduled=false;
+    function updateReadingProgress(){scheduled=false;var max=root.scrollHeight-window.innerHeight;var fraction=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;progress.style.transform='scaleX('+fraction.toFixed(4)+')';}
+    function requestReadingProgress(){if(!scheduled){scheduled=true;window.requestAnimationFrame(updateReadingProgress);}}
+    if(window.requestAnimationFrame){window.addEventListener('scroll',requestReadingProgress,{passive:true});window.addEventListener('resize',requestReadingProgress,{passive:true});requestReadingProgress();}
+  }
   if('IntersectionObserver' in window&&window.matchMedia&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
     root.classList.add('js-reveal');
     var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){
