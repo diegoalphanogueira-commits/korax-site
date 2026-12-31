@@ -31,3 +31,28 @@
     document.querySelectorAll('.reveal').forEach(function(el){observer.observe(el);});
   }
 })();
+
+/* Revenue calculator: local-only hypothetical arithmetic; no data submitted. */
+(function(){
+  'use strict';
+  var box=document.getElementById('creator-revenue-calculator');
+  if(!box)return;
+  var inputs=['revenue-clients','revenue-monthly','revenue-setup'].map(function(id){return document.getElementById(id);});
+  var formatter=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0,minimumFractionDigits:0});
+  function money(n){return formatter.format(n);}
+  function value(el){var n=Number(el.value);return Number.isFinite(n)?Math.max(Number(el.min),Math.min(Number(el.max),n)):Number(el.min);}
+  function render(){
+    var clients=value(inputs[0]),monthly=value(inputs[1]),setup=value(inputs[2]);
+    document.getElementById('revenue-clients-value').textContent=clients;
+    document.getElementById('revenue-monthly-value').textContent=money(monthly);
+    document.getElementById('revenue-setup-value').textContent=money(setup);
+    document.getElementById('revenue-total').textContent=money(clients*(monthly+setup));
+    document.getElementById('revenue-setup-total').textContent=money(clients*setup);
+    document.getElementById('revenue-monthly-total').textContent=money(clients*monthly);
+    inputs[0].setAttribute('aria-valuetext',clients+(clients===1?' cliente':' clientes'));
+    inputs[1].setAttribute('aria-valuetext',money(monthly)+' por mês');
+    inputs[2].setAttribute('aria-valuetext',money(setup)+' por implantação');
+  }
+  inputs.forEach(function(el){el.addEventListener('input',render);el.addEventListener('change',render);});
+  render();
+})();
