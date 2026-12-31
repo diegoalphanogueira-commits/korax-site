@@ -147,20 +147,20 @@ function applyFinalCopy() {
     ['E-mails conectados', 'Acompanhe a comunicação da equipe no mesmo ambiente, conforme as conexões de e-mail.'],
     ['Formulários digitais', 'Padronize a coleta de informações necessárias ao atendimento e à negociação.'],
     ['Documentos e assinaturas', 'Envie documentos pelo Korax Sign e acompanhe abertura e assinatura.'],
-    ['Karina · IA integrada', 'Adicione uma assistente de IA ao processo para apoiar atendimento e qualificação, conforme a configuração.'],
+    ['Karina · IA integrada', 'Uma SDR inteligente para receber, qualificar, agendar e direcionar leads à equipe, conforme a configuração.'],
   ])
   setText('.v5-employee-quote p', 'Da primeira conversa ao retorno comercial, todo mundo sabe o que fazer e quem é responsável.')
   setText('.v5-employee-quote strong', 'Cada atendimento tem um próximo passo.')
 
   // IA
-  setText('.v5-frustration .v5-label', 'KARINA · IA INTEGRADA')
+  setText('.v5-frustration .v5-label', 'KARINA · SDR INTELIGENTE')
   setHTML(
     '.v5-frustration-copy h2',
-    'Conheça a Karina. <em>Inteligência que dá continuidade ao atendimento.</em>',
+    'Conheça a Karina. <em>Sua SDR inteligente.</em>',
   )
   setText(
     '.v5-frustration-copy p',
-    'Com sua operação organizada, a Karina pode receber clientes, compreender o que eles precisam e apoiar a equipe comercial, respeitando o conhecimento e as regras da empresa.',
+    'Na pré-venda, a Karina recebe os leads que chegam, entende suas necessidades, esclarece dúvidas, qualifica oportunidades, agenda reuniões e encaminha cada cliente ao atendente certo, de acordo com as regras da empresa.',
   )
   replaceTextNode(document.querySelector('.v5-frustration .v5-inline-link'), 'Agendar uma demonstração')
 
@@ -281,7 +281,7 @@ function applyFinalCopy() {
     <details><summary>A Korax tem CRM e pipeline?</summary><p>Sim. Uma conversa pode virar uma oportunidade com etapa, responsável, valor, origem e próximo passo.</p></details>
     <details><summary>Consigo programar follow-ups?</summary><p>Sim. Retornos podem ser programados para que oportunidades não dependam da memória do atendente.</p></details>
     <details><summary>A agenda fica conectada ao atendimento?</summary><p>Sim. Disponibilidade, horários, agendamentos e confirmações podem fazer parte da mesma jornada.</p></details>
-    <details><summary>Onde entra a inteligência artificial?</summary><p>A Karina é a assistente de IA da Korax. Conforme sua configuração, apoia atendimento, qualificação, agendamento e encaminhamento para a equipe, sem substituir a gestão comercial.</p></details>
+    <details><summary>Onde entra a inteligência artificial?</summary><p>A Karina é a SDR inteligente da Korax, responsável por apoiar a pré-venda: entender necessidades, esclarecer dúvidas, qualificar leads, agendar reuniões e encaminhar ao atendente certo, conforme a configuração. A gestão e a negociação continuam com sua equipe.</p></details>
     <details><summary>A IA pode trabalhar junto com atendentes humanos?</summary><p>Sim. A operação pode ser híbrida, com IA e equipe compartilhando histórico e contexto.</p></details>
     <details><summary>Como funciona a implantação?</summary><p>Primeiro entendemos sua operação. Depois estruturamos responsáveis, CRM, jornadas, automações e regras. Se a IA for utilizada, configuramos seu comportamento e testamos os cenários.</p></details>
     <details><summary>Para que tipo de empresa a Korax faz mais sentido?</summary><p>Para empresas que usam o WhatsApp no comercial e precisam organizar volume de conversas, equipe, oportunidades, retornos e acompanhamento.</p></details>`,
