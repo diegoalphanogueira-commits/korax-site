@@ -7,7 +7,6 @@ import ConversionFlowPatch from './ConversionFlowPatch.jsx'
 import SectionOrderPatch from './SectionOrderPatch.jsx'
 import SocialLinksPatch from './SocialLinksPatch.jsx'
 import FinalCopyStable from './FinalCopyStable.jsx'
-import AICopyRefinement from './AICopyRefinement.jsx'
 import ProductExtraCards from './ProductExtraCards.jsx'
 import HeroWhatsAppFix from './HeroWhatsAppFix.jsx'
 import './korax-landing-v5.css'
@@ -35,6 +34,7 @@ import './landing-refinement-v3.css'
 import './product-image-fit-fix.css'
 import './vsl-vertical.css'
 import './hero-desktop-inline.css'
+import './commercial-home-2027.css'
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
@@ -45,7 +45,6 @@ ReactDOM.createRoot(document.getElementById('root')).render(
     <SectionOrderPatch />
     <SocialLinksPatch />
     <FinalCopyStable />
-    <AICopyRefinement />
     <ProductExtraCards />
     <HeroWhatsAppFix />
   </React.StrictMode>,
