@@ -10,12 +10,6 @@ const extraModules = [
     Icon: MessageSquareText,
   },
   {
-    title: 'Treinar IA',
-    text: 'Organize conhecimento, regras, comportamento e contexto para a IA atuar do jeito da sua operação.',
-    src: './media/product/treinar-ia.webp',
-    Icon: BrainCircuit,
-  },
-  {
     title: 'E-mails',
     text: 'Centralize os e-mails da operação, responda clientes e mantenha histórico, contexto e oportunidades conectados.',
     src: './media/product/email.webp',
@@ -32,6 +26,12 @@ const extraModules = [
     text: 'Envie documentos, colete assinaturas e acompanhe abertura, visualização e assinatura em um único histórico.',
     src: './media/product/korax-sign.webp',
     Icon: FileSignature,
+  },
+  {
+    title: 'Karina · configurar IA',
+    text: 'Configure conhecimento, regras e limites para a Karina apoiar a equipe.',
+    src: './media/product/treinar-ia.webp',
+    Icon: BrainCircuit,
   },
 ]
 
