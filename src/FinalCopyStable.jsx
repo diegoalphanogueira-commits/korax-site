@@ -149,18 +149,18 @@ function applyFinalCopy() {
     ['Documentos e assinaturas', 'Envie documentos pelo Korax Sign e acompanhe abertura e assinatura.'],
     ['Karina · IA integrada', 'Adicione uma assistente de IA ao processo para apoiar atendimento e qualificação, conforme a configuração.'],
   ])
-  setText('.v5-employee-quote p', 'Com o atendimento centralizado, sua equipe sabe quem está responsável, em que etapa cada cliente está e quando deve fazer o próximo contato.')
-  setText('.v5-employee-quote strong', 'Uma operação que não depende da memória.')
+  setText('.v5-employee-quote p', 'Da primeira conversa ao retorno comercial, todo mundo sabe o que fazer e quem é responsável.')
+  setText('.v5-employee-quote strong', 'Cada atendimento tem um próximo passo.')
 
   // IA
-  setText('.v5-frustration .v5-label', 'KARINA · INTELIGÊNCIA ARTIFICIAL INTEGRADA')
+  setText('.v5-frustration .v5-label', 'KARINA · IA INTEGRADA')
   setHTML(
     '.v5-frustration-copy h2',
-    'Conheça a Karina. <em>Inteligência a serviço da sua equipe.</em>',
+    'Conheça a Karina. <em>Inteligência que dá continuidade ao atendimento.</em>',
   )
   setText(
     '.v5-frustration-copy p',
-    'Com a operação organizada, a Karina pode apoiar o primeiro atendimento, tirar dúvidas, coletar informações e qualificar oportunidades seguindo as regras da empresa. Quando necessário, encaminha a conversa à equipe com contexto. A decisão e a gestão continuam com você.',
+    'Com sua operação organizada, a Karina pode receber clientes, compreender o que eles precisam e apoiar a equipe comercial, respeitando o conhecimento e as regras da empresa.',
   )
   replaceTextNode(document.querySelector('.v5-frustration .v5-inline-link'), 'Agendar uma demonstração')
 
