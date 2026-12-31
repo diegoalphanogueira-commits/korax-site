@@ -244,12 +244,12 @@ function ProfessionalFooter() {
   ]
 
   const solution = [
-    'Atendimento com IA',
-    'Qualificação comercial',
+    'WhatsApps centralizados',
+    'Equipe e setores',
     'CRM e oportunidades',
-    'Agenda e confirmação',
-    'Follow-up automático',
-    'Transferência com contexto',
+    'Agenda e follow-up',
+    'Automações e integrações',
+    'Karina · IA integrada',
   ]
 
   const socials = [
@@ -266,7 +266,7 @@ function ProfessionalFooter() {
               <span>K</span><strong>KORAX</strong>
             </a>
             <h3>Seu WhatsApp deixa de ser só conversa e passa a operar.</h3>
-            <p>Funcionário digital, IA humanizada e operação comercial conectada para empresas que vendem e atendem pelo WhatsApp.</p>
+            <p>Plataforma comercial conectada para empresas que atendem e vendem pelo WhatsApp.</p>
             <a className="v5plus-footer-cta" href={WHATSAPP_URL}>
               Testar a Korax no WhatsApp <ArrowRight size={16} />
             </a>
