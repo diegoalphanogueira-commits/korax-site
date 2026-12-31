@@ -255,3 +255,19 @@ h1,h2,h3,.v5-capability strong,.v5-product-copy strong,.v5-journey-item strong{f
 @media(max-width:900px){.korax-delay-demo-wrap{justify-self:center;position:relative;top:auto;max-width:560px}}
 @media(max-width:680px){.delay-demo-avatar{width:40px;height:40px}.korax-delay-demo .karina-demo-identity strong{font-size:13px}.korax-delay-demo .karina-demo-identity>span{font-size:10px}.delay-demo-result strong{font-size:10px}.delay-demo-result small{font-size:9px}.delay-demo-gap{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.delay-demo-gap.is-visible{animation:none}}
+
+/* Home v6 — balanced, centered hero typography on phones only. */
+@media (max-width:680px) {
+  .korax-copy-stable .v6-hero {padding-top:34px}
+  .korax-copy-stable .v6-hero-copy {text-align:center}
+  .korax-copy-stable .v6-hero .v6-kicker {max-width:100%;margin:0 auto;justify-content:center;text-align:center;line-height:1.4}
+  .korax-copy-stable .v6-hero h1 {width:100%;max-width:440px;margin:20px auto 18px;text-align:center;font-size:clamp(29px,8.55vw,42px);line-height:1.16;letter-spacing:-.024em;text-wrap:balance}
+  .korax-copy-stable .v6-hero h1>span,.korax-copy-stable .v6-hero h1>em {display:block;max-width:100%;margin:0 auto;text-align:center;text-wrap:balance}
+  .korax-copy-stable .v6-hero h1>em {margin-top:5px}
+  .korax-copy-stable .v6-hero-copy>p {max-width:39ch;text-align:center;margin:0 auto;line-height:1.65}
+  .korax-copy-stable .v6-hero .v6-actions {margin-top:22px}
+}
+@media (max-width:355px) {
+  .korax-copy-stable .v6-hero h1 {font-size:clamp(27px,8.4vw,30px);letter-spacing:-.022em}
+  .korax-copy-stable .v6-hero .v6-kicker {font-size:8px;letter-spacing:.04em}
+}
