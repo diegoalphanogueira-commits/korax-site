@@ -1,7 +1,6 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import KoraxLandingV6 from './KoraxLandingV6.jsx'
-import PainConversationPatch from './PainConversationPatch.jsx'
 import PainFifthStepPatch from './PainFifthStepPatch.jsx'
 import ConversionFlowPatch from './ConversionFlowPatch.jsx'
 import SectionOrderPatch from './SectionOrderPatch.jsx'
@@ -13,7 +12,6 @@ import './korax-landing-v5.css'
 import './v5plus-authority-footer.css'
 import './korax-landing-v6.css'
 import './pain-premium.css'
-import './pain-whatsapp-live.css'
 import './pain-fifth-step.css'
 import './frustration-premium.css'
 import './frustration-desktop-fix.css'
@@ -39,7 +37,6 @@ import './commercial-home-2027.css'
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <KoraxLandingV6 />
-    <PainConversationPatch />
     <PainFifthStepPatch />
     <ConversionFlowPatch />
     <SectionOrderPatch />

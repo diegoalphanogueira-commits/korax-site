@@ -179,6 +179,79 @@ function Marquee() {
   )
 }
 
+const delayedMessages = [
+  ['client', 'Olá! Gostaria de saber o valor e a disponibilidade do serviço.', '09:12'],
+  ['client', 'Oi, tudo bem? Conseguem me responder?', '09:18'],
+  ['agent', 'Olá! Desculpe a demora. Claro, posso verificar para você.', '10:15'],
+  ['client', 'Obrigado, mas já fechei com outra empresa.', '10:17'],
+]
+
+function DelayedChatDemo() {
+  const demoRef = useRef(null)
+  const [started, setStarted] = useState(false)
+  const [run, setRun] = useState(0)
+  const [step, setStep] = useState(0)
+  useEffect(() => {
+    const start = () => setStarted(true)
+    if (typeof IntersectionObserver === 'undefined') { start(); return }
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) { start(); observer.disconnect() }
+    }, { threshold: 0.12 })
+    if (demoRef.current) observer.observe(demoRef.current)
+    // Fallback for in-app mobile browsers.
+    const check = () => {
+      const rect = demoRef.current?.getBoundingClientRect()
+      if (rect && rect.top < window.innerHeight && rect.bottom > 0) start()
+    }
+    check()
+    window.addEventListener('scroll', check, { passive: true })
+    return () => { observer.disconnect(); window.removeEventListener('scroll', check) }
+  }, [])
+  useEffect(() => {
+    if (!started) return
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) { setStep(5); return }
+    setStep(1)
+    const timeline = [[850, 2], [1650, 3], [3000, 4], [4400, 5]]
+    const timers = timeline.map(([delay, value]) => window.setTimeout(() => setStep(value), delay))
+    return () => timers.forEach(timer => window.clearTimeout(timer))
+  }, [started, run])
+  return (
+    <div className="korax-delay-demo-wrap" ref={demoRef}>
+      <div className="karina-demo korax-delay-demo">
+        <div className="karina-demo-top">
+          <span className="delay-demo-avatar" aria-hidden="true"><Building2 size={23} /></span>
+          <div className="karina-demo-identity"><strong>Atendimento comercial</strong><span>WhatsApp da empresa</span></div>
+          <span className="karina-demo-tag">SIMULAÇÃO</span>
+        </div>
+        <div className="karina-demo-conversation" role="log" aria-live="polite" aria-label="Exemplo de conversa com resposta tardia">
+          <div className="karina-demo-date">Hoje · 09:12</div>
+          {delayedMessages.map(([who, message, time], i) => {
+            const shown = step >= (i < 2 ? i + 1 : i + 2)
+            const waiting = step === 3 && i === 2
+            return <div className="delay-demo-turn" key={i}>
+              {i === 2 && <div className={'delay-demo-gap'+(step >= 3 ? ' is-visible' : '')} aria-hidden={step < 3}><Clock3 size={13} aria-hidden="true" /> 1h03 sem resposta</div>}
+              <div className={'karina-demo-row '+who+(shown ? ' is-visible' : '')+(waiting ? ' is-typing' : '')} aria-hidden={!shown && !waiting}>
+                <div className="karina-demo-bubble">
+                  <span className="karina-demo-text">{message}<small>{time}{who === 'client' && <Check size={12} aria-hidden="true" />}</small></span>
+                  {waiting && <span className="karina-typing" aria-label="Atendente digitando"><i /><i /><i /><span>Digitando</span></span>}
+                </div>
+              </div>
+            </div>
+          })}
+        </div>
+        <div className="karina-demo-bottom">
+          <div className={'delay-demo-result'+(step === 5 ? ' is-lost' : '')} role="status">
+            <span aria-hidden="true">{step === 5 ? <span>!</span> : <Clock3 size={15} />}</span>
+            <div><strong>{step === 5 ? 'Oportunidade perdida' : step >= 4 ? 'Resposta tardia' : 'Aguardando resposta'}</strong><small>{step === 5 ? 'O cliente fechou com outra empresa.' : step >= 4 ? 'O cliente esperou mais de uma hora.' : 'O cliente ainda aguarda atendimento.'}</small></div>
+          </div>
+          <button type="button" className="karina-demo-replay" onClick={() => { setStarted(true); setRun(value => value + 1) }} aria-label="Repetir simulação de espera"><RefreshCw size={15} aria-hidden="true" /><span>Repetir</span></button>
+        </div>
+      </div>
+      <p className="delay-demo-note">Simulação ilustrativa de uma oportunidade perdida pela demora no atendimento.</p>
+    </div>
+  )
+}
+
 function Pain() {
   const pains = [
     ['Cliente chama', 'Sua equipe está atendendo, em reunião ou resolvendo outra coisa.'],
@@ -202,14 +275,7 @@ function Pain() {
               </motion.article>
             ))}
           </div>
-          <motion.div className="v5-pain-visual" {...reveal}>
-            <div className="v5-phone-time"><Clock3 size={16} /> 09:12</div>
-            <div className="v5-phone-message">Oi! Vocês fazem avaliação? Queria saber valor e disponibilidade.</div>
-            <div className="v5-wait-line"><span>15 min</span><i /></div>
-            <div className="v5-wait-line"><span>31 min</span><i /></div>
-            <div className="v5-lost-message">Obrigada, já consegui com outra empresa.</div>
-            <div className="v5-pain-caption"><strong>O interesse existia.</strong><span>A continuidade não.</span></div>
-          </motion.div>
+          <DelayedChatDemo />
         </div>
       </div>
     </section>

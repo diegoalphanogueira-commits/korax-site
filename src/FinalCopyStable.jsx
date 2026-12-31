@@ -43,16 +43,6 @@ const setCards = (selector, copies) => {
   })
 }
 
-const ensurePainBridge = () => {
-  const visual = document.querySelector('.v5-pain-visual')
-  if (!visual || visual.querySelector('.korax-pain-bridge')) return
-
-  const bridge = document.createElement('div')
-  bridge.className = 'korax-pain-bridge'
-  bridge.innerHTML = '<small>NA PRÁTICA</small><strong>O cliente chama, espera e fecha com quem respondeu primeiro.</strong>'
-  visual.prepend(bridge)
-}
-
 const removeLongDashes = () => {
   if (!document.body) return
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
@@ -124,9 +114,6 @@ function applyFinalCopy() {
     }
   }
 
-  setText('.pw-result strong', 'O interesse existia.')
-  setText('.pw-result span', 'A resposta chegou tarde demais.')
-  ensurePainBridge()
 
   // SOLUÇÃO
   setText('.v5-employee .v5-label', 'A ESTRUTURA QUE SUA EQUIPE PRECISA')

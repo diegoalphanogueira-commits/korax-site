@@ -234,3 +234,24 @@ h1,h2,h3,.v5-capability strong,.v5-product-copy strong,.v5-journey-item strong{f
  .karina-demo-replay{padding:8px 7px}
 }
 @media(prefers-reduced-motion:reduce){.karina-demo-row.is-visible .karina-demo-bubble,.karina-typing i,.karina-demo-result.is-visible{animation:none}}
+
+/* Home v5 — realistic customer-side chat, consistent with the Karina demo. */
+.korax-copy-stable .v5-pain-grid{align-items:start}
+.korax-delay-demo-wrap{min-width:0;width:100%;max-width:505px;justify-self:end;align-self:start;position:sticky;top:92px}
+.korax-delay-demo{box-shadow:0 14px 40px #173b7620;border-color:#d5e1f3}
+.delay-demo-avatar{display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:50%;background:#e7efff;color:#245dcc}
+.korax-delay-demo .karina-demo-tag{background:#eff3f9;color:#576e91}
+.delay-demo-turn{min-width:0}
+.delay-demo-gap{display:flex;justify-content:center;align-items:center;gap:5px;color:#87642b;font-size:11px;font-weight:700;line-height:1.3;margin:5px 0 10px;visibility:hidden}
+.delay-demo-gap.is-visible{visibility:visible;animation:karinaEnter .32s ease both}
+.delay-demo-result{display:flex;align-items:center;gap:8px;min-width:0}
+.delay-demo-result>span{display:grid;place-items:center;width:27px;height:27px;flex:none;background:#fff1d8;color:#946218;border-radius:50%;font-weight:800}
+.delay-demo-result>div{display:grid;gap:2px;min-width:0}
+.delay-demo-result strong{color:#80591f;font-size:11px;line-height:1.3}
+.delay-demo-result small{color:#62778b;font-size:10px;line-height:1.3}
+.delay-demo-result.is-lost>span{background:#fce7e8;color:#a52e43}
+.delay-demo-result.is-lost strong{color:#9d3044}
+.delay-demo-note{color:#5e7290;font:400 11px/1.45 "DM Sans",sans-serif;margin:10px 2px 0}
+@media(max-width:900px){.korax-delay-demo-wrap{justify-self:center;position:relative;top:auto;max-width:560px}}
+@media(max-width:680px){.delay-demo-avatar{width:40px;height:40px}.korax-delay-demo .karina-demo-identity strong{font-size:13px}.korax-delay-demo .karina-demo-identity>span{font-size:10px}.delay-demo-result strong{font-size:10px}.delay-demo-result small{font-size:9px}.delay-demo-gap{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.delay-demo-gap.is-visible{animation:none}}
