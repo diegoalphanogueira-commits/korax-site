@@ -307,7 +307,7 @@ body.bio-page{font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"
 .karina-chat .kc-panel[hidden],.karina-chat .kc-body[hidden]{display:none!important}
 @media(max-width:600px){.bio-page .karina-chat .kc-head{padding:11px 12px;gap:9px}.karina-chat .kc-head h2{font-size:17px}.karina-chat .kc-avatar{width:42px;height:42px}.karina-chat .kc-body{padding:11px 10px}.karina-chat .kc-log{max-height:270px}.karina-chat .kc-mini{width:25px;height:25px}.karina-chat .kc-panel{padding:10px 11px}.karina-chat .kc-bubble{font-size:13.5px}.karina-chat .kc-foot p{font-size:10.5px}}
 
-.bio-page .academy-feature .creator-coming-soon{background:#eaf1fb;border:1px solid #dce7f7;color:#446083;cursor:default;box-shadow:none;justify-content:center}.bio-page .academy-feature .creator-coming-soon::before{display:none!important}
+.bio-page .academy-feature[href]{text-decoration:none;color:inherit}.bio-page .academy-feature[href]:hover .card-action{background:#0346b9}.bio-page .academy-feature[href]:focus-visible{outline:3px solid #1259cf;outline-offset:3px}
 </style>
 </head>
 <body class="bio-page">
@@ -338,17 +338,17 @@ const future = develop(idea);</pre>
 </div>
 </section>
 </div>
-<!-- CREATOR: pré-lançamento. Link comercial somente após homologação da oferta. -->
-<section class="academy-feature academy-feature-preview" aria-labelledby="academy-feature-title">
+<!-- CREATOR: página de apresentação liberada; inscrições em breve. -->
+<a class="academy-feature academy-feature-preview" href="/creator/?utm_source=instagram&amp;utm_medium=bio" aria-labelledby="academy-feature-title creator-feature-action">
   <div class="card-motion-photo academy-feature-media"><img src="/media/bio/korax-creator-class.webp" width="1500" height="500" alt="Cena ilustrativa de Diego Nogueira orientando dois alunos na criação de software" loading="lazy" decoding="async"></div>
   <div class="academy-feature-copy">
     <div class="academy-feature-kicker"><span>Formação em tecnologia &amp; IA</span><span class="academy-free-badge">Turma fundadora</span></div>
     <h2 id="academy-feature-title">Korax Creator</h2>
     <p class="academy-description"><strong>Torne-se um Creator.</strong> Aprenda a criar sites, aplicativos, sistemas e automações com IA, do zero à comercialização.</p>
     <div class="academy-seat-status"><span class="academy-seat-dot" aria-hidden="true"></span>Inscrições em breve</div>
-    <span class="card-action creator-coming-soon" role="status">Em breve</span>
+    <span class="card-action" id="creator-feature-action">Conheça a formação <span aria-hidden="true">↗</span></span>
   </div>
-</section>
+</a>
 <nav class="portal-grid" aria-label="Explore as soluções Korax">
 <a class="portal-card" href="/?utm_source=instagram&amp;utm_medium=bio">
 <span class="card-motion-photo"><img src="/media/bio/panorama-empresas-operacao.webp" width="1500" height="500" alt="Cena ilustrativa de uma operação comercial usando atendimento e CRM" fetchpriority="high"></span>
