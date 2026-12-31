@@ -244,8 +244,8 @@ function DigitalEmployee() {
           ))}
         </div>
         <motion.div className="v5-employee-quote" {...reveal}>
-          <p>Sua equipe não deveria passar o dia respondendo WhatsApp.</p>
-          <strong>Deveria entrar na conversa quando realmente faz diferença.</strong>
+          <span className="korax-bridge-icon" aria-hidden="true"><Workflow size={22} /></span>
+          <div className="korax-bridge-copy"><small>GESTÃO COMERCIAL NA PRÁTICA</small><strong>Uma operação que não depende da memória.</strong><p>Com o atendimento centralizado, sua equipe sabe quem está responsável, em que etapa cada cliente está e quando deve fazer o próximo contato.</p></div>
         </motion.div>
       </div>
     </section>
@@ -312,8 +312,8 @@ function Training() {
           </div>
         </div>
         <motion.div className="v5-training-manifesto" {...reveal}>
-          <span>A operação comercial é a base.</span>
-          <strong>A inteligência artificial se adapta a ela.</strong>
+          <span className="korax-bridge-icon" aria-hidden="true"><Sparkles size={22} /></span>
+          <div className="korax-bridge-copy"><small>IA COMO DIFERENCIAL</small><strong>A tecnologia se adapta à sua operação.</strong><p>Você define o processo, os limites e as responsabilidades. A Karina apoia sua equipe de acordo com essa estrutura.</p></div>
         </motion.div>
       </div>
     </section>
