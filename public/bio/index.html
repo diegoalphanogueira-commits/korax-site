@@ -410,13 +410,14 @@ const future = develop(idea);</pre>
   if(!chat) return;
   var log=chat.querySelector('.kc-log'), choices=chat.querySelector('.kc-choices'), reset=chat.querySelector('.kc-reset'), back=chat.querySelector('.kc-back'), caption=chat.querySelector('.kc-caption');
   var start='Oi! Tudo bem? Sou a Karina, assistente virtual da Korax. 😊';
-  var introQuestion='Me conta: o que você gostaria de transformar no seu negócio?';
+  var introQuestion='Me conta: o que você quer conhecer hoje?';
   var history=[], node='start';
   var flows={
     start:{say:start,options:[
       ['Atendimento e vendas','business'],
       ['Corretora de seguros','insurance'],
       ['Criar meu projeto','project'],
+      ['Conhecer a formação Creator','creator'],
       ['Preciso de orientação','help'],
       ['Falar com a equipe','human']
     ]},
@@ -424,13 +425,15 @@ const future = develop(idea);</pre>
       ['Centralizar WhatsApps e equipe','businessDone'],
       ['Organizar vendas e oportunidades','businessDone'],
       ['Automatizar atendimento com IA','businessDone'],
-      ['Conhecer todos os recursos','businessDone']
+      ['Conhecer todos os recursos','businessDone'],
+      ['Dúvidas sobre planos e implantação','businessDone']
     ]},
     insurance:{say:'Temos uma solução para corretoras. Qual é a sua prioridade?',options:[
       ['Gestão da equipe e WhatsApps','insuranceDone'],
       ['Organização da carteira e oportunidades','insuranceDone'],
       ['Processos de venda e pós-venda','insuranceDone'],
-      ['Ver uma demonstração','insuranceDone']
+      ['Ver uma demonstração','insuranceDone'],
+      ['Dúvidas sobre implantação','insuranceDone']
     ]},
     project:{say:'Vamos lá! Qual solução você precisa?',options:[
       ['Site ou landing page','projectStage'],
@@ -443,19 +446,57 @@ const future = develop(idea);</pre>
     projectStage:{say:'Em que fase está seu projeto?',options:[
       ['Tenho uma ideia inicial','projectDone'],
       ['Já tenho os requisitos definidos','projectDone'],
-      ['Quero melhorar um sistema existente','projectDone']
+      ['Quero melhorar um sistema existente','projectDone'],
+      ['Quero entender prazo e investimento','projectDone']
     ]},
     help:{say:'Sem problema! Qual é o seu maior desafio?',options:[
       ['Recebo muitos contatos e quero organizar','business'],
       ['Quero reduzir tarefas manuais','project'],
       ['Preciso de um sistema ou aplicativo','project'],
+      ['Quero aprender a criar tecnologia','creator'],
       ['Quero avaliar possibilidades com a equipe','human']
     ]},
     businessDone:{say:'A plataforma Korax pode te ajudar. Quer conhecer ou conversar com nossa equipe?',page:['Conhecer a plataforma','/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
     insuranceDone:{say:'A Korax para corretoras pode ser a solução. Veja como funciona ou fale com a equipe.',page:['Conhecer a solução para corretoras','/corretoras-de-seguros/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
     projectDone:{say:'Ótimo! Vamos conversar sobre seu projeto e preparar uma proposta sob medida.',page:['Preencher briefing do projeto','/projetos/?utm_source=instagram&utm_medium=bio&utm_campaign=karina_chat']},
-    human:{say:'Claro! Você pode conversar com nossa equipe pelo WhatsApp.'}
+    creator:{say:'A Korax Creator é uma formação prática para quem quer aprender a criar soluções com IA, mesmo começando do zero. O que você gostaria de saber?',options:[
+      ['Preciso saber programar?','creatorBeginner'],
+      ['O que vou aprender a criar?','creatorLearn'],
+      ['Como funciona a formação?','creatorFormat'],
+      ['Quando abrem as inscrições?','creatorEnroll']
+    ]},
+    creatorBeginner:{say:'Não precisa chegar sabendo programar. A proposta é começar pelos fundamentos e avançar com projetos práticos, no seu ritmo. Quer conversar com a equipe sobre a próxima turma?'},
+    creatorLearn:{say:'Você vai conhecer a criação de sites, sistemas, aplicativos e automações com IA, da ideia à publicação e à visão comercial. A metodologia completa faz parte da formação.'},
+    creatorFormat:{say:'A proposta é uma jornada guiada, com projetos e orientação para desenvolver habilidades práticas. O formato e o calendário da turma fundadora serão divulgados na abertura.'},
+    creatorEnroll:{say:'Estamos preparando a turma fundadora. Inscrições, valores e datas ainda serão anunciados. Se quiser, pode manifestar seu interesse diretamente com nossa equipe.'},
+    human:{say:'Claro! Vou te direcionar para nossa equipe. Você pode abrir o WhatsApp com o resumo desta conversa e enviar quando quiser.'}
   };
+  var replyByAnswer={
+    'Centralizar WhatsApps e equipe':'A Korax reúne atendimento e equipe em uma única operação, ajudando a organizar as conversas sem depender de cada celular. Quer conhecer melhor?',
+    'Organizar vendas e oportunidades':'Você consegue acompanhar oportunidades e os próximos passos do atendimento em um CRM. Vamos mostrar como isso se encaixa no seu negócio?',
+    'Automatizar atendimento com IA':'É possível estruturar atendimentos automatizados e assistentes virtuais alinhados ao seu negócio, com encaminhamento para a equipe. Quer conhecer a plataforma?',
+    'Conhecer todos os recursos':'A Korax reúne WhatsApp, atendimento, CRM e automações para empresas. Você pode conhecer a plataforma ou conversar com nossa equipe.',
+    'Dúvidas sobre planos e implantação':'A configuração e os planos dependem do tamanho da equipe e das necessidades da operação. Nossa equipe pode orientar sobre a opção adequada.',
+    'Gestão da equipe e WhatsApps':'A solução ajuda a centralizar os atendimentos da corretora e organizar a equipe. Posso te direcionar para conhecer a plataforma.',
+    'Organização da carteira e oportunidades':'A Korax ajuda a organizar os contatos e acompanhar oportunidades da corretora. Nossa equipe pode mostrar o fluxo na prática.',
+    'Processos de venda e pós-venda':'A proposta é conectar atendimento, acompanhamento comercial e pós-venda numa operação mais organizada. Quer conhecer a solução?',
+    'Ver uma demonstração':'Perfeito! Você pode conhecer a solução para corretoras ou solicitar uma conversa com nossa equipe para ver o que se aplica ao seu negócio.',
+    'Dúvidas sobre implantação':'A implantação é alinhada à realidade da corretora. Podemos conversar sobre sua operação e os recursos que fazem sentido para ela.',
+    'Site ou landing page':'Um site bem estruturado pode apresentar sua marca e facilitar a chegada de clientes. Em que fase está seu projeto?',
+    'Aplicativo':'Podemos avaliar um aplicativo adequado à experiência e às necessidades do seu público. Em que fase está sua ideia?',
+    'Software ou sistema de gestão':'Podemos avaliar um sistema sob medida para organizar os processos do seu negócio. Em que fase está o projeto?',
+    'Automação ou integração':'Podemos avaliar como conectar ferramentas e reduzir tarefas repetitivas da sua operação. Em que fase está o projeto?',
+    'Agente de inteligência artificial':'Podemos entender o objetivo do seu agente virtual e avaliar a melhor solução. Em que fase está o projeto?',
+    'Outro projeto':'Tudo bem! Podemos entender a sua necessidade e avaliar uma solução personalizada. Em que fase está o projeto?',
+    'Tenho uma ideia inicial':'Ótimo. Vamos entender o problema que você quer resolver e avaliar o melhor caminho, mesmo que a ideia ainda esteja começando.',
+    'Já tenho os requisitos definidos':'Excelente! Nossa equipe pode analisar os requisitos e preparar uma proposta alinhada ao escopo do seu projeto.',
+    'Quero melhorar um sistema existente':'Podemos avaliar o que já existe, identificar necessidades de melhoria e propor uma evolução adequada.',
+    'Quero entender prazo e investimento':'Prazo e investimento dependem do escopo do projeto. Nossa equipe pode entender sua necessidade e orientar sobre uma estimativa.',
+    'Recebo muitos contatos e quero organizar':'Podemos te orientar sobre centralização e organização dos atendimentos. Qual é a prioridade para sua operação?',
+    'Quero reduzir tarefas manuais':'Automação pode ajudar a reduzir retrabalho. Que tipo de solução você gostaria de explorar?',
+    'Preciso de um sistema ou aplicativo':'Vamos entender a ideia primeiro. Qual tipo de solução mais combina com sua necessidade?'
+  };
+  function replyFor(h){return replyByAnswer[h.answer]||flows[h.to].say;}
 
   var panel=chat.querySelector('.kc-panel'),sound=chat.querySelector('.kc-sound');
   var portrait='/bio/karina-avatar.webp', pending=false, replyTimer=null, idleTimer=null, followTimer=null, version=0, typingRow=null;
@@ -533,6 +574,8 @@ const future = develop(idea);</pre>
   function cancelReply(){version++;if(replyTimer!==null){clearTimeout(replyTimer);replyTimer=null;}clearTyping();pending=false;panel.setAttribute('aria-busy','false');}
   function contextualReminder(){
     if(node==='start')return 'Se estiver em dúvida, escolha “Preciso de orientação”. Posso te indicar um caminho.';
+    if(node==='creator')return 'Se quiser saber como começar, escolha a dúvida que faz mais sentido para você.';
+    if(node.indexOf('creator')===0)return 'Se quiser conversar sobre a próxima turma, o botão do WhatsApp abre o contato com nossa equipe.';
     if(node==='project'||node==='projectStage')return 'Não precisa ter tudo definido. Escolha a opção mais próxima da sua ideia e seguimos daqui.';
     if(node==='business'||node==='insurance'||node==='help')return 'Se quiser, selecione a prioridade que mais combina com o seu negócio.';
     return 'Se preferir, o botão do WhatsApp abre a conversa com nossa equipe.';
@@ -588,13 +631,14 @@ const future = develop(idea);</pre>
     message(entry.answer,true,entry.at,true,false);pending=true;panel.setAttribute('aria-busy','true');
     choices.replaceChildren();caption.textContent='Aguarde a resposta da Karina…';updateNav();showTyping();
     var ticket=++version;
-    var delay=Math.min(1800,Math.max(700,500+flows[node].say.length*9));
+    entry.replyText=replyFor(entry);
+    var delay=Math.min(1800,Math.max(700,500+entry.replyText.length*9));
     // Keep the interface responsive; reduced-motion users get a short static indicator.
     delay=waitTime(delay);
     replyTimer=setTimeout(function(){
       if(ticket!==version)return;
       replyTimer=null;clearTyping();pending=false;panel.setAttribute('aria-busy','false');
-      entry.replyAt=clockTime();message(flows[node].say,false,entry.replyAt,true,true);drawChoices(true);
+      entry.replyAt=clockTime();message(entry.replyText,false,entry.replyAt,true,true);drawChoices(true);
     },delay);
   }
   function beginIntro(){
@@ -619,7 +663,7 @@ const future = develop(idea);</pre>
     message(introQuestion,false,initialQuestionAt||clockTime(),false,false);
     history.forEach(function(h){
       message(h.answer,true,h.at,false,false);
-      message(flows[h.to].say,false,h.replyAt||clockTime(),false,false);
+      message(h.replyText||replyFor(h),false,h.replyAt||clockTime(),false,false);
     });
     drawChoices(focus);scrollLog();
   }
