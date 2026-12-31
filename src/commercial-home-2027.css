@@ -86,3 +86,63 @@ h1,h2,h3,.v5-capability strong,.v5-product-copy strong,.v5-journey-item strong{f
  .korax-copy-stable .v5-training-manifesto span{font-size:13px}
 }
 @media(max-width:355px){.v5-shell{width:calc(100% - 26px)}.korax-copy-stable .v6-hero h1{font-size:34px}.korax-copy-stable .v6-proof span{font-size:10px}}
+
+/* Homepage v2 — photo-led hero, restrained highlights and editorial founder profile. */
+.korax-copy-stable .v6-hero{isolation:isolate;background:#071432;color:#fff;padding:62px 0 54px;border-bottom:1px solid #182f61}
+.korax-copy-stable .v6-hero::before{display:block;content:"";position:absolute;z-index:-1;inset:0;height:auto;background:linear-gradient(90deg,#06112ded 0%,#071737d9 45%,#071b40b5 100%),url('/media/editorial/korax-atendimento.webp') center 38% / cover no-repeat}
+.korax-copy-stable .v6-hero h1{font-size:clamp(40px,4.55vw,65px);color:#fff;line-height:1.1;letter-spacing:-.046em;max-width:710px}
+.korax-copy-stable .v6-hero h1>em{color:#8ebdff}
+.korax-copy-stable .v6-kicker{color:#d6e6ff;background:#143064b3;border-color:#749be946}
+.korax-copy-stable .v6-kicker span{background:#8ebdff}
+.korax-copy-stable .v6-hero-copy>p{color:#dce6f8;max-width:620px;font-size:16.5px;line-height:1.68}
+.korax-copy-stable .v6-btn.secondary{color:#fff;background:#263d64a6;border-color:#b1c8ee66}
+.korax-copy-stable .v6-proof span{color:#e1ebfb;background:#122a55bb;border-color:#8eace63d}
+.korax-copy-stable .v6-vsl-frame{border:1px solid #9cbbf860!important;box-shadow:0 18px 48px #0006!important}
+.korax-copy-stable .v5-employee-quote,.korax-copy-stable .v5-training-manifesto{background:linear-gradient(130deg,#fff,#edf4ff);border:1px solid #d6e4f8;border-left:3px solid #0057ff;border-radius:14px;display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;gap:14px;padding:20px 22px;text-align:left;color:#102b50;box-shadow:0 5px 20px #183d740a;margin-top:20px}
+.korax-copy-stable .korax-bridge-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:#e1ebff;border:1px solid #d5e4fb;color:#0057df;flex:none}
+.korax-copy-stable .korax-bridge-copy{min-width:0}
+.korax-copy-stable .korax-bridge-copy small{display:block;color:#416ba8;font-size:10px;letter-spacing:.075em;font-weight:700;margin-bottom:6px}
+.korax-copy-stable .korax-bridge-copy strong{display:block;color:#112c53;font:700 clamp(19px,2.2vw,26px)/1.23 "Space Grotesk","DM Sans",sans-serif;letter-spacing:-.025em;margin:0 0 6px}
+.korax-copy-stable .korax-bridge-copy p{font:400 14px/1.55 "DM Sans",sans-serif;color:#536c8c;margin:0}
+.korax-copy-stable .founder-v3{padding:62px 0;background:linear-gradient(145deg,#f7faff,#eef4fc)}
+.korax-copy-stable .founder-v3 .founder-v3-grid{gap:38px;align-items:center}
+.korax-copy-stable .founder-v3 .founder-v3-photo{border-radius:19px;border:1px solid #cdddf3;box-shadow:0 16px 38px #173b761c}
+.korax-copy-stable .founder-v3 .founder-v3-badge{left:13px;right:auto;bottom:13px;min-height:0;max-width:calc(100% - 26px);padding:9px 12px;border-radius:9px;box-shadow:none;background:#091a39df}
+.korax-copy-stable .founder-v3 .founder-v3-badge small{font-size:8px}
+.korax-copy-stable .founder-v3 .founder-v3-copy{max-width:none;padding:29px;border-radius:18px;border:1px solid #dbe6f5;background:#fff;box-shadow:0 8px 26px #143c720a}
+.korax-copy-stable .founder-v3 .founder-v3-eyebrow{font-size:10px;letter-spacing:.07em;margin-bottom:10px}
+.korax-copy-stable .founder-v3 .founder-v3-title{font:700 clamp(31px,4vw,48px)/1.1 "Space Grotesk","DM Sans",sans-serif;letter-spacing:-.04em;color:#101f39;margin:0 0 15px}
+.korax-copy-stable .founder-v3 .founder-v3-title em{font-size:clamp(18px,2.15vw,25px);line-height:1.24;color:#0057dc;letter-spacing:-.023em;margin-top:6px}
+.korax-copy-stable .founder-v3 .founder-v3-lead{font-size:15.5px;line-height:1.65;font-weight:700;color:#2d4568;margin:0 0 12px;max-width:100%}
+.korax-copy-stable .founder-v3 .founder-v3-story{padding:0;border:0;background:none;font-size:15px;line-height:1.67;color:#536984;max-width:100%}
+.korax-copy-stable .founder-v3 .founder-v3-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px;border-top:1px solid #e4ecf8;padding-top:15px}
+.korax-copy-stable .founder-v3 .founder-v3-meta span{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:5px;flex-wrap:wrap;min-height:0;padding:6px 8px;background:#f4f8ff;border:1px solid #deebfc;border-radius:7px;box-shadow:none;color:#547092;font-size:11px;line-height:1.4;max-width:100%}
+.korax-copy-stable .founder-v3 .founder-v3-meta strong{color:#194c96;font-size:11.5px;font-weight:700;letter-spacing:0}
+.korax-copy-stable .founder-v3 .founder-v3-thesis{background:#f0f5ff;border:1px solid #d9e6fa;border-radius:11px;box-shadow:none;padding:13px 15px;grid-template-columns:34px minmax(0,1fr);gap:10px;margin-top:15px}
+.korax-copy-stable .founder-v3 .founder-v3-thesis::after{display:none}
+.korax-copy-stable .founder-v3 .founder-v3-thesis>svg{width:34px;height:34px;background:#e0ebff;border:1px solid #d2e2fc;color:#0057df;padding:7px;border-radius:8px}
+.korax-copy-stable .founder-v3 .founder-v3-thesis small{font-size:9px;color:#4070b0;letter-spacing:.07em}
+.korax-copy-stable .founder-v3 .founder-v3-thesis strong{font-size:13px;line-height:1.55;color:#234574;font-weight:700}
+@media(max-width:920px){.korax-copy-stable .v6-hero h1{font-size:clamp(34px,4.9vw,52px)}}
+@media(max-width:680px){
+ .korax-copy-stable .v6-hero{padding:29px 0 31px}
+ .korax-copy-stable .v6-hero::before{background:linear-gradient(180deg,#06132cde 0%,#061631e5 45%,#061631 100%),url('/media/editorial/korax-atendimento.webp') center top / auto 520px no-repeat}
+ .korax-copy-stable .v6-hero h1{font-size:clamp(30px,8.35vw,39px);letter-spacing:-.035em;line-height:1.12;margin:15px 0 13px}
+ .korax-copy-stable .v6-hero-copy>p{font-size:14px;line-height:1.63}
+ .korax-copy-stable .v5-employee-quote,.korax-copy-stable .v5-training-manifesto{grid-template-columns:34px minmax(0,1fr);padding:14px 12px;gap:10px;margin-top:15px;border-radius:11px}
+ .korax-copy-stable .korax-bridge-icon{height:34px;width:34px;border-radius:8px}.korax-copy-stable .korax-bridge-icon svg{width:18px;height:18px}
+ .korax-copy-stable .korax-bridge-copy small{font-size:9px;margin-bottom:4px}
+ .korax-copy-stable .korax-bridge-copy strong{font-size:17px;line-height:1.25;margin-bottom:5px}
+ .korax-copy-stable .korax-bridge-copy p{font-size:12.5px;line-height:1.5}
+ .korax-copy-stable .founder-v3{padding:43px 0}
+ .korax-copy-stable .founder-v3 .v5-shell{padding-left:0;padding-right:0}
+ .korax-copy-stable .founder-v3 .founder-v3-grid{gap:14px;grid-template-columns:1fr}
+ .korax-copy-stable .founder-v3 .founder-v3-photo{border-radius:15px;aspect-ratio:4/4.4}
+ .korax-copy-stable .founder-v3 .founder-v3-copy{border-radius:15px;margin:0;padding:18px 15px}
+ .korax-copy-stable .founder-v3 .founder-v3-title{font-size:clamp(29px,8vw,36px);margin-bottom:12px}
+ .korax-copy-stable .founder-v3 .founder-v3-title em{font-size:18px}
+ .korax-copy-stable .founder-v3 .founder-v3-lead,.korax-copy-stable .founder-v3 .founder-v3-story{font-size:13.5px;line-height:1.6}
+ .korax-copy-stable .founder-v3 .founder-v3-meta{gap:6px;margin-top:13px;padding-top:12px}
+ .korax-copy-stable .founder-v3 .founder-v3-thesis{padding:11px 10px;gap:8px;margin-top:12px}
+ .korax-copy-stable .founder-v3 .founder-v3-thesis strong{font-size:12px}
+}

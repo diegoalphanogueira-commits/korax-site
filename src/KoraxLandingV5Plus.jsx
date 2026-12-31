@@ -156,7 +156,7 @@ function FounderPhoto() {
       )}
       <div className="v5plus-founder-badge founder-v3-badge">
         <BadgeCheck size={16} />
-        <span><small>COFUNDADOR</small>Korax</span>
+        <span><small>COFUNDADOR · KORAX TECNOLOGIA</small>Diego Nogueira</span>
       </div>
     </div>
   )
@@ -193,27 +193,26 @@ function FounderSection() {
             <span className="v5plus-eyebrow founder-v3-eyebrow">QUEM ESTÁ POR TRÁS DA KORAX</span>
 
             <h2 className="founder-v3-title">
-              <span>Diego Nogueira.</span>
-              <em>+7 anos transformando conversas em vendas pelo WhatsApp.</em>
+              <span>Diego Nogueira</span>
+              <em>Estratégia comercial e tecnologia para negócios.</em>
             </h2>
 
             <p className="v5plus-founder-intro founder-v3-lead">
-              Há mais de 7 anos atuo entre marketing, vendas e tecnologia. Nesse caminho, aprendi uma coisa simples: gerar atenção não basta — é preciso transformar cada conversa em um próximo passo comercial.
+              Diego Nogueira atua há mais de 7 anos nas áreas de marketing, vendas e tecnologia, com experiência em estruturação de operações comerciais e desenvolvimento de soluções digitais.
             </p>
 
             <p className="founder-v3-story">
-              Hoje ajudo empresas a organizar essa jornada de ponta a ponta: posicionamento, atendimento, qualificação, CRM, follow-up, automação e inteligência artificial trabalhando dentro do mesmo processo. A Korax nasceu justamente dessa prática.
+              À frente da Korax Tecnologia, une visão de negócios e desenvolvimento de software para ajudar empresas a estruturar atendimento, gestão comercial e automação. Seu trabalho é transformar necessidades reais de negócio em processos conectados, ferramentas úteis e soluções que possam evoluir junto com a operação.
             </p>
 
             <div className="founder-v3-meta" aria-label="Experiência de Diego Nogueira">
-              <span><strong>+7 anos</strong> em marketing e vendas</span>
-              <span><strong>Operação real</strong> com empresas</span>
-              <span><strong>Cofundador</strong> da Korax</span>
+              <span><strong>+7 anos</strong> de experiência profissional</span>
+              <span><strong>Gestão comercial</strong> e desenvolvimento de tecnologia</span>
             </div>
 
             <div className="founder-v3-thesis">
               <Sparkles size={18} />
-              <p><small>MINHA VISÃO</small><strong>Tecnologia não conserta uma operação desorganizada. Primeiro estruturamos o processo. Depois usamos tecnologia para dar escala.</strong></p>
+              <p><small>MINHA VISÃO</small><strong>Meu objetivo é conectar estratégia, pessoas e tecnologia para que as empresas tenham mais controle sobre a operação e possam crescer de forma estruturada.</strong></p>
             </div>
           </motion.div>
         </div>

@@ -276,11 +276,11 @@ function V6Hero() {
         <motion.div className="v6-hero-copy" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .8, ease }}>
           <div className="v6-kicker"><span /> PLATAFORMA DE ESTRUTURAÇÃO COMERCIAL</div>
           <h1>
-            <span>Seu comercial,</span>
-            <em>em um só lugar.</em>
+            <span>Transforme seu WhatsApp</span>
+            <em>em uma operação comercial.</em>
           </h1>
           <p>
-            Reúna todos os WhatsApps, organize seus atendentes e acompanhe as oportunidades no CRM. Conecte conversas, setores, agenda e follow-ups em um único ambiente, do primeiro contato à venda.
+            A Korax transforma conversas em processos comerciais. Centralize seus números de WhatsApp, distribua atendimentos entre equipes e setores, preserve o histórico da empresa e acompanhe as oportunidades no CRM, com agenda, follow-up e automações. Tudo conectado, do primeiro contato ao fechamento.
           </p>
           <div className="v6-actions">
             <a className="v6-btn primary" href={WHATSAPP_URL}><MessageCircle size={18} /> Testar a Korax no WhatsApp <ArrowRight size={18} /></a>
