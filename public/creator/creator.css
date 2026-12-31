@@ -706,3 +706,15 @@ p{text-wrap:pretty}
 .market-heading p{max-width:640px}
 @media(max-width:760px){.market-heading h2{font-size:clamp(27px,7.55vw,38px);line-height:1.13;letter-spacing:-.035em;margin:12px 0 14px}.market-heading p{font-size:14px;line-height:1.6}.market-stat{row-gap:6px}.market-stat p{line-height:1.48}}
 @media(max-width:355px){.market-heading h2{font-size:clamp(24px,7.6vw,27px)}}
+
+/* Creator v17: oferta e contato direto. */
+.creator-offer .offer-amount{font-size:clamp(42px,5vw,58px);line-height:1.08;letter-spacing:-.06em;color:#071b43;margin:10px 0 6px;font-weight:700;white-space:nowrap}
+.creator-offer .offer-subtitle{margin:0;color:#1e4e9b;font-weight:700;line-height:1.45;font-size:14px}
+.creator-offer .offer-divider{height:1px;background:#dce6f4;margin:17px 0}
+.creator-offer .btn-group{justify-content:center;gap:10px}
+@media(max-width:760px){.creator-offer .offer-amount{font-size:clamp(38px,11vw,48px)}.creator-offer .offer-subtitle{font-size:13px}.creator-offer .offer-divider{margin:14px 0}}
+
+.creator-offer .offer-cash-label{margin:0 0 15px;font-size:13px;color:#536987;line-height:1.35}
+.creator-offer .offer-installments{display:grid;gap:4px;background:#edf4ff;border:1px solid #dce8fc;border-radius:10px;padding:12px 14px;margin:0 0 16px}
+.creator-offer .offer-installments strong{font-size:21px;line-height:1.2;color:#0755d8;font-weight:700;letter-spacing:-.025em}
+.creator-offer .offer-installments span{color:#516881;font-size:12px}
