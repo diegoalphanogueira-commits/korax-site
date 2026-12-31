@@ -74,14 +74,14 @@ function applyFinalCopy() {
   document.body.classList.add('korax-copy-stable')
 
   // HERO
-  setHTML('.v6-kicker', '<span></span> INFRAESTRUTURA COMERCIAL INTELIGENTE PARA WHATSAPP')
+  setHTML('.v6-kicker', '<span></span> PLATAFORMA DE ESTRUTURAÇÃO COMERCIAL')
   setHTML(
     '.v6-hero h1',
-    '<span>Transforme seu WhatsApp em uma</span> <em>operação comercial de verdade.</em>',
+    '<span>Seu comercial,</span> <em>em um só lugar.</em>',
   )
   setText(
     '.v6-hero-copy > p',
-    'A Korax centraliza atendimento, equipe, CRM, follow-up e agenda, enquanto a IA atende, qualifica e conduz cada oportunidade até o próximo passo.',
+    'Reúna todos os WhatsApps, organize seus atendentes e acompanhe as oportunidades no CRM. Conecte conversas, setores, agenda e follow-ups em um único ambiente, do primeiro contato à venda.',
   )
 
   const heroButtons = [...document.querySelectorAll('.v6-actions .v6-btn')]
@@ -90,7 +90,7 @@ function applyFinalCopy() {
 
   setHTML(
     '.v6-proof',
-    '<span>Atendimento centralizado</span><span>CRM e Pipeline</span><span>Follow-up + Agenda</span><span>IA treinada para sua operação</span>',
+    '<span>WhatsApps centralizados</span><span>Equipe e setores</span><span>CRM e pipeline</span><span>Agenda e follow-up</span>',
   )
 
   const vslLabel = document.querySelector('.v6-vsl-topline span')
@@ -101,11 +101,11 @@ function applyFinalCopy() {
   setText('.v5-pain .v5-label', 'ONDE AS OPORTUNIDADES COMEÇAM A ESCAPAR')
   setHTML(
     '.v5-pain .v5-section-head h2',
-    'O cliente chama. <em>Se sua operação demora, a oportunidade esfria.</em>',
+    'O cliente chama. <em>Sua equipe está preparada?</em>',
   )
   setText(
     '.v5-pain .v5-section-head p',
-    'A resposta atrasa, ninguém sabe quem assume, o histórico fica espalhado e o follow-up não acontece no tempo certo. Quando sua equipe volta, o cliente já pode estar falando com outra empresa.',
+    'Quando os atendimentos se espalham entre números e pessoas, é difícil saber quem responde, qual é o histórico e o que precisa acontecer depois. Oportunidades ficam pelo caminho.',
   )
   setCards('.v5-pain-item:not(.v5-pain-item-paid)', [
     ['O cliente chama', 'Ele quer preço, disponibilidade, orçamento ou um próximo passo.'],
@@ -129,86 +129,86 @@ function applyFinalCopy() {
   ensurePainBridge()
 
   // SOLUÇÃO
-  setText('.v5-employee .v5-label', 'É AQUI QUE A KORAX ENTRA')
+  setText('.v5-employee .v5-label', 'A ESTRUTURA QUE SUA EQUIPE PRECISA')
   setHTML(
     '.v5-employee .v5-section-head h2',
-    'Do primeiro contato ao fechamento, <em>sua operação inteira conectada.</em>',
+    'Centralize. Organize. <em>Acompanhe cada oportunidade.</em>',
   )
   setText(
     '.v5-employee .v5-section-head p',
-    'Atendimento, equipe, CRM, follow-up, agenda, e-mail, formulários, assinaturas e IA trabalhando dentro do mesmo processo comercial.',
+    'Uma plataforma para conectar atendimento, pessoas e processos. Sua equipe recebe, distribui, acompanha e dá continuidade aos clientes sem depender de conversas isoladas.',
   )
   setCards('.v5-capability', [
-    ['Centralize seus WhatsApps', 'Diferentes números, atendentes, setores e unidades trabalhando dentro do mesmo ambiente.'],
-    ['Organize equipes e responsáveis', 'Cada conversa pode ser direcionada para a pessoa ou setor certo, com histórico e contexto preservados.'],
-    ['Transforme conversas em oportunidades', 'Uma conversa importante deixa de ser apenas uma mensagem e passa a ser acompanhada dentro do CRM.'],
-    ['Saiba exatamente o que acontece depois', 'Etapa, responsável, valor, origem, negociação e próximo passo ficam visíveis para sua equipe.'],
-    ['Automatize seus retornos', 'Follow-ups, confirmações e tarefas podem acontecer de acordo com a jornada definida pela sua empresa.'],
-    ['Coloque IA dentro da operação', 'A inteligência artificial pode atender, entender, qualificar, conduzir jornadas e executar tarefas seguindo as regras da sua empresa.'],
-    ['Centralize seus e-mails', 'Sua equipe acessa e acompanha os e-mails da operação dentro do mesmo ambiente da Korax.'],
-    ['Colete informações com formulários', 'Crie e envie formulários para receber dados de forma organizada e padronizada durante a jornada do cliente.'],
-    ['Envie documentos e colete assinaturas', 'Com o Korax Sign, envie documentos e acompanhe abertura, visualização e assinatura em um único histórico.'],
+    ['Múltiplos WhatsApps', 'Reúna diferentes números em uma única plataforma, com histórico acessível à equipe autorizada.'],
+    ['Equipe, setores e responsáveis', 'Distribua e transfira atendimentos preservando o contexto da conversa.'],
+    ['CRM e funil comercial', 'Transforme conversas em oportunidades, com etapas, responsáveis e próximos passos.'],
+    ['Visibilidade da operação', 'Acompanhe origem, etapa, negociação e andamento de cada oportunidade.'],
+    ['Agenda e follow-up', 'Programe retornos, agendamentos e confirmações para manter a jornada em movimento.'],
+    ['E-mails conectados', 'Acompanhe a comunicação da equipe no mesmo ambiente, conforme as conexões de e-mail.'],
+    ['Formulários digitais', 'Padronize a coleta de informações necessárias ao atendimento e à negociação.'],
+    ['Documentos e assinaturas', 'Envie documentos pelo Korax Sign e acompanhe abertura e assinatura.'],
+    ['Karina · IA integrada', 'Adicione uma assistente de IA ao processo para apoiar atendimento e qualificação, conforme a configuração.'],
   ])
-  setText('.v5-employee-quote p', 'Sua equipe deixa de administrar conversas.')
-  setText('.v5-employee-quote strong', 'E passa a administrar oportunidades.')
+  setText('.v5-employee-quote p', 'Primeiro, sua operação ganha organização.')
+  setText('.v5-employee-quote strong', 'Depois, a tecnologia ajuda a dar escala.')
 
   // IA
-  setText('.v5-frustration .v5-label', 'IA QUE TRABALHA DENTRO DO PROCESSO')
+  setText('.v5-frustration .v5-label', 'KARINA · INTELIGÊNCIA ARTIFICIAL INTEGRADA')
   setHTML(
     '.v5-frustration-copy h2',
-    'Não colocamos um chatbot na frente do seu cliente. <em>Treinamos uma IA para entender como sua empresa atende.</em>',
+    'Conheça a Karina. <em>Inteligência a serviço da sua equipe.</em>',
   )
   setText(
     '.v5-frustration-copy p',
-    'A IA da Korax recebe contexto, conhecimento, objetivos, regras, limites e próximos passos. Ela entende o que está acontecendo na conversa e continua trabalhando em direção ao objetivo definido pela sua empresa.',
+    'Com a operação organizada, a Karina pode apoiar o primeiro atendimento, tirar dúvidas, coletar informações e qualificar oportunidades seguindo as regras da empresa. Quando necessário, encaminha a conversa à equipe com contexto. A decisão e a gestão continuam com você.',
   )
   replaceTextNode(document.querySelector('.v5-frustration .v5-inline-link'), 'Agendar uma demonstração')
 
   // TREINAMENTO
-  setText('.v5-training .v5-label', 'A IA NÃO APRENDE APENAS O QUE RESPONDER')
-  setHTML('.v5-training-copy h2', 'Ela aprende <em>como conduzir.</em>')
+  setText('.v5-training .v5-label', 'CONFIGURAÇÃO DA INTELIGÊNCIA ARTIFICIAL')
+  setHTML('.v5-training-copy h2', 'Sua empresa, <em>suas regras.</em>')
   setText(
     '.v5-training-copy > p',
-    'Antes da implantação, entendemos serviços, produtos, objeções, responsáveis, agenda, critérios, limites e próximos passos. A partir disso, estruturamos a jornada que a IA deve seguir.',
+    'Se sua operação utilizar a Karina, definimos conhecimento, limites, responsáveis, critérios e próximos passos. A IA trabalha dentro desse processo, não no lugar dele.',
   )
 
   // PRODUTO
-  setText('.v5-product .v5-label', 'POR TRÁS DE CADA CONVERSA EXISTE UMA OPERAÇÃO')
+  setText('.v5-product .v5-label', 'CONHEÇA A PLATAFORMA POR DENTRO')
   setHTML(
     '.v5-product .v5-section-head h2',
-    'O cliente vê uma conversa. <em>Sua empresa vê a operação inteira.</em>',
+    'Uma visão completa. <em>Da conversa à negociação.</em>',
   )
   setText(
     '.v5-product .v5-section-head p',
-    'Responsável, histórico, oportunidade, etapa comercial, agenda, e-mails, formulários, documentos, assinaturas e próximo passo dentro da mesma estrutura.',
+    'Conheça as ferramentas que conectam a rotina comercial: conversas, CRM, agenda, follow-up, respostas rápidas, e-mails, formulários e assinaturas.',
   )
   setCards('.v5-product-card .v5-product-copy', [
-    ['Conversas', 'Todos os atendimentos em um único ambiente, com humanos e IA compartilhando histórico e contexto.'],
+    ['Conversas', 'Reúna atendimentos da equipe em um único ambiente, com histórico e contexto.'],
     ['CRM e oportunidades', 'Etapa, responsável, origem, valor, histórico e próximo passo de cada oportunidade.'],
     ['Agenda', 'Disponibilidade, agendamentos e confirmações conectados ao atendimento.'],
     ['Follow-up', 'Retornos programados para que oportunidades não dependam da memória da equipe.'],
   ])
 
   // SEGMENTOS
-  setText('.v5-segments .v5-label', 'CORRETORAS DE SEGUROS NA PRÁTICA')
+  setText('.v5-segments .v5-label', 'UMA PLATAFORMA PARA DIFERENTES NEGÓCIOS')
   setHTML(
     '.v5-segments .v5-section-head h2',
-    'Veja como uma corretora pode operar <em>do primeiro contato até o contrato assinado.</em>',
+    'Sua operação é única. <em>A Korax se adapta.</em>',
   )
   setText(
     '.v5-segments .v5-section-head p',
-    'Na Pensou Seguros, a Korax conecta WhatsApps, colaboradores, setores, CRM, agenda, follow-up, IA, e-mails e assinaturas dentro da mesma operação comercial. Os outros segmentos continuam disponíveis para comparação.',
+    'Explore como a plataforma pode organizar a rotina de diferentes segmentos, com equipe, atendimento, oportunidades e próximos passos adaptados ao seu negócio.',
   )
 
   // CASES
   setText('.v5-cases .v5-label', 'OPERAÇÕES REAIS')
   setHTML(
     '.v5-cases .v5-section-head h2',
-    'Empresas já estão estruturando suas operações comerciais <em>com a Korax.</em>',
+    'Empresas reais. <em>Operações conectadas.</em>',
   )
   setText(
     '.v5-cases .v5-section-head p',
-    'Não é sobre colocar mais tecnologia na empresa. É sobre criar uma operação que continua funcionando depois que o lead chega.',
+    'Conheça exemplos de como empresas organizaram seu atendimento e acompanhamento comercial com a Korax.',
   )
 
   const caseCopies = {
@@ -234,13 +234,13 @@ function applyFinalCopy() {
   setText('.v5-test-copy > small', 'Demonstração orientada ao cenário real da sua empresa.')
 
   // IMPLANTAÇÃO
-  setText('.v5-implementation .v5-label', 'NÃO ENTREGAMOS APENAS UM LOGIN')
-  setText('.v5-implementation .v5-section-head h2', 'E esperamos que sua equipe descubra o resto.')
+  setText('.v5-implementation .v5-label', 'IMPLANTAÇÃO ACOMPANHADA')
+  setText('.v5-implementation .v5-section-head h2', 'Estruturamos com você.')
   setText(
     '.v5-implementation .v5-section-head p',
-    'A implantação da Korax é acompanhada. Entendemos como sua empresa trabalha e estruturamos a tecnologia ao redor desse processo.',
+    'Entendemos como sua empresa atende e vende, organizamos setores, responsáveis, funil e automações, e acompanhamos a implantação.',
   )
-  const stages = ['Diagnóstico', 'Estruturação', 'Configuração', 'Treinamento da IA', 'Testes', 'Implantação e refinamento']
+  const stages = ['Diagnóstico', 'Estruturação', 'Configuração', 'Treinamento da equipe e IA, se aplicável', 'Testes', 'Implantação e refinamento']
   ;[...document.querySelectorAll('.v5-implementation-step strong')].forEach((item, index) => {
     const next = stages[index]
     if (next && item.textContent.trim() !== next) item.textContent = next
@@ -273,7 +273,7 @@ function applyFinalCopy() {
   )
   setHTML(
     '.v5-faq-list',
-    `<details open><summary>O que exatamente é a Korax?</summary><p>A Korax é uma infraestrutura comercial inteligente para empresas que atendem e vendem pelo WhatsApp. Ela centraliza conversas, equipe, setores, histórico, CRM, oportunidades, follow-ups, agenda, automações e inteligência artificial em uma única operação.</p></details>
+    `<details open><summary>O que exatamente é a Korax?</summary><p>A Korax é uma plataforma de estruturação comercial. Ela reúne WhatsApps, equipe, setores, histórico, CRM, oportunidades, agenda, follow-ups e automações. A IA é uma camada integrada que pode apoiar a operação.</p></details>
     <details><summary>A Korax é só um chatbot com inteligência artificial?</summary><p>Não. A IA é uma das camadas da plataforma. A base da Korax é organizar a operação comercial e garantir continuidade para cada oportunidade.</p></details>
     <details><summary>Posso centralizar mais de um WhatsApp?</summary><p>Sim. A empresa pode reunir diferentes números dentro do mesmo ambiente, com equipe, histórico e oportunidades conectados.</p></details>
     <details><summary>Como funciona para equipes, setores e unidades?</summary><p>Os atendimentos podem ser organizados por responsáveis, setores e unidades, preservando o contexto da conversa.</p></details>
@@ -281,9 +281,9 @@ function applyFinalCopy() {
     <details><summary>A Korax tem CRM e pipeline?</summary><p>Sim. Uma conversa pode virar uma oportunidade com etapa, responsável, valor, origem e próximo passo.</p></details>
     <details><summary>Consigo programar follow-ups?</summary><p>Sim. Retornos podem ser programados para que oportunidades não dependam da memória do atendente.</p></details>
     <details><summary>A agenda fica conectada ao atendimento?</summary><p>Sim. Disponibilidade, horários, agendamentos e confirmações podem fazer parte da mesma jornada.</p></details>
-    <details><summary>Onde entra a inteligência artificial?</summary><p>A IA trabalha dentro da operação: atende, entende contexto, qualifica, conduz próximos passos, agenda e transfere quando necessário.</p></details>
+    <details><summary>Onde entra a inteligência artificial?</summary><p>A Karina é a assistente de IA da Korax. Conforme sua configuração, apoia atendimento, qualificação, agendamento e encaminhamento para a equipe, sem substituir a gestão comercial.</p></details>
     <details><summary>A IA pode trabalhar junto com atendentes humanos?</summary><p>Sim. A operação pode ser híbrida, com IA e equipe compartilhando histórico e contexto.</p></details>
-    <details><summary>Como funciona a implantação?</summary><p>Primeiro entendemos sua operação. Depois estruturamos responsáveis, CRM, jornadas, automações e regras, treinamos a IA e testamos os cenários.</p></details>
+    <details><summary>Como funciona a implantação?</summary><p>Primeiro entendemos sua operação. Depois estruturamos responsáveis, CRM, jornadas, automações e regras. Se a IA for utilizada, configuramos seu comportamento e testamos os cenários.</p></details>
     <details><summary>Para que tipo de empresa a Korax faz mais sentido?</summary><p>Para empresas que usam o WhatsApp no comercial e precisam organizar volume de conversas, equipe, oportunidades, retornos e acompanhamento.</p></details>`,
   )
 
@@ -291,11 +291,11 @@ function applyFinalCopy() {
   setText('.v5-final .v5-label', 'PRÓXIMO PASSO')
   setHTML(
     '.v5-final h2',
-    'O próximo lead vai chegar pelo WhatsApp. <em>A pergunta é o que acontece depois.</em>',
+    'Mais controle para gerir. <em>Mais organização para vender.</em>',
   )
   setText(
     '.v5-final p',
-    'Se sua empresa atende ou vende pelo WhatsApp, podemos mostrar como transformar essas conversas em uma operação comercial organizada e inteligente.',
+    'Conheça a Korax aplicada à sua empresa e veja como centralizar o atendimento, organizar a equipe e acompanhar cada oportunidade do início ao fechamento.',
   )
 
   // FOOTER
@@ -305,7 +305,7 @@ function applyFinalCopy() {
   )
   setText(
     '.v5plus-footer-brand p',
-    'Atendimento, equipe, CRM, oportunidades, follow-up, agenda, automações e inteligência artificial no mesmo ambiente.',
+    'WhatsApps, equipe, CRM, oportunidades, agenda e automações conectados. Inteligência artificial integrada quando sua operação precisar.',
   )
 
   removeLongDashes()

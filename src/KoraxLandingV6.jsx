@@ -31,7 +31,7 @@ function V6Header() {
         </a>
         <nav className="v6-nav" aria-label="Navegação principal">
           <a href="#como-funciona">Como funciona</a>
-          <a href="#diferencial">Diferencial</a>
+          <a href="#diferencial">Karina IA</a>
           <a href="#segmentos">Segmentos</a>
           <a href="#cases">Cases</a>
           <a href="#especialista">Especialista</a>
@@ -274,22 +274,20 @@ function V6Hero() {
       <div className="v6-glow two" />
       <div className="v5-shell v6-hero-inner">
         <motion.div className="v6-hero-copy" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .8, ease }}>
-          <div className="v6-kicker"><span /> FUNCIONÁRIO DIGITAL PARA O SEU WHATSAPP</div>
+          <div className="v6-kicker"><span /> PLATAFORMA DE ESTRUTURAÇÃO COMERCIAL</div>
           <h1>
-            Seu cliente chamou no WhatsApp.
-            <em>Quanto tempo ele espera até alguém responder?</em>
+            <span>Seu comercial,</span>
+            <em>em um só lugar.</em>
           </h1>
           <p>
-            Conheça a Korax: um funcionário digital altamente treinável e humanizado para atender, tirar dúvidas, qualificar, direcionar, agendar, confirmar, fazer follow-up e manter sua operação comercial organizada.
+            Reúna todos os WhatsApps, organize seus atendentes e acompanhe as oportunidades no CRM. Conecte conversas, setores, agenda e follow-ups em um único ambiente, do primeiro contato à venda.
           </p>
           <div className="v6-actions">
             <a className="v6-btn primary" href={WHATSAPP_URL}><MessageCircle size={18} /> Testar a Korax no WhatsApp <ArrowRight size={18} /></a>
             <button className="v6-btn secondary" type="button" onClick={scrollToVsl}><WhatsAppIcon size={17} /> Assistir apresentação</button>
           </div>
           <div className="v6-proof">
-            <span>Atendimento 24h</span><i />
-            <span>Treinada na sua jornada</span><i />
-            <span>CRM + Agenda + Follow-up</span>
+            <span>WhatsApps centralizados</span><span>Equipe e setores</span><span>CRM e pipeline</span><span>Agenda e follow-up</span>
           </div>
         </motion.div>
 

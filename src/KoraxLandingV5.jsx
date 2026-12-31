@@ -171,7 +171,7 @@ function Hero() {
 }
 
 function Marquee() {
-  const items = ['ATENDE', 'ENTENDE', 'QUALIFICA', 'TIRA DÚVIDAS', 'AGENDA', 'CONFIRMA', 'FAZ FOLLOW-UP', 'ATUALIZA O CRM', 'TRANSFERE COM CONTEXTO']
+  const items = ['WHATSAPPS', 'ATENDIMENTO', 'EQUIPE', 'SETORES', 'CRM', 'FUNIL COMERCIAL', 'AGENDA', 'FOLLOW-UP', 'AUTOMAÇÕES']
   return (
     <div className="v5-marquee-wrap" aria-hidden="true">
       <div className="v5-marquee">{[...items, ...items].map((item, i) => <span key={`${item}-${i}`}>{item}<i /></span>)}</div>
@@ -218,15 +218,15 @@ function Pain() {
 
 function DigitalEmployee() {
   const capabilities = [
-    ['Atende na hora', 'Sem depender de fila ou horário comercial.', MessagesSquare],
-    ['Entende e qualifica', 'Faz as perguntas certas conforme sua operação.', Sparkles],
-    ['Agenda e confirma', 'Conduz para disponibilidade e confirma o próximo passo.', CalendarCheck2],
-    ['Retoma conversas', 'Follow-up quando o cliente para de responder.', RefreshCw],
-    ['Organiza o CRM', 'Contexto, interesse, estágio e histórico em um só lugar.', Workflow],
-    ['Chama sua equipe', 'Humano entra quando negociação ou exceção realmente exige.', CircleUserRound],
-    ['Centraliza e-mails', 'E-mails da operação reunidos no mesmo ambiente de trabalho da equipe.', Mail],
-    ['Coleta informações com formulários', 'Crie e envie formulários para receber dados de forma organizada e padronizada.', ClipboardList],
-    ['Envia documentos e coleta assinaturas', 'Com o Korax Sign, envie documentos e acompanhe abertura, visualização e assinatura.', FileSignature],
+    ['Múltiplos WhatsApps', 'Reúna diferentes números em uma única plataforma.', MessagesSquare],
+    ['Equipe, setores e responsáveis', 'Distribua e transfira atendimentos com contexto.', UsersRound],
+    ['CRM e funil comercial', 'Acompanhe cada oportunidade.', Workflow],
+    ['Visibilidade da operação', 'Conheça a etapa, origem e responsável.', Layers3],
+    ['Agenda e follow-up', 'Organize retornos e agendamentos.', CalendarCheck2],
+    ['E-mails conectados', 'Acompanhe a comunicação da equipe.', Mail],
+    ['Formulários digitais', 'Padronize a coleta de informações.', ClipboardList],
+    ['Documentos e assinaturas', 'Envie documentos e acompanhe assinaturas.', FileSignature],
+    ['Karina · IA integrada', 'Acrescente inteligência à jornada comercial.', Sparkles],
   ]
   return (
     <section className="v5-section v5-employee">
@@ -265,19 +265,20 @@ function Frustration() {
           </motion.div>
           <motion.div className="v5-compare" {...reveal}>
             <article className="v5-compare-card generic">
-              <header><Bot size={18} /> IA genérica</header>
+              <header><Bot size={18} /> Fluxo rígido</header>
               <div className="v5-bubble client">Antes: vocês atendem sábado?</div>
               <div className="v5-bubble robot">Não entendi. Selecione uma opção: 1. Preços 2. Horários 3. Agendamento</div>
               <footer>contexto quebrado</footer>
             </article>
             <article className="v5-compare-card korax">
-              <header><Sparkles size={18} /> Korax</header>
+              <header><Sparkles size={18} /> Karina</header>
               <div className="v5-bubble client">Antes: vocês atendem sábado?</div>
               <div className="v5-bubble smart">Atendemos, sim. E eu mantenho sua dúvida inicial aqui. Posso te explicar o procedimento e depois verificar um horário.</div>
               <footer><Check size={13} /> contexto preservado · objetivo mantido</footer>
             </article>
           </motion.div>
         </div>
+        <p className="korax-ai-example-note">Exemplo ilustrativo de uma jornada de atendimento configurada com IA.</p>
       </div>
     </section>
   )
@@ -311,8 +312,8 @@ function Training() {
           </div>
         </div>
         <motion.div className="v5-training-manifesto" {...reveal}>
-          <span>Sua empresa não precisa se adaptar à IA.</span>
-          <strong>A IA é que precisa aprender sua operação.</strong>
+          <span>A operação comercial é a base.</span>
+          <strong>A inteligência artificial se adapta a ela.</strong>
         </motion.div>
       </div>
     </section>
@@ -642,9 +643,9 @@ export default function KoraxLandingV5() {
       <Marquee />
       <Pain />
       <DigitalEmployee />
+      <Product />
       <Frustration />
       <div id="treinamento"><Training /></div>
-      <Product />
       <Segments />
       <Cases />
       <TestSection />

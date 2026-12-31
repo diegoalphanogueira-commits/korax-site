@@ -1,0 +1,88 @@
+/* Homepage editorial refinement: local Creator typography, operation-first. */
+@font-face{font-family:"DM Sans";src:url('/bio/fonts/dm-sans-regular.woff2') format('woff2');font-style:normal;font-weight:400 500;font-display:swap}
+@font-face{font-family:"DM Sans";src:url('/bio/fonts/dm-sans-bold.woff2') format('woff2');font-style:normal;font-weight:600 900;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url('/bio/fonts/space-grotesk-bold.woff2') format('woff2');font-style:normal;font-weight:600 900;font-display:swap}
+body{font-family:"DM Sans",system-ui,sans-serif}
+h1,h2,h3,.v5-capability strong,.v5-product-copy strong,.v5-journey-item strong{font-family:"Space Grotesk","DM Sans",system-ui,sans-serif}
+.v6-header-inner{height:68px}.v6-nav{font-size:13px;gap:22px}.v6-header-cta{border-radius:10px}
+.korax-copy-stable .v6-hero{background:radial-gradient(ellipse at 95% 5%,#e0ecff 0,transparent 57%),linear-gradient(140deg,#fff 35%,#f1f6ff 100%);color:#102440;padding:53px 0 50px;border-bottom:1px solid #dfe9f7}
+.korax-copy-stable .v6-hero::before{background:none;display:none}
+.korax-copy-stable .v6-grid-bg,.korax-copy-stable .v6-glow{display:none}
+.korax-copy-stable .v6-hero-inner{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);gap:54px;align-items:center}
+.korax-copy-stable .v6-hero-copy{width:100%;min-width:0;max-width:none;margin:0;text-align:left}
+.korax-copy-stable .v6-kicker{background:#eaf2ff;border:1px solid #d8e6fa;color:#22569d;border-radius:8px;padding:8px 10px;font-size:10px;letter-spacing:.075em;font-weight:700;line-height:1.4}
+.korax-copy-stable .v6-kicker span{background:#0057ff;box-shadow:none;flex:none}
+.korax-copy-stable .v6-hero h1{max-width:700px;font-size:clamp(42px,5.1vw,70px);line-height:1.06;letter-spacing:-.047em;color:#102440;margin:19px 0 16px;text-wrap:normal}
+.korax-copy-stable .v6-hero h1>span,.korax-copy-stable .v6-hero h1>em{display:block;margin:0}
+.korax-copy-stable .v6-hero h1>em{color:#0057dc}
+.korax-copy-stable .v6-hero-copy>p{max-width:580px;color:#4c617e;font-size:17px;line-height:1.67;margin:0}
+.korax-copy-stable .v6-actions{justify-content:flex-start;gap:10px;margin-top:24px}
+.korax-copy-stable .v6-btn{min-height:49px;padding:0 15px;border-radius:10px;font-size:13px;white-space:normal;text-align:center}
+.korax-copy-stable .v6-btn.primary{background:#0057ff;box-shadow:0 8px 24px #0057ff24}
+.korax-copy-stable .v6-btn.secondary{background:#fff;border:1px solid #cbdcf7;color:#1e509b}
+.korax-copy-stable .v6-proof{justify-content:flex-start;gap:8px;margin:20px 0 0;max-width:530px}
+.korax-copy-stable .v6-proof span{display:inline-flex;align-items:center;background:#fff;border:1px solid #dbe6f7;color:#35577d;border-radius:8px;padding:7px 9px;font-size:11px;line-height:1.3;font-weight:700}
+.korax-copy-stable .v6-vsl-wrap{width:min(100%,348px);max-width:348px!important;margin:0 auto!important;min-width:0}
+.korax-copy-stable .v6-vsl-frame{padding:10px!important;border-radius:21px!important;box-shadow:0 18px 48px #193e7033!important}
+.korax-copy-stable .v6-video-shell{width:100%!important;max-width:310px!important;border-radius:14px!important}
+.korax-copy-stable .v6-vsl-topline,.korax-copy-stable .v6-vsl-foot{width:100%;max-width:310px}
+.korax-copy-stable .v6-progress-visual{max-width:310px;width:calc(100% - 10px)}
+.korax-copy-stable .v5-section{padding:76px 0}
+.korax-copy-stable .v5-section-head{margin-bottom:32px;max-width:850px}
+.korax-copy-stable .v5-section-head h2,.korax-copy-stable .v5-training-copy h2,.korax-copy-stable .v5-frustration-copy h2,.korax-copy-stable .v5-faq-title h2{font-size:clamp(31px,4vw,49px);font-weight:700;line-height:1.12;letter-spacing:-.043em;margin:12px 0 14px;text-wrap:balance}
+.korax-copy-stable .v5-section-head h2 em,.korax-copy-stable .v5-training-copy h2 em{display:block;font-style:normal;color:#0057dc}
+.korax-copy-stable .v5-section-head p,.korax-copy-stable .v5-training-copy>p,.korax-copy-stable .v5-frustration-copy>p{font-size:16px;line-height:1.64}
+.korax-copy-stable .v5-label{font-size:10px;letter-spacing:.09em;font-weight:700}
+.korax-copy-stable .v5-capability-grid{gap:13px}
+.korax-copy-stable .v5-capability{border-radius:15px;padding:20px;border:1px solid #dbe6f7;box-shadow:0 5px 16px #15396c0a}
+.korax-copy-stable .v5-capability strong,.korax-copy-stable .v5-product-copy strong{font-size:19px;line-height:1.25;letter-spacing:-.025em}
+.korax-copy-stable .v5-capability p,.korax-copy-stable .v5-product-copy p{font-size:14px;line-height:1.55}
+.korax-copy-stable .v5-product-card{border-radius:17px}
+.korax-copy-stable .v5-frustration-copy h2{color:#fff;text-wrap:initial}
+.korax-copy-stable .v5-frustration-copy h2 em{display:block;margin-top:5px;color:#a4caff;text-shadow:none}
+.korax-copy-stable .v5-frustration-copy p{color:#d0def8}
+.korax-copy-stable .v5-frustration-grid{gap:28px}
+.korax-copy-stable .v5-compare-card header{font-size:12px}
+.korax-copy-stable .v5-compare-card.korax header::after{content:"IA CONFIGURADA";font-size:8px}
+.korax-ai-example-note{color:#a9bbdd;font-size:11px;margin:13px 0 0;text-align:right}
+.korax-copy-stable .v5-employee-quote{border-radius:18px;padding:25px 27px}
+.korax-copy-stable .v5-employee-quote strong{font:700 25px/1.25 "Space Grotesk","DM Sans",sans-serif}
+.korax-copy-stable .v5-training-manifesto{border-radius:18px;padding:22px 25px;margin-top:32px}
+.korax-copy-stable .v5-training-manifesto strong{font:700 clamp(23px,3.1vw,36px)/1.22 "Space Grotesk","DM Sans",sans-serif}
+.korax-copy-stable .v5-implementation-step{min-width:0}
+.korax-copy-stable .v5-implementation-step strong{overflow-wrap:anywhere}
+.korax-copy-stable .v5-final h2{font-size:clamp(32px,4.4vw,54px);line-height:1.12;letter-spacing:-.045em}
+.korax-copy-stable .v5-final h2 em{display:block}
+@media(min-width:981px){.korax-copy-stable .v6-vsl-wrap{max-width:348px!important}}
+@media(max-width:920px){.korax-copy-stable .v6-hero-inner{gap:25px;grid-template-columns:minmax(0,1fr) minmax(0,.78fr)}.korax-copy-stable .v6-hero h1{font-size:clamp(37px,5.55vw,53px)}.korax-copy-stable .v6-hero-copy>p{font-size:15px}.korax-copy-stable .v6-actions{flex-direction:column;align-items:stretch}.korax-copy-stable .v6-vsl-wrap{max-width:320px!important}}
+@media(max-width:680px){
+ .v6-header-inner{height:63px}.v5-shell{width:calc(100% - 36px)}
+ .korax-copy-stable .v6-hero{padding:27px 0 31px}
+ .korax-copy-stable .v6-hero-inner{display:grid;grid-template-columns:1fr;gap:23px}
+ .korax-copy-stable .v6-hero-copy{max-width:none}
+ .korax-copy-stable .v6-kicker{font-size:9px;padding:6px 8px;letter-spacing:.05em}
+ .korax-copy-stable .v6-hero h1{font-size:clamp(36px,10vw,45px);line-height:1.09;letter-spacing:-.045em;margin:15px 0 11px}
+ .korax-copy-stable .v6-hero-copy>p{font-size:14px;line-height:1.62;max-width:none}
+ .korax-copy-stable .v6-actions{display:grid;grid-template-columns:1fr;gap:8px;margin-top:17px}
+ .korax-copy-stable .v6-btn{min-height:46px;padding:10px 12px;font-size:13px}
+ .korax-copy-stable .v6-proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:13px}
+ .korax-copy-stable .v6-proof span{font-size:10.5px;justify-content:center;min-height:33px;text-align:center;padding:6px 5px}
+ .korax-copy-stable .v6-vsl-wrap{max-width:350px!important;width:100%;margin:0 auto!important}
+ .korax-copy-stable .v6-vsl-frame{padding:8px!important;border-radius:17px!important}
+ .korax-copy-stable .v6-video-shell{max-width:none!important;border-radius:12px!important}
+ .korax-copy-stable .v5-section{padding:44px 0}
+ .korax-copy-stable .v5-section-head{margin-bottom:22px}
+ .korax-copy-stable .v5-section-head h2,.korax-copy-stable .v5-training-copy h2,.korax-copy-stable .v5-frustration-copy h2,.korax-copy-stable .v5-faq-title h2{font-size:clamp(29px,8vw,37px);line-height:1.15;letter-spacing:-.035em;text-wrap:initial}
+ .korax-copy-stable .v5-section-head p,.korax-copy-stable .v5-training-copy>p,.korax-copy-stable .v5-frustration-copy>p{font-size:14px;line-height:1.58}
+ .korax-copy-stable .v5-capability-grid{gap:9px}
+ .korax-copy-stable .v5-capability{padding:14px;border-radius:12px}
+ .korax-copy-stable .v5-capability strong,.korax-copy-stable .v5-product-copy strong{font-size:16px}
+ .korax-copy-stable .v5-capability p,.korax-copy-stable .v5-product-copy p{font-size:13px}
+ .korax-copy-stable .v5-employee-quote{padding:19px 17px;gap:8px;border-radius:14px}
+ .korax-copy-stable .v5-employee-quote strong{font-size:21px}
+ .korax-copy-stable .v5-frustration-grid{gap:25px}
+ .korax-ai-example-note{text-align:left}
+ .korax-copy-stable .v5-training-manifesto{padding:20px 15px;margin-top:23px}
+ .korax-copy-stable .v5-training-manifesto span{font-size:13px}
+}
+@media(max-width:355px){.v5-shell{width:calc(100% - 26px)}.korax-copy-stable .v6-hero h1{font-size:34px}.korax-copy-stable .v6-proof span{font-size:10px}}
