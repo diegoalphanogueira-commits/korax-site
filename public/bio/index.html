@@ -68,8 +68,8 @@
 @keyframes korax-arrow-balance{0%,100%{transform:translate(0,0) rotate(0)}30%{transform:translate(2px,-2px) rotate(8deg)}60%{transform:translate(-1px,1px) rotate(-5deg)}}
 @keyframes korax-social-balance{0%,100%{transform:rotate(0)}30%{transform:rotate(-2deg)}65%{transform:rotate(2deg)}}
 @media(prefers-reduced-motion:no-preference){
- .bio-page.motion-ready:not(.motion-paused) .portal-card.motion-visible .card-motion-photo::after{animation:korax-photo-light var(--motion-time) ease-in-out infinite}
- .bio-page.motion-ready:not(.motion-paused) .portal-card.motion-visible .card-action::before{animation:korax-link-glint calc(var(--motion-time) + 1s) ease-in-out infinite}
+ .bio-page.motion-ready:not(.motion-paused) .portal-card.motion-visible .card-motion-photo::after{animation:korax-photo-light var(--motion-time) ease-in-out 1 both}
+ .bio-page.motion-ready:not(.motion-paused) .portal-card.motion-visible .card-action::before{animation:korax-link-glint var(--motion-time) ease-in-out 1 both}
  .bio-page:not(.motion-paused) .portal-card:focus-visible .card-action>span{animation:korax-arrow-balance .7s ease-in-out 2}
  .bio-page:not(.motion-paused) .social:focus-visible{animation:korax-social-balance .65s ease-in-out 2}
  @media(hover:hover) and (pointer:fine){
@@ -273,8 +273,39 @@ body.bio-page{font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"
 .bio-page .academy-seat-status [data-seat-count]{font-variant-numeric:tabular-nums;font-weight:700;color:#2857a3}
 @media(max-width:600px){.bio-page .academy-feature{border-radius:15px;margin-top:13px}.bio-page .academy-feature-copy{padding:12px 14px 14px;gap:6px}.bio-page .academy-feature h2{font-size:clamp(20px,5.8vw,26px)}.bio-page .academy-feature-kicker{font-size:10px}.bio-page .academy-free-badge{font-size:9px;padding:4px 6px}.bio-page .academy-description{font-size:13px}.bio-page .academy-seat-status{font-size:11px}}
 @media(prefers-reduced-motion:no-preference){
- .bio-page.motion-ready:not(.motion-paused) .academy-feature.motion-visible .card-motion-photo::after{animation:korax-photo-light var(--motion-time) ease-in-out infinite}
+ .bio-page.motion-ready:not(.motion-paused) .academy-feature.motion-visible .card-motion-photo::after{animation:korax-photo-light var(--motion-time) ease-in-out 1 both}
 }
+/* Karina Conversation 04 — lightweight guided chat, no simulated human operator. */
+.bio-page .karina-chat{border:1px solid #d7e3f4;box-shadow:0 8px 28px #112c5210;border-radius:18px}
+.bio-page .karina-chat .kc-head{padding:13px 16px;background:#fff;border-bottom:1px solid #dce7f4}
+.karina-chat .kc-head h2{font-size:19px;letter-spacing:-.03em}
+.karina-chat .kc-head-brand{font-family:"DM Sans",system-ui,sans-serif;color:#627692;font-size:12px;font-weight:400;letter-spacing:0}
+.karina-chat .kc-head-copy p{margin-top:2px;font-size:11px;color:#526b8b}
+.karina-chat .kc-virtual-note{display:inline-flex;gap:5px;align-items:center;color:#45658b;font-size:10.5px;line-height:1.35}
+.karina-chat .kc-status-dot{width:6px;height:6px;background:#228867}
+.karina-chat .kc-body{padding:12px 14px;background:radial-gradient(circle at 1px 1px,#bbcee72c 1px,transparent 1.4px) 0 0/19px 19px,#edf3fa}
+.karina-chat .kc-log{gap:8px;min-height:70px;max-height:290px;padding:2px 2px 4px 0}
+.karina-chat .kc-intro-placeholder{font-size:12px;color:#6a7e99;text-align:center;margin:auto;padding:7px}
+.karina-chat .kc-bubble{max-width:min(88%,410px);padding:9px 12px;border:1px solid #e0e9f5;box-shadow:0 2px 5px #132a4b09;border-radius:13px 13px 13px 4px;color:#152d4b;font-size:13.5px;line-height:1.45}
+.karina-chat .visitor .kc-bubble{background:#e1edff;color:#14396d;border-color:#c9dcf9;border-radius:13px 13px 4px 13px}
+.karina-chat .visitor .kc-time{color:#506f9b}
+.karina-chat .kc-time{font-size:9.5px;margin-top:4px}
+.karina-chat .kc-typing .kc-bubble{border-color:#e0e9f5;min-height:32px}
+.karina-chat .kc-typing-label{font-size:11px;color:#5d7695}
+.karina-chat .kc-panel{padding:10px 14px 11px;background:#fff;border-top:1px solid #dce7f4}
+.karina-chat .kc-caption{font-size:11px;color:#617895;margin:0 0 7px;padding-left:2px;font-weight:600}
+.karina-chat .kc-choices,.karina-chat .kc-choices:has(.primary){display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+.karina-chat .kc-choices .kc-button:not(.primary),.karina-chat .kc-choices .kc-human:not(.primary){display:flex;align-items:center;justify-content:flex-start;gap:9px;padding:7px 10px;min-height:44px;background:#f5f8fe;border:1px solid #dce7f7;border-radius:12px;color:#194a88;font-size:13px;font-weight:600;line-height:1.3}
+.karina-chat .kc-choices .kc-button:not(.primary):hover{background:#eaf2ff;border-color:#b8d0f4}
+.karina-chat .kc-choices .kc-button:not(.primary):active{background:#dceaff}
+.karina-chat .kc-reply-mark{display:grid;place-items:center;flex:none;width:24px;height:24px;border-radius:8px;background:#e7efff;color:#2863b5;font-size:15px;font-weight:700}
+.karina-chat .kc-option-label{flex:1;min-width:0;overflow-wrap:anywhere}
+.karina-chat .kc-choices .kc-button:not(.primary) .kc-arrow{font-size:18px;color:#557bac;font-weight:400;flex:none}
+.karina-chat .kc-choices .kc-button.primary{padding:9px 12px;border-radius:12px;min-height:46px;display:flex;gap:9px;text-align:left}
+.karina-chat .kc-foot{margin-top:8px;padding-top:6px;border-top:1px solid #edf1f7;gap:6px}
+.karina-chat .kc-foot p{font-size:10.5px;line-height:1.45;color:#607592}
+.karina-chat .kc-panel[hidden],.karina-chat .kc-body[hidden]{display:none!important}
+@media(max-width:600px){.bio-page .karina-chat .kc-head{padding:11px 12px;gap:9px}.karina-chat .kc-head h2{font-size:17px}.karina-chat .kc-avatar{width:42px;height:42px}.karina-chat .kc-body{padding:11px 10px}.karina-chat .kc-log{max-height:270px}.karina-chat .kc-mini{width:25px;height:25px}.karina-chat .kc-panel{padding:10px 11px}.karina-chat .kc-bubble{font-size:13.5px}.karina-chat .kc-foot p{font-size:10.5px}}
 </style>
 </head>
 <body class="bio-page">
@@ -305,7 +336,6 @@ const future = develop(idea);</pre>
 </div>
 </section>
 </div>
-<div class="motion-tools"><button class="motion-toggle" type="button" aria-pressed="false" hidden><span class="motion-symbol" aria-hidden="true">Ⅱ</span><span class="motion-label">Pausar animações</span></button></div>
 <!-- CREATOR: pré-lançamento. Link comercial somente após homologação da oferta. -->
 <section class="academy-feature academy-feature-preview" aria-labelledby="academy-feature-title">
   <div class="card-motion-photo academy-feature-media"><img src="/media/bio/korax-creator-class.webp" width="1500" height="500" alt="Cena ilustrativa de Diego Nogueira orientando dois alunos na criação de software" loading="lazy" decoding="async"></div>
@@ -339,14 +369,14 @@ const future = develop(idea);</pre>
 <section class="karina-chat" aria-labelledby="kc-title">
   <div class="kc-head">
     <span class="kc-avatar" aria-hidden="true"><img src="/bio/karina-avatar.webp" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
-    <div class="kc-head-copy"><h2 id="kc-title">Converse com a Karina</h2><p><span class="kc-status-dot" aria-hidden="true"></span> Assistente virtual · Korax</p><span class="kc-virtual-note">Atendimento guiado</span></div>
+    <div class="kc-head-copy"><h2 id="kc-title">Karina <span class="kc-head-brand">· Korax</span></h2><p>Assistente virtual</p><span class="kc-virtual-note" aria-live="polite"><span class="kc-status-dot" aria-hidden="true"></span><span class="kc-live-state">Atendimento guiado</span></span></div>
     <button type="button" class="kc-sound" aria-pressed="true" aria-label="Som das mensagens" title="Ativar ou silenciar o som"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><g class="kc-sound-waves"><path d="M15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/></g><g class="kc-sound-off"><path d="m16 9 5 6m0-6-5 6"/></g></svg><span class="kc-sound-label">Som</span></button>
   </div>
   <div class="kc-body" hidden>
-    <div class="kc-log" role="log" aria-label="Conversa com Karina" aria-live="polite" aria-relevant="additions text" tabindex="0"></div>
+    <div class="kc-log" role="log" aria-label="Conversa com Karina" aria-live="polite" aria-relevant="additions text" tabindex="0"><p class="kc-intro-placeholder">A conversa começa aqui.</p></div>
   </div>
   <div class="kc-panel" hidden>
-    <p class="kc-caption" id="kc-choice-label">Escolha uma opção</p>
+    <p class="kc-caption" id="kc-choice-label">Responda com um toque</p>
     <div class="kc-choices" role="group" aria-labelledby="kc-choice-label"></div>
     <div class="kc-foot"><p>Respostas guiadas ficam aqui até você decidir enviar pelo WhatsApp. <a href="/politica-de-privacidade/">Privacidade</a></p><div class="kc-nav"><button type="button" class="kc-back" hidden>Voltar</button><button type="button" class="kc-reset" hidden aria-label="Reiniciar conversa">Reiniciar</button></div></div>
   </div>
@@ -356,24 +386,11 @@ const future = develop(idea);</pre>
 </main>
 <script>
 (function(){
-  var page=document.body, toggle=document.querySelector('.motion-toggle');
-  if(!toggle || !('IntersectionObserver' in window) || !window.matchMedia) return;
+  var page=document.body;
+  if(!('IntersectionObserver' in window)||!window.matchMedia)return;
   var reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
   var cards=Array.from(document.querySelectorAll('.bio-page .portal-card, .bio-page .academy-feature'));
-  var paused=false;
-  try{paused=sessionStorage.getItem('korax-bio-motion')==='paused'}catch(e){}
-  function sync(){
-    page.classList.toggle('motion-paused',paused||reduced.matches);
-    toggle.hidden=reduced.matches;
-    toggle.setAttribute('aria-pressed',String(paused));
-    toggle.querySelector('.motion-label').textContent=paused?'Retomar animações':'Pausar animações';
-    toggle.querySelector('.motion-symbol').textContent=paused?'▶':'Ⅱ';
-  }
-  toggle.addEventListener('click',function(){
-    paused=!paused;
-    try{sessionStorage.setItem('korax-bio-motion',paused?'paused':'playing')}catch(e){}
-    sync();
-  });
+  function sync(){page.classList.toggle('motion-paused',reduced.matches);}
   if(reduced.addEventListener)reduced.addEventListener('change',sync);
   else if(reduced.addListener)reduced.addListener(sync);
   var observer=new IntersectionObserver(function(entries){
@@ -382,8 +399,7 @@ const future = develop(idea);</pre>
     });
   },{threshold:[0,.15]});
   cards.forEach(function(card){observer.observe(card.querySelector('.card-motion-photo'))});
-  page.classList.add('motion-ready');
-  sync();
+  page.classList.add('motion-ready');sync();
 })();
 </script>
 
@@ -393,7 +409,8 @@ const future = develop(idea);</pre>
   var chat=document.querySelector('.karina-chat');
   if(!chat) return;
   var log=chat.querySelector('.kc-log'), choices=chat.querySelector('.kc-choices'), reset=chat.querySelector('.kc-reset'), back=chat.querySelector('.kc-back'), caption=chat.querySelector('.kc-caption');
-  var start='Olá! Sou a Karina, assistente virtual da Korax. 😊 Como posso ajudar?';
+  var start='Oi! Tudo bem? Sou a Karina, assistente virtual da Korax. 😊';
+  var introQuestion='Me conta: o que você gostaria de transformar no seu negócio?';
   var history=[], node='start';
   var flows={
     start:{say:start,options:[
@@ -443,7 +460,11 @@ const future = develop(idea);</pre>
   var panel=chat.querySelector('.kc-panel'),sound=chat.querySelector('.kc-sound');
   var portrait='/bio/karina-avatar.webp', pending=false, replyTimer=null, idleTimer=null, followTimer=null, version=0, typingRow=null;
   var visible=false, followSent=false, handoffOpened=false, audioCtx=null, soundEnabled=true, interaction=false;
-  var IDLE=25000;
+  var IDLE=14000, started=false, introComplete=false, initialAt=null, initialQuestionAt=null;
+  var liveState=chat.querySelector('.kc-live-state');
+  function reducedMotion(){return !!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);}
+  function setTyping(active){liveState.textContent=active?'Digitando…':'Disponível · atendimento guiado';}
+  function waitTime(ms){return reducedMotion()?Math.min(180,ms):ms;}
   try{soundEnabled=sessionStorage.getItem('korax-karina-sound')!=='off'}catch(e){}
   sound.setAttribute('aria-pressed',String(soundEnabled));
   function unlockAudio(){
@@ -496,15 +517,15 @@ const future = develop(idea);</pre>
     if(nearBottom||visitor||!animate)scrollLog();
     if(audible)notify();
   }
-  function clearTyping(){if(typingRow){typingRow.remove();typingRow=null;}}
+  function clearTyping(){if(typingRow){typingRow.remove();typingRow=null;}setTyping(false);}
   function showTyping(){
-    clearTyping();
+    clearTyping();setTyping(true);
     var row=document.createElement('div');row.className='kc-row kc-typing';
     row.appendChild(avatar());
     var bubble=document.createElement('div');bubble.className='kc-bubble';
     var dots=document.createElement('span');dots.className='kc-dots';dots.setAttribute('aria-hidden','true');
     for(var i=0;i<3;i++)dots.appendChild(document.createElement('i'));
-    var label=document.createElement('span');label.className='kc-typing-label';label.textContent='Karina está digitando…';
+    var label=document.createElement('span');label.className='kc-typing-label';label.textContent='Digitando…';
     bubble.appendChild(dots);bubble.appendChild(label);row.appendChild(bubble);log.appendChild(row);
     typingRow=row;scrollLog();
   }
@@ -518,21 +539,23 @@ const future = develop(idea);</pre>
   }
   function scheduleIdle(){
     cancelIdle();
-    if(!visible||document.hidden||pending||followSent||handoffOpened)return;
+    if(!introComplete||!visible||document.hidden||pending||followSent||handoffOpened)return;
     idleTimer=setTimeout(function(){
       idleTimer=null;
-      if(!visible||document.hidden||pending||followSent||handoffOpened)return;
+      if(!introComplete||!visible||document.hidden||pending||followSent||handoffOpened)return;
       showTyping();
       followTimer=setTimeout(function(){
         followTimer=null;clearTyping();
-        if(!visible||document.hidden||pending||followSent||handoffOpened)return;
+        if(!introComplete||!visible||document.hidden||pending||followSent||handoffOpened)return;
         followSent=true;message(contextualReminder(),false,clockTime(),true,true);
-      },850);
+      },waitTime(1000));
     },IDLE);
   }
   function control(label,action,href,primary){
     var item=document.createElement(href?'a':'button');item.className='kc-button'+(primary?' primary':'');
-    item.appendChild(document.createTextNode(label));var arrow=document.createElement('span');arrow.className='kc-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent=href?'↗':'›';item.appendChild(arrow);
+    if(!primary){var mark=document.createElement('span');mark.className='kc-reply-mark';mark.setAttribute('aria-hidden','true');mark.textContent=href?'↗':'↳';item.appendChild(mark);}
+    var name=document.createElement('span');name.className='kc-option-label';name.textContent=label;item.appendChild(name);
+    var arrow=document.createElement('span');arrow.className='kc-arrow';arrow.setAttribute('aria-hidden','true');arrow.textContent=href?'↗':'›';item.appendChild(arrow);
     if(href){
       item.href=href;
       if(href.indexOf('https://wa.me/')===0){item.target='_blank';item.rel='noopener noreferrer';item.setAttribute('aria-label',label+' (abre o WhatsApp)');}
@@ -547,8 +570,8 @@ const future = develop(idea);</pre>
   }
   function updateNav(){back.hidden=history.length===0;reset.hidden=history.length===0;}
   function drawChoices(focus){
-    choices.replaceChildren();
-    var flow=flows[node];caption.textContent=flow.options?'Escolha uma opção':'Como prefere continuar?';
+    panel.hidden=false;choices.replaceChildren();
+    var flow=flows[node];caption.textContent=flow.options?'Responda com um toque':'Como prefere continuar?';
     if(flow.options)flow.options.forEach(function(opt){
       control(opt[0],function(){choose(opt);});
       if(node==='start'&&opt[1]==='human')choices.lastElementChild.classList.add('kc-human');
@@ -559,7 +582,7 @@ const future = develop(idea);</pre>
     scheduleIdle();
   }
   function choose(opt){
-    if(pending)return;
+    if(pending||!introComplete)return;
     unlockAudio();cancelIdle();handoffOpened=false;
     var entry={from:node,to:opt[1],answer:opt[0],at:clockTime(),replyAt:null};history.push(entry);node=opt[1];
     message(entry.answer,true,entry.at,true,false);pending=true;panel.setAttribute('aria-busy','true');
@@ -567,16 +590,33 @@ const future = develop(idea);</pre>
     var ticket=++version;
     var delay=Math.min(1800,Math.max(700,500+flows[node].say.length*9));
     // Keep the interface responsive; reduced-motion users get a short static indicator.
-    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)delay=450;
+    delay=waitTime(delay);
     replyTimer=setTimeout(function(){
       if(ticket!==version)return;
       replyTimer=null;clearTyping();pending=false;panel.setAttribute('aria-busy','false');
       entry.replyAt=clockTime();message(flows[node].say,false,entry.replyAt,true,true);drawChoices(true);
     },delay);
   }
-  var initialAt=clockTime();
+  function beginIntro(){
+    if(started||!visible||document.hidden)return;
+    started=true;pending=true;panel.hidden=true;panel.setAttribute('aria-busy','true');log.replaceChildren();
+    var ticket=++version;showTyping();
+    replyTimer=setTimeout(function(){
+      if(ticket!==version)return;
+      replyTimer=null;clearTyping();initialAt=clockTime();message(start,false,initialAt,true,true);
+      replyTimer=setTimeout(function(){
+        if(ticket!==version)return;
+        showTyping();replyTimer=setTimeout(function(){
+          if(ticket!==version)return;
+          replyTimer=null;clearTyping();initialQuestionAt=clockTime();message(introQuestion,false,initialQuestionAt,true,true);
+          pending=false;introComplete=true;panel.setAttribute('aria-busy','false');drawChoices(false);
+        },waitTime(1050));
+      },waitTime(270));
+    },waitTime(780));
+  }
   function redraw(focus){
-    cancelIdle();cancelReply();log.replaceChildren();message(start,false,initialAt,false,false);
+    cancelIdle();cancelReply();introComplete=true;started=true;log.replaceChildren();message(start,false,initialAt||clockTime(),false,false);
+    message(introQuestion,false,initialQuestionAt||clockTime(),false,false);
     history.forEach(function(h){
       message(h.answer,true,h.at,false,false);
       message(flows[h.to].say,false,h.replyAt||clockTime(),false,false);
@@ -584,20 +624,22 @@ const future = develop(idea);</pre>
     drawChoices(focus);scrollLog();
   }
   reset.addEventListener('click',function(){
-    unlockAudio();history=[];node='start';handoffOpened=false;initialAt=clockTime();redraw(true);
+    unlockAudio();history=[];node='start';handoffOpened=false;followSent=false;initialAt=clockTime();initialQuestionAt=initialAt;redraw(true);
   });
   back.addEventListener('click',function(){
     if(history.length){unlockAudio();node=history.pop().from;handoffOpened=false;redraw(true);}
   });
-  document.addEventListener('visibilitychange',function(){if(document.hidden)cancelIdle();else scheduleIdle();});
+  document.addEventListener('pointerdown',unlockAudio,{once:true,passive:true});
+  document.addEventListener('keydown',unlockAudio,{once:true});
+  document.addEventListener('visibilitychange',function(){if(document.hidden)cancelIdle();else if(visible){beginIntro();scheduleIdle();}});
   if('IntersectionObserver' in window){
     var observer=new IntersectionObserver(function(entries){
       entries.forEach(function(entry){visible=entry.isIntersecting&&entry.intersectionRatio>=.15;});
-      if(visible)scheduleIdle();else cancelIdle();
+      if(visible){beginIntro();scheduleIdle();}else cancelIdle();
     },{threshold:[0,.15]});
     observer.observe(chat);
   }else{visible=true;}
-  chat.querySelector('.kc-body').hidden=false;panel.hidden=false;redraw(false);
+  chat.querySelector('.kc-body').hidden=false;panel.hidden=true;beginIntro();
 })();
 </script>
 
