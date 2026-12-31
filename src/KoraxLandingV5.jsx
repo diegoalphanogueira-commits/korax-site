@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
 import {
   ArrowRight,
@@ -244,41 +244,107 @@ function DigitalEmployee() {
           ))}
         </div>
         <motion.div className="v5-employee-quote" {...reveal}>
-          <span className="korax-bridge-icon" aria-hidden="true"><Workflow size={22} /></span>
-          <div className="korax-bridge-copy"><small>GESTÃO COMERCIAL NA PRÁTICA</small><strong>Uma operação que não depende da memória.</strong><p>Com o atendimento centralizado, sua equipe sabe quem está responsável, em que etapa cada cliente está e quando deve fazer o próximo contato.</p></div>
+          <div className="korax-bridge-copy"><small>GESTÃO COMERCIAL NA PRÁTICA</small><strong>Cada atendimento tem um próximo passo.</strong><p>Da primeira conversa ao retorno comercial, todo mundo sabe o que fazer e quem é responsável.</p></div>
+          <div className="korax-operation-flow" aria-label="Fluxo comercial conectado">
+            <span><MessagesSquare size={18} aria-hidden="true" /> Atendimento</span>
+            <ArrowRight size={15} aria-hidden="true" />
+            <span><UsersRound size={18} aria-hidden="true" /> Responsável</span>
+            <ArrowRight size={15} aria-hidden="true" />
+            <span><CalendarCheck2 size={18} aria-hidden="true" /> Próximo passo</span>
+          </div>
         </motion.div>
       </div>
     </section>
   )
 }
 
+const karinaMessages = [
+  ['client', 'Olá! Gostaria de conhecer os serviços de vocês.', '09:41'],
+  ['agent', 'Olá! Sou a Karina, assistente virtual. Claro! Você procura uma solução para sua empresa?', '09:41'],
+  ['client', 'Sim. Quero organizar os atendimentos da minha equipe.', '09:42'],
+  ['agent', 'Entendi! Vou encaminhar você ao nosso time comercial com essas informações. Assim, eles já sabem como ajudar.', '09:42'],
+]
+
+function KarinaChatDemo() {
+  const demoRef = useRef(null)
+  const [started, setStarted] = useState(false)
+  const [run, setRun] = useState(0)
+  const [step, setStep] = useState(0)
+  const [typing, setTyping] = useState(false)
+  useEffect(() => {
+    if (typeof IntersectionObserver === 'undefined') { setStarted(true); return }
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) { setStarted(true); observer.disconnect() }
+    }, { threshold: 0.12 })
+    if (demoRef.current) observer.observe(demoRef.current)
+    return () => observer.disconnect()
+  }, [])
+  useEffect(() => {
+    if (!started) return
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      setStep(4); setTyping(false); return
+    }
+    setStep(1); setTyping(true)
+    const events = [
+      [1150, () => { setStep(2); setTyping(false) }],
+      [2500, () => { setStep(3); setTyping(true) }],
+      [4250, () => { setStep(4); setTyping(false) }],
+    ]
+    const timers = events.map(([delay, event]) => window.setTimeout(event, delay))
+    return () => timers.forEach(timer => window.clearTimeout(timer))
+  }, [started, run])
+  return (
+    <div className="karina-demo" ref={demoRef}>
+      <div className="karina-demo-top">
+        <img src="/media/insurance/karina.webp" width="46" height="46" alt="Representação visual da Karina" loading="lazy" decoding="async" />
+        <div className="karina-demo-identity"><strong>Karina</strong><span>Assistente virtual · IA</span></div>
+        <span className="karina-demo-tag">SIMULAÇÃO</span>
+      </div>
+      <div className="karina-demo-conversation" role="log" aria-live="polite" aria-label="Exemplo de conversa com Karina">
+        <div className="karina-demo-date">Exemplo de atendimento</div>
+        {karinaMessages.map(([who, message, time], i) => {
+          const shown = step > i
+          const waiting = typing && step === i && who === 'agent'
+          return <div key={i} className={'karina-demo-row '+who+(shown ? ' is-visible' : '')+(waiting ? ' is-typing' : '')} aria-hidden={!shown && !waiting}>
+            <div className="karina-demo-bubble">
+              <span className="karina-demo-text">{message}<small>{time}{who === 'client' && <Check size={12} aria-hidden="true" />}</small></span>
+              {waiting && <span className="karina-typing" aria-label="Karina digitando"><i /><i /><i /><span>Digitando</span></span>}
+            </div>
+          </div>
+        })}
+      </div>
+      <div className="karina-demo-bottom">
+        <div className={'karina-demo-result'+(step === 4 ? ' is-visible' : '')} aria-hidden={step !== 4}><span><Check size={15} aria-hidden="true" /></span><div><strong>Encaminhado ao comercial</strong><small>Histórico e contexto preservados</small></div></div>
+        <button type="button" className="karina-demo-replay" onClick={() => { setStarted(true); setRun(value => value + 1) }} aria-label="Repetir demonstração de atendimento"><RefreshCw size={15} aria-hidden="true" /><span>Repetir</span></button>
+      </div>
+    </div>
+  )
+}
+
 function Frustration() {
   return (
-    <section className="v5-section v5-frustration" id="diferencial">
+    <section className="v5-section v5-frustration korax-karina-section" id="diferencial">
       <div className="v5-shell">
         <div className="v5-frustration-grid">
           <motion.div className="v5-frustration-copy" {...reveal}>
-            <span className="v5-label light">JÁ TENTOU COLOCAR IA NO WHATSAPP?</span>
-            <h2>Se parecia um robô, esquecia contexto ou quebrava quando o cliente saía do roteiro, <em>você não precisa desistir de IA.</em></h2>
-            <p>Precisa experimentar uma implantação diferente. A Korax é treinada para conversar com naturalidade sem perder o objetivo comercial da conversa.</p>
-            <a className="v5-inline-link" href={WHATSAPP_URL}>Coloque a Korax à prova <ArrowRight size={16} /></a>
+            <div className="karina-profile">
+              <img src="/media/insurance/karina.webp" width="88" height="100" alt="Karina, representação visual da agente digital" loading="lazy" decoding="async" />
+              <div><span className="v5-label light">KARINA · IA INTEGRADA</span><strong>Uma assistente digital da Korax.</strong><small>Configurada para sua operação</small></div>
+            </div>
+            <h2>Conheça a Karina. <em>Inteligência que dá continuidade ao atendimento.</em></h2>
+            <p>Com sua operação organizada, a Karina pode receber clientes, compreender o que eles precisam e apoiar a equipe comercial, respeitando o conhecimento e as regras da empresa.</p>
+            <ul className="karina-benefits">
+              <li><MessageCircle size={19} aria-hidden="true" /><span><strong>Conversa com contexto</strong><small>Responde dúvidas e entende a necessidade do cliente.</small></span></li>
+              <li><ClipboardList size={19} aria-hidden="true" /><span><strong>Qualificação inicial</strong><small>Organiza informações para o próximo passo comercial.</small></span></li>
+              <li><UsersRound size={19} aria-hidden="true" /><span><strong>Trabalha com sua equipe</strong><small>Encaminha a conversa ao responsável quando necessário.</small></span></li>
+            </ul>
+            <a className="v5-inline-link" href="#agendar-demonstracao">Agendar uma demonstração <ArrowRight size={16} /></a>
           </motion.div>
-          <motion.div className="v5-compare" {...reveal}>
-            <article className="v5-compare-card generic">
-              <header><Bot size={18} /> Fluxo rígido</header>
-              <div className="v5-bubble client">Antes: vocês atendem sábado?</div>
-              <div className="v5-bubble robot">Não entendi. Selecione uma opção: 1. Preços 2. Horários 3. Agendamento</div>
-              <footer>contexto quebrado</footer>
-            </article>
-            <article className="v5-compare-card korax">
-              <header><Sparkles size={18} /> Karina</header>
-              <div className="v5-bubble client">Antes: vocês atendem sábado?</div>
-              <div className="v5-bubble smart">Atendemos, sim. E eu mantenho sua dúvida inicial aqui. Posso te explicar o procedimento e depois verificar um horário.</div>
-              <footer><Check size={13} /> contexto preservado · objetivo mantido</footer>
-            </article>
-          </motion.div>
+          <div className="karina-demo-wrap">
+            <KarinaChatDemo />
+            <p className="korax-ai-example-note">Conversa ilustrativa. O comportamento e os encaminhamentos dependem da configuração e da homologação da IA.</p>
+          </div>
         </div>
-        <p className="korax-ai-example-note">Exemplo ilustrativo de uma jornada de atendimento configurada com IA.</p>
       </div>
     </section>
   )
