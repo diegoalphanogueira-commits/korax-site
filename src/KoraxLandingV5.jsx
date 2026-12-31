@@ -259,10 +259,10 @@ function DigitalEmployee() {
 }
 
 const karinaMessages = [
-  ['client', 'Olá! Gostaria de conhecer os serviços de vocês.', '09:41'],
-  ['agent', 'Olá! Sou a Karina, assistente virtual. Claro! Você procura uma solução para sua empresa?', '09:41'],
-  ['client', 'Sim. Quero organizar os atendimentos da minha equipe.', '09:42'],
-  ['agent', 'Entendi! Vou encaminhar você ao nosso time comercial com essas informações. Assim, eles já sabem como ajudar.', '09:42'],
+  ['client', 'Olá! Quero conhecer a Korax. Temos uma equipe de 8 atendentes.', '09:41'],
+  ['agent', 'Olá! Sou a Karina. Quantos números de WhatsApp vocês utilizam? Posso agendar uma demonstração.', '09:41'],
+  ['client', 'Usamos 3 números. Terça às 10h funciona?', '09:42'],
+  ['agent', 'Perfeito! Esse horário está disponível. Demonstração agendada para terça, às 10h. Vou encaminhar o contexto ao consultor responsável.', '09:42'],
 ]
 
 function KarinaChatDemo() {
@@ -297,7 +297,7 @@ function KarinaChatDemo() {
     <div className="karina-demo" ref={demoRef}>
       <div className="karina-demo-top">
         <img src="/media/insurance/karina.webp" width="46" height="46" alt="Representação visual da Karina" loading="lazy" decoding="async" />
-        <div className="karina-demo-identity"><strong>Karina</strong><span>Assistente virtual · IA</span></div>
+        <div className="karina-demo-identity"><strong>Karina</strong><span>SDR virtual · IA</span></div>
         <span className="karina-demo-tag">SIMULAÇÃO</span>
       </div>
       <div className="karina-demo-conversation" role="log" aria-live="polite" aria-label="Exemplo de conversa com Karina">
@@ -314,7 +314,7 @@ function KarinaChatDemo() {
         })}
       </div>
       <div className="karina-demo-bottom">
-        <div className={'karina-demo-result'+(step === 4 ? ' is-visible' : '')} aria-hidden={step !== 4}><span><Check size={15} aria-hidden="true" /></span><div><strong>Encaminhado ao comercial</strong><small>Histórico e contexto preservados</small></div></div>
+        <div className={'karina-demo-result'+(step === 4 ? ' is-visible' : '')} aria-hidden={step !== 4}><span><Check size={15} aria-hidden="true" /></span><div><strong>Lead qualificado · reunião agendada</strong><small>Encaminhado ao consultor responsável</small></div></div>
         <button type="button" className="karina-demo-replay" onClick={() => { setStarted(true); setRun(value => value + 1) }} aria-label="Repetir demonstração de atendimento"><RefreshCw size={15} aria-hidden="true" /><span>Repetir</span></button>
       </div>
     </div>
@@ -329,20 +329,21 @@ function Frustration() {
           <motion.div className="v5-frustration-copy" {...reveal}>
             <div className="karina-profile">
               <img src="/media/insurance/karina.webp" width="88" height="100" alt="Karina, representação visual da agente digital" loading="lazy" decoding="async" />
-              <div><span className="v5-label light">KARINA · IA INTEGRADA</span><strong>Uma assistente digital da Korax.</strong><small>Configurada para sua operação</small></div>
+              <div><span className="v5-label light">KARINA · SDR INTELIGENTE</span><strong>Inteligência comercial da Korax.</strong><small>Configurada para sua operação</small></div>
             </div>
-            <h2>Conheça a Karina. <em>Inteligência que dá continuidade ao atendimento.</em></h2>
-            <p>Com sua operação organizada, a Karina pode receber clientes, compreender o que eles precisam e apoiar a equipe comercial, respeitando o conhecimento e as regras da empresa.</p>
+            <h2>Conheça a Karina. <em>Sua SDR inteligente.</em></h2>
+            <p>Na pré-venda, a Karina recebe os leads que chegam, entende suas necessidades, esclarece dúvidas, qualifica oportunidades, agenda reuniões e encaminha cada cliente ao atendente certo, de acordo com as regras da empresa.</p>
             <ul className="karina-benefits">
-              <li><MessageCircle size={19} aria-hidden="true" /><span><strong>Conversa com contexto</strong><small>Responde dúvidas e entende a necessidade do cliente.</small></span></li>
-              <li><ClipboardList size={19} aria-hidden="true" /><span><strong>Qualificação inicial</strong><small>Organiza informações para o próximo passo comercial.</small></span></li>
-              <li><UsersRound size={19} aria-hidden="true" /><span><strong>Trabalha com sua equipe</strong><small>Encaminha a conversa ao responsável quando necessário.</small></span></li>
+              <li><MessageCircle size={19} aria-hidden="true" /><span><strong>Atendimento com contexto</strong><small>Entende a necessidade e esclarece dúvidas.</small></span></li>
+              <li><ClipboardList size={19} aria-hidden="true" /><span><strong>Qualificação de leads</strong><small>Identifica o perfil, a demanda e a oportunidade comercial.</small></span></li>
+              <li><CalendarCheck2 size={19} aria-hidden="true" /><span><strong>Agendamento inteligente</strong><small>Consulta horários e organiza reuniões conforme a agenda configurada.</small></span></li>
+              <li><UsersRound size={19} aria-hidden="true" /><span><strong>Direcionamento ao atendente certo</strong><small>Entrega o lead qualificado, com histórico e contexto.</small></span></li>
             </ul>
             <a className="v5-inline-link" href="#agendar-demonstracao">Agendar uma demonstração <ArrowRight size={16} /></a>
           </motion.div>
           <div className="karina-demo-wrap">
             <KarinaChatDemo />
-            <p className="korax-ai-example-note">Conversa ilustrativa. O comportamento e os encaminhamentos dependem da configuração e da homologação da IA.</p>
+            <p className="korax-ai-example-note">Simulação ilustrativa. Qualificação, agenda e encaminhamento dependem da configuração e homologação da IA.</p>
           </div>
         </div>
       </div>
