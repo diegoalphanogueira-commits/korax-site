@@ -77,11 +77,11 @@ function applyFinalCopy() {
   setHTML('.v6-kicker', '<span></span> PLATAFORMA DE ESTRUTURAÇÃO COMERCIAL')
   setHTML(
     '.v6-hero h1',
-    '<span>Seu comercial,</span> <em>em um só lugar.</em>',
+    '<span>Transforme seu WhatsApp</span> <em>em uma operação comercial.</em>',
   )
   setText(
     '.v6-hero-copy > p',
-    'Reúna todos os WhatsApps, organize seus atendentes e acompanhe as oportunidades no CRM. Conecte conversas, setores, agenda e follow-ups em um único ambiente, do primeiro contato à venda.',
+    'A Korax transforma conversas em processos comerciais. Centralize seus números de WhatsApp, distribua atendimentos entre equipes e setores, preserve o histórico da empresa e acompanhe as oportunidades no CRM, com agenda, follow-up e automações. Tudo conectado, do primeiro contato ao fechamento.',
   )
 
   const heroButtons = [...document.querySelectorAll('.v6-actions .v6-btn')]
@@ -149,8 +149,8 @@ function applyFinalCopy() {
     ['Documentos e assinaturas', 'Envie documentos pelo Korax Sign e acompanhe abertura e assinatura.'],
     ['Karina · IA integrada', 'Adicione uma assistente de IA ao processo para apoiar atendimento e qualificação, conforme a configuração.'],
   ])
-  setText('.v5-employee-quote p', 'Primeiro, sua operação ganha organização.')
-  setText('.v5-employee-quote strong', 'Depois, a tecnologia ajuda a dar escala.')
+  setText('.v5-employee-quote p', 'Com o atendimento centralizado, sua equipe sabe quem está responsável, em que etapa cada cliente está e quando deve fazer o próximo contato.')
+  setText('.v5-employee-quote strong', 'Uma operação que não depende da memória.')
 
   // IA
   setText('.v5-frustration .v5-label', 'KARINA · INTELIGÊNCIA ARTIFICIAL INTEGRADA')
@@ -252,12 +252,12 @@ function applyFinalCopy() {
     setText('.v5plus-founder-copy .v5plus-eyebrow', 'QUEM ESTÁ POR TRÁS DA KORAX')
     setHTML(
       '.v5plus-founder-copy h2',
-      '<span>Diego Nogueira</span><em>Processo antes da tecnologia.</em>',
+      '<span>Diego Nogueira</span><em>Estratégia comercial e tecnologia para negócios.</em>',
     )
-    setText('.v5plus-founder-intro', 'Há mais de 7 anos atuo entre marketing, vendas, atendimento e tecnologia.')
+    setText('.v5plus-founder-intro', 'Diego Nogueira atua há mais de 7 anos nas áreas de marketing, vendas e tecnologia, com experiência em estruturação de operações comerciais e desenvolvimento de soluções digitais.')
 
     const story = founder.querySelector('.founder-v3-story')
-    const storyCopy = 'A Korax nasceu de um problema recorrente: o lead chega, a conversa acontece, mas atendimento, responsável, CRM, retorno e próximo passo continuam dependendo de alguém lembrar. A Korax conecta essas partes dentro da mesma operação.'
+    const storyCopy = 'À frente da Korax Tecnologia, une visão de negócios e desenvolvimento de software para ajudar empresas a estruturar atendimento, gestão comercial e automação. Seu trabalho é transformar necessidades reais de negócio em processos conectados, ferramentas úteis e soluções que possam evoluir junto com a operação.'
     if (story && story.textContent.trim() !== storyCopy) story.textContent = storyCopy
 
     const journey = founder.querySelector('.founder-v3-journey')
