@@ -74,12 +74,12 @@
   function preferences() {
     if(box)return;
     box=document.createElement("section");
-    box.setAttribute("aria-label","Preferências de medição de visita");
+    box.setAttribute("aria-label","Preferências de cookies");
     box.style.cssText="position:fixed;z-index:9999;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(calc(100% - 24px),480px);padding:15px;border:1px solid #d4def0;border-radius:14px;background:#fff;color:#132148;box-shadow:0 8px 36px #07122d26;font:14px/1.4 system-ui,sans-serif";
-    var title=document.createElement("strong");title.textContent="Sua privacidade";box.appendChild(title);
-    var p=document.createElement("p");p.style.cssText="font-size:13px;color:#465772;margin:7px 0 10px";p.textContent=read(EXCLUDE)==="1"?"Este navegador está excluído das métricas pelo painel Analytics.":"Usamos Google Analytics para entender acessos e cliques, se você permitir. Você pode recusar ou mudar de ideia a qualquer momento.";box.appendChild(p);
+    var title=document.createElement("strong");title.textContent="Cookies e privacidade";box.appendChild(title);
+    var p=document.createElement("p");p.style.cssText="font-size:13px;color:#465772;margin:7px 0 10px";p.textContent=read(EXCLUDE)==="1"?"Este navegador está excluído das métricas de navegação.":"Utilizamos cookies opcionais para entender como você navega, medir acessos e cliques e melhorar sua experiência. Você pode aceitar, recusar ou alterar sua escolha a qualquer momento.";box.appendChild(p);
     var actions=document.createElement("div");actions.style.cssText="display:flex;gap:8px;flex-wrap:wrap";
-    [["Recusar","no"],["Permitir medição","yes"]].forEach(function(pair){
+    [["Recusar","no"],["Aceitar cookies","yes"]].forEach(function(pair){
       var btn=document.createElement("button");btn.type="button";btn.textContent=pair[0];btn.style.cssText="flex:1;padding:10px 8px;border:1px solid #b9cbeb;border-radius:8px;background:#fff;color:#123769;font:600 13px system-ui,sans-serif;cursor:pointer;min-height:42px";btn.addEventListener("click",function(){choose(pair[1]);});actions.appendChild(btn);
     });box.appendChild(actions);
     var link=document.createElement("a");link.href="/politica-de-privacidade/#cookies";link.textContent="Política de privacidade";link.style.cssText="display:inline-block;font-size:12px;margin-top:8px;color:#0755d8;text-decoration:underline";box.appendChild(link);
@@ -87,7 +87,7 @@
   }
   function init() {
     var footer=document.querySelector("footer") || document.body;
-    var button=document.createElement("button");button.type="button";button.textContent="Preferências de privacidade";button.style.cssText="display:inline-block;border:0;padding:8px;background:transparent;color:inherit;font:inherit;font-size:12px;text-decoration:underline;cursor:pointer";
+    var button=document.createElement("button");button.type="button";button.textContent="Preferências de cookies";button.style.cssText="display:inline-block;border:0;padding:8px;background:transparent;color:inherit;font:inherit;font-size:12px;text-decoration:underline;cursor:pointer";
     button.addEventListener("click",preferences);footer.appendChild(button);
     if (permitted()) start();
     else if(storageOK && read(EXCLUDE)!=="1" && !read(CONSENT) && navigator.globalPrivacyControl!==true) preferences();
