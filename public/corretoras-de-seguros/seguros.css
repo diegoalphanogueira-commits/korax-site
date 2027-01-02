@@ -44,3 +44,7 @@
 .footer-bottom small{font-size:12px}
 @media(max-width:800px){.site-footer{padding:42px 0 23px}.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:29px 20px}.footer-brand{grid-column:1/-1}.footer-bottom{align-items:flex-start;flex-direction:column;gap:12px}}
 @media(max-width:360px){.footer-grid{grid-template-columns:1fr}}
+
+/* Continuidade do canal: segundo cenário no bloco de proteção da carteira. */
+.protection-channel{margin-top:48px;padding-top:42px;border-top:1px solid var(--line)}
+@media(max-width:800px){.protection-channel{margin-top:32px;padding-top:29px}}

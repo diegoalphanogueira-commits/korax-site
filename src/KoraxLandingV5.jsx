@@ -688,6 +688,37 @@ function Cases() {
   )
 }
 
+function CommercialContinuity() {
+  return (
+    <section className="v5-section korax-continuity" id="continuidade" aria-labelledby="continuity-title">
+      <div className="v5-shell">
+        <div className="korax-continuity-head">
+          <span className="v5-label">PATRIMÔNIO COMERCIAL DA EMPRESA</span>
+          <h2 id="continuity-title">O seu negócio não pode depender <em>de uma pessoa ou de um número.</em></h2>
+          <p>Cada relacionamento construído é um ativo da empresa. Centralize o que foi registrado nos canais integrados e mantenha a gestão da carteira, mesmo quando sua operação precisar mudar.</p>
+        </div>
+        <div className="korax-continuity-grid">
+          <article className="korax-continuity-card">
+            <div className="korax-continuity-icon"><UsersRound size={27} aria-hidden="true" /></div>
+            <span className="korax-continuity-kicker">01 · TROCA DE EQUIPE</span>
+            <h3>Se um consultor sair, sua carteira vai junto?</h3>
+            <p>Quando os contatos e as negociações ficam apenas com quem atende, a empresa pode perder contexto, propostas em andamento e oportunidades de retorno.</p>
+            <div className="korax-continuity-result"><ShieldCheck size={23} aria-hidden="true" /><div><strong>O cliente continua sendo da operação.</strong><p>Na Korax, contatos, conversas e oportunidades registradas podem ficar sob gestão da empresa. Ajuste o acesso e redistribua os atendimentos para que o novo responsável possa continuar com o contexto disponível.</p></div></div>
+          </article>
+          <article className="korax-continuity-card">
+            <div className="korax-continuity-icon"><MessagesSquare size={27} aria-hidden="true" /></div>
+            <span className="korax-continuity-kicker">02 · INDISPONIBILIDADE DO CANAL</span>
+            <h3>Se o WhatsApp for bloqueado, você perde todo o histórico?</h3>
+            <p>Quando a única fonte de informação é um aplicativo ou aparelho, um bloqueio ou uma troca de número pode interromper o acesso às conversas e dificultar a retomada dos atendimentos.</p>
+            <div className="korax-continuity-result"><ShieldCheck size={23} aria-hidden="true" /><div><strong>Canal e histórico são coisas diferentes.</strong><p>As conversas que foram sincronizadas e os contatos e oportunidades registrados na Korax podem continuar acessíveis aos responsáveis autorizados, conforme a retenção e a configuração. Assim, sua equipe tem referência para reorganizar a operação.</p></div></div>
+          </article>
+        </div>
+        <div className="korax-continuity-foot"><p>Centralização não impede bloqueios do WhatsApp, não recupera mensagens nunca sincronizadas e não garante a continuidade de envio pelo número bloqueado. A disponibilidade dos dados depende de configuração, permissões e políticas de retenção.</p><a href="#whatsapp-demo" className="korax-continuity-link">Conheça a estrutura por dentro <ArrowRight size={18} aria-hidden="true" /></a></div>
+      </div>
+    </section>
+  )
+}
+
 function TestSection() {
   return (
     <section className="v5-section v5-test" id="whatsapp-demo">
@@ -776,6 +807,7 @@ export default function KoraxLandingV5() {
       <Marquee />
       <Pain />
       <DigitalEmployee />
+      <CommercialContinuity />
       <Product />
       <Frustration />
       <div id="treinamento"><Training /></div>
