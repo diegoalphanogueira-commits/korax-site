@@ -735,3 +735,6 @@ p{text-wrap:pretty}
 .creator-offer .offer-limited{display:flex;align-items:center;gap:7px;margin:0 0 15px;font-size:13px;font-weight:700;color:#1655b3;line-height:1.4}
 .creator-offer .offer-limited span{display:inline-block;width:7px;height:7px;border-radius:50%;background:#0755d8;flex:none}
 @media(max-width:760px){.creator-offer .offer-reference{margin:15px 0 13px;padding-bottom:14px}.creator-offer .offer-launch-label{font-size:13px}.creator-offer .offer-reference strong{font-size:30px}}
+
+/* Creator Vault — cinco entregáveis, último cartão horizontal no desktop. */
+@media(min-width:761px){.bonus-grid .bonus-card:last-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bonus-grid .bonus-card:last-child .bonus-art{border-bottom:0;border-right:1px solid #bed2ed}.bonus-grid .bonus-card:last-child .bonus-copy{justify-content:center;padding:clamp(24px,4vw,50px)}.bonus-grid .bonus-card:last-child .bonus-included{margin-top:12px}}
